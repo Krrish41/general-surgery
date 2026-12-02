@@ -55,3 +55,21 @@ CODEBASE_MAP.md
 site_manifest*.json
 PORTAL_SPEC.md
 sync_portal_core*
+
+# Agent / instruction files (keep local, never upload to GitHub)
+AGENTS.md
+CLAUDE.md
+.claude/
+.cursor/
+.gemini/
+.antigravity/
+prompts/
+
+# Scratch, caches and test artifacts
+*.cjs
+
+# Secrets and editor/OS files
+.env
+.env.*
+.vscode/
+.idea/
