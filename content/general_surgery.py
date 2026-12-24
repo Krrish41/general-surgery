@@ -23,33 +23,33 @@ CHAPTERS = [
 Shock is defined as an acute, life-threatening state of generalized systemic hypoperfusion resulting in inadequate cellular oxygen delivery and utilization, leading to cellular hypoxia, metabolic failure, and progressive multiorgan dysfunction syndrome (MODS).
 
 **Fundamental Hemodynamic Principles:**
-- **Blood Pressure (BP):** $\\text{BP} = \\text{CO} \\times \\text{PR}$
-  - $\\text{CO}$ = Cardiac Output, $\\text{PR}$ = Peripheral Resistance (Systemic Vascular Resistance).
-- **Cardiac Output (CO):** $\\text{CO} = \\text{SV} \\times \\text{HR}$
-  - $\\text{SV}$ = Stroke Volume, $\\text{HR}$ = Heart Rate.
+- **Blood Pressure (BP):** BP = CO × PR
+  - CO = Cardiac Output, PR = Peripheral Resistance (Systemic Vascular Resistance).
+- **Cardiac Output (CO):** CO = SV × HR
+  - SV = Stroke Volume, HR = Heart Rate.
 - **Venomotor Tone Dynamics:**
-  - *Venoconstriction:* Increases venous return to right atrium $\\to$ increases Preload $\\to$ increases Stroke Volume $\\to$ raises Cardiac Output.
-  - *Venodilatation:* Increases venous capacitance $\\to$ pooling of blood in peripheral venous reservoirs $\\to$ acute drop in venous return $\\to$ decreased Preload and falling BP.
+  - *Venoconstriction:* Increases venous return to right atrium → increases Preload → increases Stroke Volume → raises Cardiac Output.
+  - *Venodilatation:* Increases venous capacitance → pooling of blood in peripheral venous reservoirs → acute drop in venous return → decreased Preload and falling BP.
 - **Heart Rate Response:**
-  - *Bradycardia:* $\\downarrow \\text{HR} \\to \\downarrow \\text{CO} \\to \\downarrow \\text{BP}$.
-  - *Compensatory Tachycardia:* $\\uparrow \\text{HR} \\to \\uparrow \\text{CO}$ (up to physiological limits, beyond which diastolic filling time shortens and SV falls).
+  - *Bradycardia:* ↓ HR → ↓ CO → ↓ BP.
+  - *Compensatory Tachycardia:* ↑ HR → ↑ CO (up to physiological limits, beyond which diastolic filling time shortens and SV falls).
             """,
             "pathophysiology_and_organ_effects": """
 **Pathophysiology & Metabolic Consequences of Shock:**
 
 1. **Metabolic Effects of Hypotension (Box 9.1):**
    - Inadequate cellular perfusion leads to cellular hypoxia.
-   - Cells lose oxygen required for mitochondrial oxidative phosphorylation ($36\\text{ ATP}$ per glucose molecule) and switch to **anaerobic glycolysis** ($2\\text{ ATP}$ per glucose molecule).
+   - Cells lose oxygen required for mitochondrial oxidative phosphorylation (36 ATP per glucose molecule) and switch to **anaerobic glycolysis** (2 ATP per glucose molecule).
    - Pyruvate is converted to **Lactic Acid**, precipitating severe lactic acidosis.
-   - ATP depletion leads to failure of the ATP-dependent **$\\text{Na}^+/\\text{K}^+$ pump**:
-     - Sodium and water accumulate inside cells $\\to$ **cellular swelling and intracellular edema**.
+   - ATP depletion leads to failure of the ATP-dependent **Na⁺/K⁺ pump**:
+     - Sodium and water accumulate inside cells → **cellular swelling and intracellular edema**.
      - Potassium leaks out into the extracellular space.
    - Breakdown of glycogen, accelerated proteolysis, and lipolysis.
    - Lysosomal membranes rupture, releasing hydrolytic enzymes that cause autolysis and cell death.
 
 2. **Effects of Splanchnic Vasoconstriction (Box 9.2):**
    - Selective sympathetic vasoconstriction diverts blood away from the splanchnic circulation to preserve cerebral and coronary perfusion.
-   - Leads to mucosal ischemia of the stomach and duodenum $\\to$ acute stress ulceration (**Curling's ulcer**).
+   - Leads to mucosal ischemia of the stomach and duodenum → acute stress ulceration (**Curling's ulcer**).
    - Breakdown of the gut mucosal barrier allows **bacterial translocation** and absorption of endotoxins from the bowel lumen into the portal and systemic circulation, converting simple shock into severe sepsis.
    - Ischemic pancreas releases **Myocardial Depressant Factor (MDF)**, which severely depresses cardiac contractility.
 
@@ -57,7 +57,7 @@ Shock is defined as an acute, life-threatening state of generalized systemic hyp
    - **Lungs:** Shock lung / Acute Respiratory Distress Syndrome (ARDS); loss of pulmonary surfactant, non-cardiogenic pulmonary edema, ventilation-perfusion mismatch, refractory hypoxemia.
    - **Heart:** Myocardial ischemia, subendocardial necrosis, arrhythmias, cardiogenic collapse.
    - **Brain:** Cerebral hypoxia, confusion, stupor, coma, irreversible cortical damage.
-   - **Kidneys:** Renal cortical ischemia $\\to$ Acute Tubular Necrosis (ATN) presenting with oliguria ($<30\\text{ mL/hr}$) and progressive anuria.
+   - **Kidneys:** Renal cortical ischemia → Acute Tubular Necrosis (ATN) presenting with oliguria (<30 mL/hr) and progressive anuria.
    - **Liver:** Centrilobular ischemic necrosis, hepatic jaundice, impaired clearance of lactate and drugs.
    - **GIT:** Stress erosions, paralytic ileus, mesenteric ischemia, and sepsis.
             """,
@@ -68,9 +68,9 @@ Shock is defined as an acute, life-threatening state of generalized systemic hyp
    - Most common type in surgery and trauma; caused by loss of intravascular circulating volume.
    - Causes: Hemorrhage, plasma loss (burns), dehydration (vomiting, diarrhea, intestinal obstruction).
    - **Severity of Hypovolemic Shock (Box 9.4):**
-     - *Mild Shock:* Blood loss $<1\\text{ liter}$ ($<20\\%$ blood volume); pale and cold peripheries, normal blood pressure, mild compensatory tachycardia.
-     - *Moderate Shock:* Blood loss $1–2\\text{ liters}$ ($20–40\\%$ blood volume); sweating, rapid thready pulse, systolic BP $80–100\\text{ mmHg}$, oliguria.
-     - *Severe Shock:* Blood loss $>2\\text{ liters}$ ($>40\\%$ blood volume); marked tachycardia ($>120\\text{ bpm}$) or terminal bradycardia, unrecordable blood pressure, cold clammy extremities, stupor, anuria.
+     - *Mild Shock:* Blood loss <1 liter (<20% blood volume); pale and cold peripheries, normal blood pressure, mild compensatory tachycardia.
+     - *Moderate Shock:* Blood loss 1–2 liters (20–40% blood volume); sweating, rapid thready pulse, systolic BP 80–100 mmHg, oliguria.
+     - *Severe Shock:* Blood loss >2 liters (>40% blood volume); marked tachycardia (>120 bpm) or terminal bradycardia, unrecordable blood pressure, cold clammy extremities, stupor, anuria.
 
 2. **Cardiogenic Shock:**
    - Failure of the cardiac pump mechanism despite adequate circulating blood volume.
@@ -85,8 +85,8 @@ Shock is defined as an acute, life-threatening state of generalized systemic hyp
 4. **Septic Shock:**
    - Severe systemic infection, predominantly caused by Gram-negative bacilli (*E. coli*, *Klebsiella*, *Proteus*, *Pseudomonas*, *Bacteroides*) and Gram-positive cocci.
    - Two Clinical Phases:
-     - *Early Warm Shock:* Bacterial endotoxins cause widespread cutaneous vasodilatation $\\to$ skin is warm and pink, high fever with chills/rigors, bounding pulse, hyperdynamic circulation.
-     - *Late Cold Shock:* Persistent toxemia causes myocardial depression, capillary leak, and severe vasoconstriction $\\to$ cold, clammy skin, profound hypotension, hypothermia, oliguria.
+     - *Early Warm Shock:* Bacterial endotoxins cause widespread cutaneous vasodilatation → skin is warm and pink, high fever with chills/rigors, bounding pulse, hyperdynamic circulation.
+     - *Late Cold Shock:* Persistent toxemia causes myocardial depression, capillary leak, and severe vasoconstriction → cold, clammy skin, profound hypotension, hypothermia, oliguria.
 
 5. **Anaphylactic Shock:**
    - Severe IgE-mediated type I hypersensitivity reaction causing massive degranulation of mast cells and basophils (histamine, leukotrienes).
@@ -95,14 +95,14 @@ Shock is defined as an acute, life-threatening state of generalized systemic hyp
             "cvp_monitoring": """
 **Central Venous Pressure (CVP) Monitoring:**
 - **Principle:** CVP measures the pressure in the right atrium and vena cava, reflecting the relationship between circulating blood volume and right ventricular cardiac compliance.
-- **Normal Value:** **$5–10\\text{ cm }\\text{H}_2\\text{O}$**.
+- **Normal Value:** **5–10 cm H₂O**.
 - **Technique:**
   - Central venous cannula placed into the subclavian vein or internal jugular vein with its tip at the cavoatrial junction.
   - Connected to a water manometer via a 3-way stopcock.
   - **Zero Reference Point:** The zero mark of the manometer must be positioned exactly at the level of the **patient's mid-axillary line** (phlebostatic axis) (Fig. 9.2).
 - **Interpretation:**
-  - *Low CVP ($<5\\text{ cm }\\text{H}_2\\text{O}$):* Indicates hypovolemia; rapid IV fluid replacement is indicated.
-  - *Normal or High CVP ($>10–12\\text{ cm }\\text{H}_2\\text{O}$):* Indicates fluid overload or cardiogenic failure; IV fluids must be restricted.
+  - *Low CVP (<5 cm H₂O):* Indicates hypovolemia; rapid IV fluid replacement is indicated.
+  - *Normal or High CVP (>10–12 cm H₂O):* Indicates fluid overload or cardiogenic failure; IV fluids must be restricted.
 - **Complications of Central Venous Cannulation (Box 9.6):**
   1. Pneumothorax (most common with subclavian approach)
   2. Hemothorax
@@ -119,17 +119,17 @@ Shock is defined as an acute, life-threatening state of generalized systemic hyp
    - This causes marked renal retention of sodium and water and excretion of potassium.
    - Consequently, sodium and water requirements are reduced.
    - **Potassium Rule:** Because endogenous potassium is mobilized from operative tissue breakdown and renal excretion is impaired in early oliguria, **NO POTASSIUM is administered during the first 24 hours**.
-   - Standard 24-hour regimen in an adult: **$2000\\text{ mL}$** of fluid ($500\\text{ mL}$ of $0.9\\%$ Normal Saline + $1500\\text{ mL}$ of $5\\%$ Dextrose in water).
+   - Standard 24-hour regimen in an adult: **2000 mL** of fluid (500 mL of 0.9% Normal Saline + 1500 mL of 5% Dextrose in water).
 
 2. **After 24 Hours:**
    - Fluid requirement is calculated by measuring previous day's urine output and adding insensible losses and abnormal ongoing losses:
-     - Insensible losses (skin, lungs): $\\approx 1000\\text{ mL}$
-     - Normal urine output: $\\approx 1500\\text{ mL}$
-     - Total baseline fluid requirement: $\\mathbf{2500–3000\\text{ mL/day}}$
+     - Insensible losses (skin, lungs): ≈ 1000 mL
+     - Normal urine output: ≈ 1500 mL
+     - Total baseline fluid requirement: 2500–3000 mL/day
    - Electrolyte replacement:
-     - **Sodium:** $70–100\\text{ mmol/day}$
-     - **Potassium:** $40–60\\text{ mmol/day}$ (added only after adequate urine output $>30–40\\text{ mL/hr}$ is established).
-   - Additional losses (nasogastric aspiration, fistula, diarrhea, fever: add $500\\text{ mL}$ per $1^\\circ\\text{C}$ temperature elevation $>37^\\circ\\text{C}$) are replaced volume-for-volume with appropriate electrolyte solutions.
+     - **Sodium:** 70–100 mmol/day
+     - **Potassium:** 40–60 mmol/day (added only after adequate urine output >30–40 mL/hr is established).
+   - Additional losses (nasogastric aspiration, fistula, diarrhea, fever: add 500 mL per 1°C temperature elevation >37°C) are replaced volume-for-volume with appropriate electrolyte solutions.
             """,
             "crystalloids_vs_colloids": """
 **Crystalloids vs. Colloids in Fluid Resuscitation (Box 9.12):**
@@ -137,29 +137,29 @@ Shock is defined as an acute, life-threatening state of generalized systemic hyp
 | Feature | Crystalloids | Colloids |
 | :--- | :--- | :--- |
 | **Composition** | Aqueous solutions of mineral salts or small water-soluble molecules | High-molecular-weight substances (proteins, starch, gelatin) dissolved in water |
-| **Common Examples** | Ringer's Lactate (Hartmann's), Normal Saline ($0.9\\%$), $5\\%$ Dextrose, Isolyte G/M/E | Natural (Albumin, FFP); Synthetic (Dextran 40/70, Gelatins/Haemaccel, HES) |
-| **Intravascular Persistence** | Short ($75–80\\%$ extravasates into interstitial space within 1 hour) | Prolonged ($2–6\\text{ hours}$ in circulation due to oncotic pressure) |
-| **Volume Required** | $3\\text{ mL}$ of crystalloid needed for every $1\\text{ mL}$ of blood lost | $1\\text{ mL}$ of colloid expands volume by $\\approx 1\\text{ mL}$ |
+| **Common Examples** | Ringer's Lactate (Hartmann's), Normal Saline (0.9%), 5% Dextrose, Isolyte G/M/E | Natural (Albumin, FFP); Synthetic (Dextran 40/70, Gelatins/Haemaccel, HES) |
+| **Intravascular Persistence** | Short (75–80% extravasates into interstitial space within 1 hour) | Prolonged (2–6 hours in circulation due to oncotic pressure) |
+| **Volume Required** | 3 mL of crystalloid needed for every 1 mL of blood lost | 1 mL of colloid expands volume by ≈ 1 mL |
 | **Adverse Effects** | Hyperchloremic acidosis (large-volume Normal Saline), peripheral/pulmonary edema | Anaphylactoid reactions, coagulopathy (interferes with platelet aggregation), renal impairment |
 | **Cost & Availability** | Inexpensive, readily available, long shelf-life | Expensive, limited availability, potential infection risk (natural colloids) |
             """,
             "acid_base_and_bicarbonate": """
 **Acid-Base Disorders & Sodium Bicarbonate Therapy:**
 - **Normal Arterial Blood Gas (ABG) Values (Box 9.15):**
-  - $\\text{pH}$: $7.35–7.45$
-  - $\\text{PaO}_2$: $80–100\\text{ mmHg}$
-  - $\\text{PaCO}_2$: $35–45\\text{ mmHg}$
-  - $\\text{HCO}_3^-$ (Standard Bicarbonate): $22–26\\text{ mEq/L}$
-  - Base Excess / Base Deficit (BE): $-2 \\text{ to } +2\\text{ mEq/L}$
-  - Anion Gap: $12–18\\text{ mEq/L}$
+  - pH: 7.35–7.45
+  - PaO₂: 80–100 mmHg
+  - PaCO₂: 35–45 mmHg
+  - HCO₃⁻ (Standard Bicarbonate): 22–26 mEq/L
+  - Base Excess / Base Deficit (BE): -2 to +2 mEq/L
+  - Anion Gap: 12–18 mEq/L
 
 **Metabolic Acidosis in Shock:**
-- Characterized by $\\text{pH} < 7.35$, $\\text{HCO}_3^- < 22\\text{ mEq/L}$, and a negative base excess (Base Deficit).
+- Characterized by pH < 7.35, HCO₃⁻ < 22 mEq/L, and a negative base excess (Base Deficit).
 - Primary treatment is rapid restoration of microvascular tissue perfusion with balanced crystalloids (Ringer's Lactate) and oxygenation.
-- **Sodium Bicarbonate ($\text{NaHCO}_3$) Administration Formula:**
-  - Indicated only for severe metabolic acidosis ($\text{pH} < 7.20$ or base deficit $>10\\text{ mEq/L}$).
-  $$\\text{HCO}_3^- \\text{ Requirement (mmol)} = 0.3 \\times \\text{Body Weight (kg)} \\times \\text{Base Deficit (mmol/L)}$$
-  - $1\\text{ mL}$ of $7.5\\%$ Sodium Bicarbonate solution contains $0.9\\text{ mmol}$ of bicarbonate.
+- **Sodium Bicarbonate (NaHCO₃) Administration Formula:**
+  - Indicated only for severe metabolic acidosis (pH < 7.20 or base deficit >10 mEq/L).
+  $$HCO₃⁻ Requirement (mmol) = 0.3 × Body Weight (kg) × Base Deficit (mmol/L)$$
+  - 1 mL of 7.5% Sodium Bicarbonate solution contains 0.9 mmol of bicarbonate.
   - **Surgical Dictum:** Administer only **half** of the calculated dose slowly over 1 to 2 hours, and re-evaluate arterial blood gas before repeating.
 
 **Harmful Effects of Rapid & Excessive Bicarbonate Administration (Box 9.14):**
@@ -167,7 +167,7 @@ Shock is defined as an acute, life-threatening state of generalized systemic hyp
 2. **Hypocalcemia:** Decreases ionized calcium, causing tetany and cardiac arrhythmias.
 3. **Hyperosmolarity & Hypernatremia:** Precipitates volume overload and intracranial hemorrhage.
 4. **Impaired Tissue Oxygen Delivery:** Shifts the oxyhemoglobin dissociation curve to the left (Bohr effect), impeding oxygen unloading at the capillary level.
-5. **Paradoxical Intracellular & CSF Acidosis:** Bicarbonate combines with $\\text{H}^+$ to generate $\\text{CO}_2$. Lipophilic $\\text{CO}_2$ diffuses rapidly across cell membranes and the blood-brain barrier while polar $\\text{HCO}_3^-$ does not, worsening intracellular and cerebral acidosis.
+5. **Paradoxical Intracellular & CSF Acidosis:** Bicarbonate combines with H⁺ to generate CO₂. Lipophilic CO₂ diffuses rapidly across cell membranes and the blood-brain barrier while polar HCO₃⁻ does not, worsening intracellular and cerebral acidosis.
             """
         },
         "viva_pearls": [
@@ -210,9 +210,9 @@ Shock is defined as an acute, life-threatening state of generalized systemic hyp
      - *Mechanisms:* Caused by **wound infection and bacterial sloughing**, leading to septic liquefaction and erosion of a blood vessel wall, or mechanical pressure erosion by a rigid drainage tube.
 
 4. **Depending upon Volume of Blood Loss:**
-   - *Mild Hemorrhage:* Blood loss $<500\\text{ mL}$ ($<10\\%$ blood volume); physiological vasoconstriction maintains normal pulse and blood pressure.
-   - *Moderate Hemorrhage:* Blood loss $500–1000\\text{ mL}$ ($10–20\\%$ blood volume); tachycardia, mild hypotension, cold clammy extremities.
-   - *Severe Hemorrhage:* Blood loss $>1000\\text{ mL}$ ($>20\\%$ blood volume); thready pulse, profound hypotension, oliguria progressing to ischemic organ damage.
+   - *Mild Hemorrhage:* Blood loss <500 mL (<10% blood volume); physiological vasoconstriction maintains normal pulse and blood pressure.
+   - *Moderate Hemorrhage:* Blood loss 500–1000 mL (10–20% blood volume); tachycardia, mild hypotension, cold clammy extremities.
+   - *Severe Hemorrhage:* Blood loss >1000 mL (>20% blood volume); thready pulse, profound hypotension, oliguria progressing to ischemic organ damage.
 
 5. **Depending upon Speed of Blood Loss:**
    - *Acute Hemorrhage:* Sudden massive blood loss over minutes or hours (trauma, ruptured aneurysm).
@@ -220,19 +220,19 @@ Shock is defined as an acute, life-threatening state of generalized systemic hyp
             """,
             "blood_loss_estimation_and_control": """
 **Estimation of Surgical Blood Loss (Box 8.1A):**
-- **Fist-Sized Clot:** Represents approximately **$500\\text{ mL}$** of blood.
-- **Swab & Sponge Weighing:** Every **$1\\text{ g}$** increase in weight of a used surgical swab over its dry weight corresponds to **$1\\text{ mL}$** of blood loss.
+- **Fist-Sized Clot:** Represents approximately **500 mL** of blood.
+- **Swab & Sponge Weighing:** Every **1 g** increase in weight of a used surgical swab over its dry weight corresponds to **1 mL** of blood loss.
 - **Closed Fracture Blood Sequestration:**
-  - Closed fracture of Arm (Humerus): $500–1000\\text{ mL}$
-  - Closed fracture of Leg (Tibia): $500–1500\\text{ mL}$
-  - Closed fracture of Thigh (Femur): $1000–2000\\text{ mL}$
-  - Fracture of Pelvis: $2000–5000\\text{ mL}$
+  - Closed fracture of Arm (Humerus): 500–1000 mL
+  - Closed fracture of Leg (Tibia): 500–1500 mL
+  - Closed fracture of Thigh (Femur): 1000–2000 mL
+  - Fracture of Pelvis: 2000–5000 mL
 
 **Methods of Controlling Hemorrhage (Box 8.2):**
 1. **Temporary / First-Aid Measures:**
    - *Pressure and Packing:* Direct manual pressure and firm sterile packing is the cornerstone first-aid treatment. Packs applied in the field must be removed in the operating theatre.
    - *Limb Elevation:* Elevating the bleeding part above the heart reduces hydrostatic pressure (e.g. reverse Trendelenburg position reduces thyroid bleeding; Trendelenburg position stops bleeding from ruptured lower limb varicose veins).
-   - *Tourniquets:* Applied on limbs only as a last resort; pneumatic cuff inflated $50\\text{ mmHg}$ above systolic BP, maintained for a maximum of **$45–60\\text{ minutes}$** to prevent ischemic muscle necrosis. Contraindicated in peripheral vascular disease.
+   - *Tourniquets:* Applied on limbs only as a last resort; pneumatic cuff inflated 50 mmHg above systolic BP, maintained for a maximum of **45–60 minutes** to prevent ischemic muscle necrosis. Contraindicated in peripheral vascular disease.
 2. **Definitive Operative Measures:**
    - *Artery Forceps & Suture Ligation:* Accurate grasping of the bleeding vessel tip with hemostatic forceps followed by silk or absorbable suture ligature or transfixion stitch.
    - *Diathermy Coagulation:* Monopolar or bipolar electrocoagulation for small vessels and capillary beds.
@@ -245,26 +245,26 @@ Shock is defined as an acute, life-threatening state of generalized systemic hyp
             "blood_components_and_banking": """
 **Blood Banking, Preservation & Component Therapy:**
 - **Blood Collection & Anticoagulant Storage:**
-  - Donor blood ($350\\text{ mL}$ or $450\\text{ mL}$) is collected into sterile plastic bags containing anticoagulant solutions:
-    - **ACD (Acid Citrate Dextrose) / CPD (Citrate Phosphate Dextrose):** Allows red cell storage at **$2–6^\\circ\\text{C}$ for 21 days**.
+  - Donor blood (350 mL or 450 mL) is collected into sterile plastic bags containing anticoagulant solutions:
+    - **ACD (Acid Citrate Dextrose) / CPD (Citrate Phosphate Dextrose):** Allows red cell storage at **2–6°C for 21 days**.
     - **CPDA-1 (Citrate Phosphate Dextrose Adenine):** Adenine preserves ATP levels, extending shelf life to **35 days**.
     - **SAGM (Saline-Adenine-Glucose-Mannitol):** Extends PRBC shelf life up to **42 days**.
 - **Indications for Specific Blood Components:**
   1. **Packed Red Blood Cells (PRBCs):**
-     - Prepared by centrifuging whole blood and removing $80\\%$ of plasma; hematocrit $55–65\\%$.
-     - Indicated in chronic surgical anemia ($\text{Hb} < 7–8\\text{ g/dL}$) or active acute blood loss.
+     - Prepared by centrifuging whole blood and removing 80% of plasma; hematocrit 55–65%.
+     - Indicated in chronic surgical anemia (Hb < 7–8 g/dL) or active acute blood loss.
      - **Advantage in Congestive Heart Failure (CHF) and Renal Failure:** Delivers oxygen-carrying erythrocytes without an osmotic plasma volume load, preventing circulatory overload (pulmonary edema).
-     - $1\\text{ unit}$ PRBC raises adult hemoglobin by $\\approx 1\\text{ g/dL}$ and hematocrit by $3\\%$.
+     - 1 unit PRBC raises adult hemoglobin by ≈ 1 g/dL and hematocrit by 3%.
   2. **Fresh Frozen Plasma (FFP):**
      - Separated and frozen within 8 hours; contains all coagulation factors (including labile Factors V and VIII) and fibrinogen.
-     - Indications: Massive transfusion, documented coagulopathy ($\text{INR} > 1.5$), liver disease, urgent reversal of warfarin.
+     - Indications: Massive transfusion, documented coagulopathy (INR > 1.5), liver disease, urgent reversal of warfarin.
   3. **Platelet Concentrates (PRP / RDP / SDP):**
-     - Stored at **room temperature ($20–24^\\circ\\text{C}$)** under continuous gentle agitation (never refrigerated).
-     - Indications: Severe thrombocytopenia with bleeding or preoperative threshold ($<50,000/\\mu\\text{L}$ for major surgery; $<100,000/\\mu\\text{L}$ for neurosurgery/ophthalmic surgery).
+     - Stored at **room temperature (20–24°C)** under continuous gentle agitation (never refrigerated).
+     - Indications: Severe thrombocytopenia with bleeding or preoperative threshold (<50,000/µL for major surgery; <100,000/µL for neurosurgery/ophthalmic surgery).
   4. **Cryoprecipitate:**
-     - Precipitate harvested from thawing FFP at $4^\\circ\\text{C}$.
+     - Precipitate harvested from thawing FFP at 4°C.
      - Highly concentrated in **Fibrinogen, Factor VIII, von Willebrand Factor, and Factor XIII**.
-     - Indications: Hypofibrinogenemia ($<100–150\\text{ mg/dL}$), Hemophilia A, von Willebrand disease.
+     - Indications: Hypofibrinogenemia (<100–150 mg/dL), Hemophilia A, von Willebrand disease.
             """,
             "transfusion_complications": """
 **Complications of Blood Transfusion (Box 8.7):**
@@ -277,13 +277,13 @@ Shock is defined as an acute, life-threatening state of generalized systemic hyp
 
 2. **Immediate Physical / Metabolic Complications:**
    - *Transfusion-Associated Circulatory Overload (TACO):* Hydrostatic volume overload in elderly or cardiac patients; hypertension, elevated JVP, pulmonary edema.
-   - *Hypothermia:* Cold stored blood ($4^\\circ\\text{C}$) impairs coagulation enzyme kinetics and triggers ventricular arrhythmias.
+   - *Hypothermia:* Cold stored blood (4°C) impairs coagulation enzyme kinetics and triggers ventricular arrhythmias.
 
-3. **Massive Transfusion Complications (Replacement of $\\ge 1$ blood volume within 24 hours):**
-   - **Citrate Toxicity & Hypocalcemia:** Citrate anticoagulant chelates circulating ionized calcium $\\to$ perioral numbness, Chvostek's sign, tetany, prolonged QT interval, myocardial depression. Treat with $10\\%$ **Calcium Gluconate** IV.
+3. **Massive Transfusion Complications (Replacement of ≥ 1 blood volume within 24 hours):**
+   - **Citrate Toxicity & Hypocalcemia:** Citrate anticoagulant chelates circulating ionized calcium → perioral numbness, Chvostek's sign, tetany, prolonged QT interval, myocardial depression. Treat with 10% **Calcium Gluconate** IV.
    - **Hyperkalemia:** Potassium leaks out from aging RBCs into the preservative fluid during storage; massive infusion triggers peaked T waves and ventricular fibrillation.
    - **Dilutional Coagulopathy & Thrombocytopenia:** Dilution of clotting factors and platelets by crystalloids and red cells.
-   - **Acidosis:** Stored blood has low pH ($6.8–7.0$) due to ongoing red cell anaerobic metabolism and lactic acid production.
+   - **Acidosis:** Stored blood has low pH (6.8–7.0) due to ongoing red cell anaerobic metabolism and lactic acid production.
 
 4. **Delayed Complications:**
    - *Infectious Disease Transmission:* Hepatitis B, Hepatitis C, HIV, Syphilis, Malaria, Cytomegalovirus (CMV).
@@ -298,14 +298,14 @@ Shock is defined as an acute, life-threatening state of generalized systemic hyp
    - *Vitamin K Deficiency:* Seen in obstructive jaundice (impaired fat-soluble vitamin absorption), prolonged antibiotic therapy, and malnutrition. Depletes Vitamin K-dependent factors (**II, VII, IX, X**).
      - *Preoperative Management:* Inject **Vitamin K 10 mg IM or IV daily for 3 days** prior to surgery.
    - *Warfarin Anticoagulation:* Reversible by holding warfarin, administering IV Vitamin K, or infusing Fresh Frozen Plasma (FFP) / Prothrombin Complex Concentrate (PCC) for emergency surgery.
-   - *Heparin Anticoagulation:* Reversible by **Protamine Sulfate** ($1\\text{ mg}$ neutralizes $100\\text{ units}$ of heparin).
+   - *Heparin Anticoagulation:* Reversible by **Protamine Sulfate** (1 mg neutralizes 100 units of heparin).
 
 2. **Congenital Bleeding Disorders:**
    - *Hemophilia A (Factor VIII Deficiency):* X-linked recessive, prolonged aPTT, normal PT and bleeding time.
-     - *Preoperative Management:* Infuse **Factor VIII concentrate** to achieve $80–100\\%$ normal activity prior to major surgery, or Cryoprecipitate if concentrate is unavailable.
+     - *Preoperative Management:* Infuse **Factor VIII concentrate** to achieve 80–100% normal activity prior to major surgery, or Cryoprecipitate if concentrate is unavailable.
    - *Hemophilia B (Factor IX Deficiency / Christmas Disease):* X-linked recessive, prolonged aPTT. Preoperative Factor IX concentrate or FFP.
    - *von Willebrand Disease (vWD):* Defect in von Willebrand factor causing defective platelet adhesion; prolonged bleeding time and prolonged aPTT.
-     - *Preoperative Management:* **DDAVP (Desmopressin $0.3\\text{ }\\mu\\text{g/kg}$ IV)** stimulates release of vWF and Factor VIII from endothelial Weibel-Palade bodies; or infuse Cryoprecipitate / Factor VIII-vWF concentrate.
+     - *Preoperative Management:* **DDAVP (Desmopressin 0.3 µg/kg IV)** stimulates release of vWF and Factor VIII from endothelial Weibel-Palade bodies; or infuse Cryoprecipitate / Factor VIII-vWF concentrate.
             """
         },
         "viva_pearls": [
@@ -347,11 +347,11 @@ Shock is defined as an acute, life-threatening state of generalized systemic hyp
    - **Septicemia:** Rapid multiplication of virulent bacteria and continuous release of their toxins in the bloodstream, producing systemic toxicity (high swinging fever, rigors, tachycardia, hypotension).
    - **Toxemia:** Circulating bacterial toxins in the blood without circulating bacteria (e.g. Tetanus, Diphtheria, Gas Gangrene).
    - **Pyemia:** Septicemia in which infected emboli/thrombi are carried in the bloodstream and lodge in distant capillary beds, producing **multiple metastatic pyemic abscesses** (lungs, liver, brain, joints); classically seen in malnourished children infected with *S. aureus*, characterized by deep-seated abscesses with minimal local inflammatory signs.
-   - **SIRS Criteria (Box 3.3):** Systemic Inflammatory Response Syndrome manifested by $\\ge 2$ of:
-     - Temp $>38^\\circ\\text{C}$ or $<36^\\circ\\text{C}$
-     - Heart rate $>90\\text{ bpm}$
-     - Respiratory rate $>20\\text{ bpm}$ or $\\text{PaCO}_2 < 32\\text{ mmHg}$
-     - Total Leukocyte Count $>12,000/\\mu\\text{L}$, $<4000/\\mu\\text{L}$, or $>10\\%$ immature band forms.
+   - **SIRS Criteria (Box 3.3):** Systemic Inflammatory Response Syndrome manifested by ≥ 2 of:
+     - Temp >38°C or <36°C
+     - Heart rate >90 bpm
+     - Respiratory rate >20 bpm or PaCO₂ < 32 mmHg
+     - Total Leukocyte Count >12,000/µL, <4000/µL, or >10% immature band forms.
    - **Multiple Organ Dysfunction Syndrome (MODS / MSOF, Box 3.4):** Progressive, reversible dysfunction of two or more organ systems in an acutely ill patient.
             """,
             "furuncle_and_danger_area_of_face": """
@@ -425,7 +425,7 @@ Shock is defined as an acute, life-threatening state of generalized systemic hyp
 - **Complications (Box 3.12):** Laryngeal edema, Stridor, Mediastinitis (tracking down retrovisceral / danger space), Septicemia.
 - **Management:**
   1. *Airway Management:* Absolute top priority. Early awake fiberoptic nasotracheal intubation or emergency bedside tracheostomy.
-  2. *Intravenous Antibiotics:* Parenteral Crystalline Penicillin G ($20–40\\text{ lac units}$ IV 6-hourly) + Metronidazole ($500\\text{ mg}$ IV 8-hourly) or Co-amoxiclav.
+  2. *Intravenous Antibiotics:* Parenteral Crystalline Penicillin G (20–40 lac units IV 6-hourly) + Metronidazole (500 mg IV 8-hourly) or Co-amoxiclav.
   3. *Surgical Decompression:*
      - Indicated if no rapid improvement with antibiotics or airway compromise threatens.
      - **Curved Submandibular Collar Incision:** Placed two fingerbreadths below the lower border of the mandible from angle to angle.
@@ -436,7 +436,7 @@ Shock is defined as an acute, life-threatening state of generalized systemic hyp
             "cancrum_oris": """
 **Cancrum Oris (Noma, Box 3.14):**
 - **Definition:** A devastating, rapidly spreading gangrenous stomatitis causing extensive, full-thickness destruction of the oral mucosa, lips, cheeks, and underlying facial bones.
-- **Clinical Substrate:** Exclusively affects severely malnourished, debilitated young children ($2–6\\text{ years}$) in developing regions, typically following an acute debilitating infectious illness (most commonly **Measles**, followed by Typhoid, Malaria, or Tuberculosis).
+- **Clinical Substrate:** Exclusively affects severely malnourished, debilitated young children (2–6 years) in developing regions, typically following an acute debilitating infectious illness (most commonly **Measles**, followed by Typhoid, Malaria, or Tuberculosis).
 - **Microbiology:** Symbiotic infection between *Borrelia vincentii* (spirochete) and *Fusobacterium necrophorum* (fusiform bacillus).
 - **Clinical Course:**
   - Begins as a small, tender, ulcerated papule on the gingiva or inner cheek mucosa.
@@ -446,7 +446,7 @@ Shock is defined as an acute, life-threatening state of generalized systemic hyp
 - **Management:**
   1. Aggressive nutritional rehabilitation (high-protein, vitamins A, B, C, zinc).
   2. Broad-spectrum antibiotics: Parenteral Penicillin G and Metronidazole.
-  3. Oral hygiene with hydrogen peroxide ($1.5\\%$) and chlorhexidine mouthwashes.
+  3. Oral hygiene with hydrogen peroxide (1.5%) and chlorhexidine mouthwashes.
   4. Minimal gentle debridement of loose bony sequestra.
   5. Delayed staged plastic reconstruction (local/distant flaps) for severe facial deformities and trismus once acute infection and malnutrition are corrected.
             """
@@ -474,7 +474,7 @@ Shock is defined as an acute, life-threatening state of generalized systemic hyp
 **Pathology & Clinical Features of an Abscess:**
 - **Definition:** A localized collection of pus in a newly formed cavity produced by tissue necrosis and liquefaction.
 - **Pathogenesis:**
-  1. Bacterial invasion (*Staphylococcus aureus* in $>80\\%$) triggers intense acute inflammation.
+  1. Bacterial invasion (*Staphylococcus aureus* in >80%) triggers intense acute inflammation.
   2. Large numbers of polymorphonuclear leukocytes (PMNs) migrate to the site.
   3. Dying PMNs release potent proteolytic enzymes (collagenases, elastases, leukoproteases) that cause **liquefactive necrosis** of tissue parenchyma, converting cellular debris and dead neutrophils into pus.
   4. The surrounding tissue forms a protective fibrinous and cellular boundary called the **Pyogenic Membrane** (composed of fibrin, leukocytes, and capillary loops).
@@ -546,8 +546,8 @@ Shock is defined as an acute, life-threatening state of generalized systemic hyp
 | :--- | :--- | :--- | :--- | :--- |
 | **I** | **Clean** | Elective, uninfected operative wound; no acute inflammation encountered; respiratory, alimentary, genital, or urinary tract **not entered**. Primary closure. | **< 2%** | Thyroidectomy, elective inguinal hernia repair, mastectomy, lymph node biopsy. |
 | **II** | **Clean-Contaminated** | Operative wound in which respiratory, alimentary, genital, or urinary tract is **entered under controlled elective conditions** without unusual contamination or spillage. | **5–10%** | Elective cholecystectomy, elective gastrectomy, appendectomy for non-perforated appendicitis. |
-| **III** | **Contaminated** | Open fresh accidental traumatic wounds ($<4–6\\text{ hours}$ old); operations with major gross break in sterile technique; uncontrolled GI spillage; acute non-purulent inflammation. | **15–20%** | Perforated peptic ulcer, acute inflamed non-gangrenous appendicitis, penetrating trauma seen early. |
-| **IV** | **Dirty / Infected** | Old traumatic wounds ($>4–6\\text{ hours}$) with devitalized tissue; established clinical infection, perforated viscera, or frank purulent collections. | **> 50%** | Incision and drainage of an abscess, fecal peritonitis from perforated diverticulum or colon trauma. |
+| **III** | **Contaminated** | Open fresh accidental traumatic wounds (<4–6 hours old); operations with major gross break in sterile technique; uncontrolled GI spillage; acute non-purulent inflammation. | **15–20%** | Perforated peptic ulcer, acute inflamed non-gangrenous appendicitis, penetrating trauma seen early. |
+| **IV** | **Dirty / Infected** | Old traumatic wounds (>4–6 hours) with devitalized tissue; established clinical infection, perforated viscera, or frank purulent collections. | **> 50%** | Incision and drainage of an abscess, fecal peritonitis from perforated diverticulum or colon trauma. |
             """,
             "sources_of_infection": """
 **Sources of Surgical Wound Infection (Box 3.5):**
@@ -577,10 +577,10 @@ Infection occurring within **30 days** of an operative procedure (or within **90
    - Preoperative antiseptic bathing using chlorhexidine gluconate soap.
    - **Hair Removal Policy:** Shaving with razor blades is strictly contraindicated (creates microscopic epidermal nicks that colonize with bacteria); clip hair immediately prior to surgery using electric clippers with disposable single-use heads.
 2. **Intraoperative Measures:**
-   - *Antimicrobial Prophylaxis:* Administer appropriate IV antibiotic within **30 to 60 minutes prior to surgical incision** (at induction of anesthesia); redose if surgery exceeds two half-lives of the antibiotic or if blood loss exceeds $1500\\text{ mL}$.
-   - *Surgical Skin Preparation:* Chlorhexidine gluconate ($2\\%$) in **$70\\%$ isopropyl alcohol** (superior to aqueous povidone-iodine).
-   - *Normothermia:* Maintain core body temperature **$> 36^\\circ\\text{C}$** with forced-air warming blankets.
-   - *Hyperoxygenation:* Maintain intraoperative $\\text{FiO}_2 = 0.80$ to optimize neutrophil oxidative burst killing.
+   - *Antimicrobial Prophylaxis:* Administer appropriate IV antibiotic within **30 to 60 minutes prior to surgical incision** (at induction of anesthesia); redose if surgery exceeds two half-lives of the antibiotic or if blood loss exceeds 1500 mL.
+   - *Surgical Skin Preparation:* Chlorhexidine gluconate (2%) in **70% isopropyl alcohol** (superior to aqueous povidone-iodine).
+   - *Normothermia:* Maintain core body temperature **> 36°C** with forced-air warming blankets.
+   - *Hyperoxygenation:* Maintain intraoperative FiO₂ = 0.80 to optimize neutrophil oxidative burst killing.
 3. **Postoperative Care:**
    - Maintain sterile dressing over closed incisions for **48 hours** until epithelial sealing is complete.
             """
@@ -606,17 +606,17 @@ Infection occurring within **30 days** of an operative procedure (or within **90
         "sections": {
             "gas_gangrene": """
 **Gas Gangrene (Clostridial Myonecrosis):**
-- **Etiology:** *Clostridium perfringens* (formerly *C. welchii*) in **$80–90\\%$** of cases; also *C. septicum*, *C. novyi*, *C. histolyticum*. Gram-positive, anaerobic, spore-forming bacilli.
+- **Etiology:** *Clostridium perfringens* (formerly *C. welchii*) in **80–90%** of cases; also *C. septicum*, *C. novyi*, *C. histolyticum*. Gram-positive, anaerobic, spore-forming bacilli.
 - **Predisposing Conditions:** Contaminated compound fractures, severe crush injuries, deep missile/gunshot wounds, agricultural injuries soiled with soil or manure, and compromised arterial blood supply.
 - **Pathophysiology:**
-  1. Low tissue oxidation-reduction potential ($Eh$) in devitalized, ischemic muscle allows dormant anaerobic spores to germinate into vegetative bacilli.
+  1. Low tissue oxidation-reduction potential (Eh) in devitalized, ischemic muscle allows dormant anaerobic spores to germinate into vegetative bacilli.
   2. Release of lethal exotoxins:
      - **Alpha Toxin (Lecithinase C / Phospholipase C):** Cleaves membrane phospholipids, causing widespread lysis of erythrocytes (intravascular hemolysis), platelets, and capillary endothelial cells, leading to extensive microvascular thrombosis and ischemic muscle death.
      - *Theta Toxin:* Produces profound myocardial depression and circulatory collapse.
-  3. Clostridia ferment muscle carbohydrates (glycogen) to generate insoluble gases (**$\\text{CO}_2$ and $\\text{H}_2$**) that track along fascial planes.
+  3. Clostridia ferment muscle carbohydrates (glycogen) to generate insoluble gases (**CO₂ and H₂**) that track along fascial planes.
   4. On autopsy, extensive liver necrosis with gas bubbles is described as the **"foaming liver"**.
 - **Clinical Presentation:**
-  - Incubation period: Usually $1–3\\text{ days}$ (can be as short as 6 hours).
+  - Incubation period: Usually 1–3 days (can be as short as 6 hours).
   - **Sudden, agonizing, disproportionate pain** at the wound site out of all proportion to physical findings.
   - Tachycardia out of proportion to mild fever.
   - Patient is characteristically **anxious, terrified, and mentally alert** despite profound toxemia.
@@ -633,8 +633,8 @@ Infection occurring within **30 days** of an operative procedure (or within **90
      - The only life-saving intervention. Open all fascial compartments widely.
      - Aggressively excise all non-viable muscle until healthy, bleeding, contractile muscle fibers are reached.
      - Amputation of the limb is indicated if muscles are extensively destroyed.
-  2. *Antimicrobial Therapy:* High-dose IV Crystalline Penicillin G ($3–4\\text{ million units}$ IV 4-hourly) combined with IV Metronidazole ($500\\text{ mg}$ 8-hourly) or Clindamycin ($600–900\\text{ mg}$ 8-hourly to halt exotoxin synthesis).
-  3. *Hyperbaric Oxygen Therapy (HBOT):* $100\\%\\text{ O}_2$ at $2.5–3.0\\text{ atmospheres}$ in a multiplace chamber stops alpha-toxin production and kills vegetative anaerobes.
+  2. *Antimicrobial Therapy:* High-dose IV Crystalline Penicillin G (3–4 million units IV 4-hourly) combined with IV Metronidazole (500 mg 8-hourly) or Clindamycin (600–900 mg 8-hourly to halt exotoxin synthesis).
+  3. *Hyperbaric Oxygen Therapy (HBOT):* 100% O₂ at 2.5–3.0 atmospheres in a multiplace chamber stops alpha-toxin production and kills vegetative anaerobes.
   4. *Synergistic Gangrenes:* **Fournier's Gangrene** (necrotizing fasciitis of perineum/scrotum) and **Meleney's Gangrene** (postoperative bacterial synergistic gangrene).
             """,
             "tetanus": """
@@ -646,8 +646,8 @@ Infection occurring within **30 days** of an operative procedure (or within **90
   - Toxin cleaves synaptobrevin (VAMP), irreversibly blocking the exocytosis of inhibitory neurotransmitters (**GABA** and **Glycine**).
   - Loss of central inhibition leads to unchecked, continuous alpha motor neuron discharge, resulting in sustained muscular hypertonia and agonizing reflex spasms.
 - **Clinical Stages & Presentation:**
-  - *Incubation Period:* $3–21\\text{ days}$ (average 7–10 days; $<7\\text{ days}$ indicates severe disease).
-  - *Period of Onset:* Time from the first symptom (trismus) to the first generalized reflex spasm. A period of onset **$< 48\\text{ hours}$ indicates a very grave prognosis**.
+  - *Incubation Period:* 3–21 days (average 7–10 days; <7 days indicates severe disease).
+  - *Period of Onset:* Time from the first symptom (trismus) to the first generalized reflex spasm. A period of onset **< 48 hours indicates a very grave prognosis**.
   - **Trismus / Lockjaw:** Spasm of masseter muscles, inability to open mouth (earliest and most consistent sign).
   - **Risus Sardonicus:** Characteristic sardonic grimacing sneer due to sustained contraction of the *frontalis, orbicularis oris*, and *zygomaticus* facial muscles.
   - **Opisthotonos:** Severe tonic arching of the spine like a bow due to powerful extensor back muscle spasms.
@@ -665,9 +665,9 @@ Infection occurring within **30 days** of an operative procedure (or within **90
   1. *Nursing:* Dark, quiet, sound-proof isolated room to minimize sensory triggers.
   2. *Sedation & Spasm Control:* Rotation of sedatives (**Diazepam 10–20 mg IV, Phenobarbitone, Chlorpromazine rotated every 2 hours**) to prevent tolerance; IV Magnesium Sulfate; neuromuscular blockade (Vecuronium) and mechanical ventilation for severe spasms.
   3. *Airway Management:* Early elective **Tracheostomy** is life-saving to prevent asphyxia and aspiration pneumonia.
-  4. *Neutralize Toxin:* **Human Tetanus Immunoglobulin (HTIG $250–500\\text{ IU}$ IM)** given immediately (or $3000–6000\\text{ IU}$).
-  5. *Eradicate Bacilli:* Crystalline Penicillin G ($20–40\\text{ lac units}$ IV 6-hourly) or Metronidazole ($500\\text{ mg}$ IV 6-hourly) for 7–10 days; thorough wound debridement after antitoxin administration.
-  6. *Active Immunization:* Tetanus infection **does NOT confer immunity**; full course of Tetanus Toxoid ($0.5\\text{ mL}$ IM at 0, 4 weeks, and 6 months) must be administered.
+  4. *Neutralize Toxin:* **Human Tetanus Immunoglobulin (HTIG 250–500 IU IM)** given immediately (or 3000–6000 IU).
+  5. *Eradicate Bacilli:* Crystalline Penicillin G (20–40 lac units IV 6-hourly) or Metronidazole (500 mg IV 6-hourly) for 7–10 days; thorough wound debridement after antitoxin administration.
+  6. *Active Immunization:* Tetanus infection **does NOT confer immunity**; full course of Tetanus Toxoid (0.5 mL IM at 0, 4 weeks, and 6 months) must be administered.
   7. *WHO Immunization Schedule:* DPT at 6, 10, and 14 weeks; booster at 18 months, 5 years, and every 5 years thereafter.
             """
         },

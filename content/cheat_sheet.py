@@ -29,9 +29,9 @@ CHAPTERS = [
             "hemodynamics_and_shock_summary": """
 ### 1. Shock & Resuscitation Core Formulas & Cutoffs
 * **Hemodynamic Equations:**
-  * Blood Pressure: $BP = CO \\times PR$ (where $CO$ is Cardiac Output, $PR$ is Peripheral Resistance).
-  * Cardiac Output: $CO = SV \\times HR$ (Stroke Volume $\\times$ Heart Rate).
-  * Mean Arterial Pressure ($MAP$): $MAP = DBP + \\frac{1}{3}(SBP - DBP)$. Target in resuscitation: $\\ge 65\\text{ mmHg}$.
+  * Blood Pressure: BP = CO × PR (where CO is Cardiac Output, PR is Peripheral Resistance).
+  * Cardiac Output: CO = SV × HR (Stroke Volume × Heart Rate).
+  * Mean Arterial Pressure (MAP): MAP = DBP + 1/3 (SBP - DBP). Target in resuscitation: ≥ 65 mmHg.
 * **Hemodynamic Profiles by Shock Type:**
   * *Hypovolemic Shock:* CO ↓↓, SVR ↑↑, CVP ↓↓, PCWP ↓↓, Skin: Cold/Clammy.
   * *Cardiogenic Shock:* CO ↓↓↓, SVR ↑↑, CVP ↑↑, PCWP ↑↑, Skin: Cold/Cyanotic, JVP elevated.
@@ -39,9 +39,9 @@ CHAPTERS = [
   * *Neurogenic Shock:* CO Normal/↓, SVR ↓↓↓, Heart Rate: **Paradoxical Bradycardia**, Skin: Warm/Dry below spinal lesion.
   * *Anaphylactic Shock:* CO ↓, SVR ↓↓↓, Severe bronchospasm, laryngeal stridor, urticaria.
 * **Emergency Resuscitation Pearls:**
-  * Fluid of choice: **Ringer's Lactate (Hartmann's)** (avoids hyperchloremic metabolic acidosis seen with $0.9\\%\\text{ NaCl}$).
+  * Fluid of choice: **Ringer's Lactate (Hartmann's)** (avoids hyperchloremic metabolic acidosis seen with 0.9% NaCl).
   * Crystalloid vs Blood: In trauma Class III/IV hemorrhage, activate **Massive Transfusion Protocol (1:1:1 ratio of PRBC : FFP : Platelets)**.
-  * Parkland Burn Formula: $4\\text{ mL} \\times \\text{Weight (kg)} \\times \\%\\text{TBSA burned}$ of Ringer's Lactate in first 24 hours (half given in first 8 hours from time of burn injury, remainder over next 16 hours).
+  * Parkland Burn Formula: 4 mL × Weight (kg) × %TBSA burned of Ringer's Lactate in first 24 hours (half given in first 8 hours from time of burn injury, remainder over next 16 hours).
             """,
             "transfusion_reactions_matrix": """
 ### 2. Blood Transfusion Quick Reference Matrix
@@ -50,12 +50,12 @@ CHAPTERS = [
 | **Acute Hemolytic (AHTR)** | Within minutes | Clerical ABO mismatch; IgM complement lysis | Flank pain, fever, hypotension, hemoglobinuria | Stop unit immediately, IV fluids, Mannitol, return unit to blood bank |
 | **TRALI** | Within 6 hours | Donor anti-HLA antibodies attack recipient lung neutrophils | Sudden dyspnea, hypoxemia, bilateral non-cardiogenic pulmonary edema; **Normal CVP** | Lung-protective ventilation, ICU support; **Diuretics do NOT work** |
 | **TACO** | Within 6 hours | Fluid hydrostatic overload in elderly/cardiac patients | Hypertension, tachypnea, pulmonary edema, **Markedly Elevated JVP/CVP** | Sit patient upright, High-flow O₂, **IV Furosemide (40 mg)** |
-| **FNHTR** | During/shortly after | Cytokines released by donor leukocytes during storage | Temperature rise $\\ge 1^\\circ\\text{C}$, chills, shivering | Paracetamol, leukoreduced blood components |
+| **FNHTR** | During/shortly after | Cytokines released by donor leukocytes during storage | Temperature rise ≥ 1°C, chills, shivering | Paracetamol, leukoreduced blood components |
 | **Anaphylactic Reaction** | Seconds to minutes | Anti-IgA antibodies in IgA-deficient patient | Stridor, facial edema, bronchospasm, shock | **IM Adrenaline (0.5 mg 1:1,000 IM)**, airway support |
 * **Component Storage Cutoffs:**
-  * PRBCs: 35 days in CPDA-1, 42 days in SAGM ($2–6^\\circ\\text{C}$).
-  * Platelets: 5 days at room temperature ($20–24^\\circ\\text{C}$) under **constant gentle agitation** (never refrigerate).
-  * Fresh Frozen Plasma (FFP): 1 year stored frozen at $-18^\\circ\\text{C}$ or colder.
+  * PRBCs: 35 days in CPDA-1, 42 days in SAGM (2–6°C).
+  * Platelets: 5 days at room temperature (20–24°C) under **constant gentle agitation** (never refrigerate).
+  * Fresh Frozen Plasma (FFP): 1 year stored frozen at -18°C or colder.
             """,
             "surgical_infections_and_abscess": """
 ### 3. Surgical Infections & Drainage Dictums
@@ -129,7 +129,7 @@ CHAPTERS = [
             "sterilization_sutures_and_drains": """
 ### 8. Sterilization, Sutures & Surgical Drains Summary
 * **Sterilization Methods & Biological Indicators:**
-  * **Autoclave (Moist Heat):** $121^\\circ\\text{C}$ for 15 minutes at $15\\text{ psi}$ (or $134^\\circ\\text{C}$ for 3 minutes). Biological indicator: ***Geobacillus stearothermophilus*** spores.
+  * **Autoclave (Moist Heat):** 121°C for 15 minutes at 15 psi (or 134°C for 3 minutes). Biological indicator: ***Geobacillus stearothermophilus*** spores.
   * **Ethylene Oxide (EtO):** Low temperature gas for heat-sensitive optics/electronics. Biological indicator: ***Bacillus atrophaeus*** spores.
   * **Glutaraldehyde (Cidex 2%):** Requires **10 hours of complete immersion** for true sterilization (sporicidal); 20 minutes for high-level disinfection.
 * **Suture Material Essentials:**
@@ -138,7 +138,7 @@ CHAPTERS = [
   * *Prolene (Polypropylene):* Monofilament non-absorbable, lowest thrombogenicity; **gold standard for vascular anastomoses**.
   * *Silk:* Braided non-absorbable natural protein; high knot security but highest tissue reactivity.
 * **Surgical Drain Removal Cutoffs:**
-  * Closed suction drain (Jackson-Pratt / Redivac) post-mastectomy: Remove when output is $<30\\text{ mL}$ in a 24-hour period.
+  * Closed suction drain (Jackson-Pratt / Redivac) post-mastectomy: Remove when output is <30 mL in a 24-hour period.
   * T-Tube post-choledochotomy: Keep in place for **at least 10–14 days** to allow mature fibrous tract formation before removal.
             """,
             "thyroid_gland_master_summary": """
@@ -154,7 +154,7 @@ CHAPTERS = [
 * **Life-Threatening Post-Thyroidectomy Complications:**
   1. **Tense Neck Hematoma:** Venous bleeding under deep cervical fascia compressing trachea. **Immediate bedside action: Cut all skin and fascial sutures immediately at the bedside with scissors to evacuate clot before transfer to OT.**
   2. **Hypocalcemia / Tetany:** Injury or devascularization of parathyroid glands; presents 24–48 hours post-op with perioral tingling, **Chvostek's sign** (facial twitch on tapping facial nerve), and **Trousseau's sign** (carpopedal spasm with BP cuff). Treat with IV Calcium Gluconate (10 mL of 10% solution over 10 minutes).
-  3. **Thyroid Storm:** Hyperpyrexia ($>40^\\circ\\text{C}$), severe tachycardia, delirium. Medical management sequence: Beta-blocker (Propranolol) + Propylthiouracil (PTU) $\\to$ **give Lugol's iodine ONLY after PTU** (giving iodine first worsens thyroid hormone synthesis via Wolff-Chaikoff failure).
+  3. **Thyroid Storm:** Hyperpyrexia (>40°C), severe tachycardia, delirium. Medical management sequence: Beta-blocker (Propranolol) + Propylthiouracil (PTU) → **give Lugol's iodine ONLY after PTU** (giving iodine first worsens thyroid hormone synthesis via Wolff-Chaikoff failure).
             """
         },
         "viva_pearls": [
@@ -162,7 +162,7 @@ CHAPTERS = [
             "Why must Lugol's iodine be given AFTER Propylthiouracil in thyroid storm? If iodine is given first, it provides substrate for massive new hormone synthesis before PTU can block organification.",
             "What is Fontaine's sign? Carotid body tumors are mobile horizontally across the neck, but completely fixed vertically along the carotid artery axis.",
             "What is Coleman's sign? Sublingual hematoma in the floor of the mouth, pathognomonic for fractured mandible.",
-            "Why is local anesthesia contraindicated in an acute abscess? The acidic tissue pH ($<5.5$) inactivates the uncharged free-base form of local anesthetics, preventing nerve membrane penetration.",
+            "Why is local anesthesia contraindicated in an acute abscess? The acidic tissue pH (<5.5) inactivates the uncharged free-base form of local anesthetics, preventing nerve membrane penetration.",
             "What is the triad of Cushing's response in raised intracranial pressure? Hypertension with widening pulse pressure, bradycardia, and irregular/depressed respirations.",
             "Why does a thyroglossal cyst move with tongue protrusion? Because the persistent embryonic tract remains attached to the foramen cecum at the tongue base, anchored via genioglossus muscle.",
             "What is the biological indicator used for autoclave sterilization? Spores of *Geobacillus stearothermophilus*.",

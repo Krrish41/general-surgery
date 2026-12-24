@@ -32,12 +32,12 @@ CHAPTERS = [
   - Physiological stasis of intestinal contents at the ileocecal valve allows prolonged contact between bacilli and mucosa.
   - Increased rate of fluid absorption in this region.
 - **Two Classical Pathological Forms:**
-  1. **Ulcerative Form ($60\\%$):**
+  1. **Ulcerative Form (60%):**
      - Characterized by multiple transverse ulcers with ragged, undermined edges.
      - Unlike typhoid ulcers (which lie longitudinally along Peyer's patches), **TB ulcers run transversely around the circumference of the bowel** along circular lymphatic channels.
      - As transverse ulcers heal by fibrosis, they produce **circular ring-like strictures ('napkin-ring' strictures)** leading to subacute or acute mechanical small bowel obstruction.
      - Risk of free or localized perforation causing fecal/purulent peritonitis.
-  2. **Hyperplastic Form ($40\\%$):**
+  2. **Hyperplastic Form (40%):**
      - Intense proliferative chronic granulomatous reaction with extensive submucosal thickening and subserosal fibrosis.
      - Bowel wall becomes rigid, thickened, and rubbery, obliterating the ileocecal valve.
      - Forms a **hard, fixed, irregular mass in the Right Iliac Fossa (RIF)**.
@@ -51,19 +51,19 @@ CHAPTERS = [
   - Features of subacute bowel obstruction: postprandial colicky pain, visible peristalsis, borborygmi.
   - Palpable, firm-to-hard, non-tender or mildly tender mass in RIF.
 - **Diagnostic Workup:**
-  - *Chest Radiography:* Evidence of active or healed pulmonary TB in $50\\%$.
+  - *Chest Radiography:* Evidence of active or healed pulmonary TB in 50%.
   - *Contrast CT Abdomen:* Symmetrical circumferential thickening of terminal ileum and cecum, pulled-up cecum, necrotic mesenteric lymph nodes.
   - *Colonoscopy & Biopsy:* Transverse ulcers, deformed ileocecal valve. Histopathology shows caseating granulomas with Langhans giant cells.
   - *CBNAAT (GeneXpert MTB/RIF):* Rapid nested PCR identifying *M. tuberculosis* and rifampicin resistance within 2 hours.
   - *Mantoux Test (TST) & IGRA:* Suggestive of TB exposure.
 - **Management:**
-  - **Medical:** Anti-Tubercular Therapy (ATT) for 6 months: 2 months of $HRZE$ + 4 months of $HR$. Over $80–90\\%$ of hyperplastic masses and inflammatory strictures resolve completely with ATT alone. Co-prescribe Pyridoxine.
+  - **Medical:** Anti-Tubercular Therapy (ATT) for 6 months: 2 months of HRZE + 4 months of HR. Over 80–90% of hyperplastic masses and inflammatory strictures resolve completely with ATT alone. Co-prescribe Pyridoxine.
   - **Surgical Indications:** Complete bowel obstruction from fibrous strictures, bowel perforation, massive bleeding, or inability to rule out carcinoma.
   - *Surgical Procedures:* Limited ileocecal resection, Stricturoplasty (for short fibrotic strictures to preserve bowel length), Right hemicolectomy (if carcinoma cannot be excluded).
             """,
             "potts_spine_and_psoas_abscess": """
 **Tuberculosis of Spine (Pott's Disease) & Psoas Abscess:**
-- Most common site: Lower thoracic and upper lumbar spine ($L2, L3$).
+- Most common site: Lower thoracic and upper lumbar spine (L2, L3).
 - Affects anterior vertebral body and intervertebral disc (paradiscal type).
 - Bone destruction leads to anterior vertebral collapse, producing an angular kyphotic deformity (**Gibbus**).
 - Caseous debris tracks along the anterior longitudinal ligament and under the psoas fascia, forming a **Psoas Abscess**.
@@ -95,16 +95,16 @@ CHAPTERS = [
 - **Etiology:** *Actinomyces israelii* — Gram-positive, branching, non-acid-fast, filamentous anaerobic bacterium (historically misclassified as a fungus due to mycelial morphology). Normal commensal of human oral cavity, tonsillar crypts, and gastrointestinal tract.
 - **Pathogenesis:** Breaches mucosa following dental extraction, trauma, or appendicitis. Characterized by **disregard for tissue planes** (burrows directly through fascial barriers).
 - **Clinical Varieties:**
-  1. **Cervicofacial ('Lumpy Jaw', $50–60\\%$):** Follows tooth extraction or mandibular trauma. Presents as an indurated, board-like, **woody-hard swelling** at the angle of the jaw/submandibular region. Overlying skin turns dusky violaceous; breaks down into **multiple chronic discharging sinuses**.
-  2. **Thoracic ($15\\%$):** Follows aspiration of infected oral secretions; invades lung parenchyma, breaches pleura, and tracks through the thoracic wall to produce chest wall sinuses.
-  3. **Abdominal ($20\\%$):** Most common in the ileocecal region following appendicitis/perforation; forms a hard mass in RIF with discharging abdominal wall sinuses.
-  4. **Pelvic ($5\\%$):** Strongly associated with prolonged use of **Intrauterine Contraceptive Devices (IUCD)** for $>3–5\\text{ years}$.
+  1. **Cervicofacial ('Lumpy Jaw', 50–60%):** Follows tooth extraction or mandibular trauma. Presents as an indurated, board-like, **woody-hard swelling** at the angle of the jaw/submandibular region. Overlying skin turns dusky violaceous; breaks down into **multiple chronic discharging sinuses**.
+  2. **Thoracic (15%):** Follows aspiration of infected oral secretions; invades lung parenchyma, breaches pleura, and tracks through the thoracic wall to produce chest wall sinuses.
+  3. **Abdominal (20%):** Most common in the ileocecal region following appendicitis/perforation; forms a hard mass in RIF with discharging abdominal wall sinuses.
+  4. **Pelvic (5%):** Strongly associated with prolonged use of **Intrauterine Contraceptive Devices (IUCD)** for >3–5 years.
 - **Hallmark Diagnostic Finding:**
-  - **SULFUR GRANULES:** Macroscopic bright yellow/golden, gritty pellets ($1–2\\text{ mm}$) found in the sinus discharge.
+  - **SULFUR GRANULES:** Macroscopic bright yellow/golden, gritty pellets (1–2 mm) found in the sinus discharge.
   - *Microscopy:* Crushed sulfur granule shows dense tangled masses of filamentous Gram-positive bacilli with peripheral radiating club-like ends (Splendore-Hoeppli phenomenon).
 - **Treatment:**
-  - High-dose **Intravenous Crystalline Penicillin G** ($18–24\\text{ million units/day}$) for $2–6\\text{ weeks}$.
-  - Followed by oral Amoxicillin or Penicillin V ($2–4\\text{ g/day}$) for an extended period of **$6–12\\text{ months}$** to penetrate the dense fibrous reaction and prevent relapse.
+  - High-dose **Intravenous Crystalline Penicillin G** (18–24 million units/day) for 2–6 weeks.
+  - Followed by oral Amoxicillin or Penicillin V (2–4 g/day) for an extended period of **6–12 months** to penetrate the dense fibrous reaction and prevent relapse.
   - Surgical excision/drainage of persistent sinus tracts.
             """,
             "vincents_angina_and_noma": """
@@ -113,13 +113,13 @@ CHAPTERS = [
   - Polymicrobial infection caused by a symbiotic partnership between **Borrelia vincentii** (spirochete) and **Fusobacterium necrophorum** (anaerobe).
   - Predisposing factors: Poor oral hygiene, smoking, severe stress, malnutrition, immunosuppression.
   - Features: Punched-out ulcerative craters on interdental papillae covered by a grey-white necrotic pseudomembrane, intense halitosis, bleeding gums, severe pain.
-  - Treatment: Hydrogen peroxide mouthwashes, oral debridement, Metronidazole ($400\\text{ mg}$ TID for 5 days).
+  - Treatment: Hydrogen peroxide mouthwashes, oral debridement, Metronidazole (400 mg TID for 5 days).
 - **Cancrum Oris (Noma / Water Canker):**
   - Latin *noma* derived from Greek *nomein* = 'to devour'.
   - Fulminant, opportunistic, non-contagious poly-microbial orofacial gangrene.
-  - *Patient Profile:* Severely malnourished children ($2–6\\text{ years}$ old) in developing regions recovering from debilitating infections (measles, malaria, severe enteritis, or advanced HIV).
-  - *Pathogenesis:* Commences as acute necrotizing gingivitis $\\to$ rapid ischemia $\\to$ extensive, black, full-thickness coagulative gangrene and sloughing of cheek, lips, facial muscles, and maxilla/mandible bones within days.
-  - *Clinical Course:* Extreme fetid odor, high fever, cachexia; rapid tissue loss creates horrific facial holes leaving teeth and jaw bones exposed; mortality $>80\\%$ if untreated.
+  - *Patient Profile:* Severely malnourished children (2–6 years old) in developing regions recovering from debilitating infections (measles, malaria, severe enteritis, or advanced HIV).
+  - *Pathogenesis:* Commences as acute necrotizing gingivitis → rapid ischemia → extensive, black, full-thickness coagulative gangrene and sloughing of cheek, lips, facial muscles, and maxilla/mandible bones within days.
+  - *Clinical Course:* Extreme fetid odor, high fever, cachexia; rapid tissue loss creates horrific facial holes leaving teeth and jaw bones exposed; mortality >80% if untreated.
   - *Management:*
     1. *Emergency Resuscitation:* High-protein nutritional rehabilitation, correction of severe dehydration, electrolyte imbalances, and anemia.
     2. *Medical:* High-dose IV Penicillin + Metronidazole halts disease progression within 48–72 hours.
@@ -148,22 +148,22 @@ CHAPTERS = [
             "anatomy_and_etiology": """
 **Anatomy & Neurovascular Compression:**
 - **Cranial Nerve V (Trigeminal):** Three sensory divisions:
-  - $V_1$ (Ophthalmic): Forehead, eyes, nose tip.
-  - $V_2$ (Maxillary): Cheek, upper lip, upper teeth, maxillary sinus.
-  - $V_3$ (Mandibular): Lower jaw, lower lip, chin, lower teeth, anterior $2/3$ tongue sensation.
+  - V₁ (Ophthalmic): Forehead, eyes, nose tip.
+  - V₂ (Maxillary): Cheek, upper lip, upper teeth, maxillary sinus.
+  - V₃ (Mandibular): Lower jaw, lower lip, chin, lower teeth, anterior 2/3 tongue sensation.
 - **Etiology:**
-  - *Primary (Classical, $>95\\%$):* Microvascular compression of the trigeminal root entry zone (REZ) in the prepontine cistern by an aberrant, tortuous arterial loop—most commonly the **Superior Cerebellar Artery (SCA)**, rarely the Anterior Inferior Cerebellar Artery (AICA) or petrosal vein.
-  - Pulsatile arterial friction causes focal mechanical demyelination of sensory axons, generating ectopic action potentials and ephaptic cross-talk ('short-circuiting') between light touch $A\\beta$ fibers and pain $A\\delta/C$ fibers.
-  - *Secondary ($<5\\%$):* Multiple sclerosis plaque, cerebellopontine angle tumor (acoustic neuroma, meningioma).
+  - *Primary (Classical, >95%):* Microvascular compression of the trigeminal root entry zone (REZ) in the prepontine cistern by an aberrant, tortuous arterial loop—most commonly the **Superior Cerebellar Artery (SCA)**, rarely the Anterior Inferior Cerebellar Artery (AICA) or petrosal vein.
+  - Pulsatile arterial friction causes focal mechanical demyelination of sensory axons, generating ectopic action potentials and ephaptic cross-talk ('short-circuiting') between light touch Aβ fibers and pain Aδ/C fibers.
+  - *Secondary (<5%):* Multiple sclerosis plaque, cerebellopontine angle tumor (acoustic neuroma, meningioma).
             """,
             "clinical_features": """
 **Clinical Presentation & Hallmark Signs:**
-- **Demographics:** More common in women ($60\\%$), typical onset $>50\\text{ years}$.
+- **Demographics:** More common in women (60%), typical onset >50 years.
 - **Pain Characteristics:**
   - Paroxysms of excruciating, lancinating, sharp, stabbing, electric shock-like pain.
   - Lasts from a fraction of a second to **two minutes**.
-  - Confined strictly to the distribution of one or more divisions of CN V: **$V_2$ and $V_3$ are most common ($95\\%$)**; $V_1$ alone is exceedingly rare ($<5\\%$).
-  - Strictly **unilateral** (bilateral in $<2\\%$, which raises suspicion of Multiple Sclerosis).
+  - Confined strictly to the distribution of one or more divisions of CN V: **V₂ and V₃ are most common (95%)**; V₁ alone is exceedingly rare (<5%).
+  - Strictly **unilateral** (bilateral in <2%, which raises suspicion of Multiple Sclerosis).
   - Pain-free refractory interval between paroxysms.
 - **Trigger Zones & Precipitation:**
   - Precipitated by trivial mechanical stimuli applied to specific trigger spots on the face or oral mucosa:
@@ -174,7 +174,7 @@ CHAPTERS = [
             "medical_and_surgical_treatment": """
 **Comprehensive Management:**
 1. **Medical Pharmacotherapy (First-Line):**
-   - **CARBAMAZEPINE (Tegretol):** Drug of choice. Voltage-gated sodium channel blocker. Initial dose $100–200\\text{ mg}$ BID, titrated to $800–1200\\text{ mg/day}$. Provides dramatic pain relief in $>80\\%$. Requires monitoring for leukopenia, hyponatremia (SIADH), hepatotoxicity, and Stevens-Johnson syndrome.
+   - **CARBAMAZEPINE (Tegretol):** Drug of choice. Voltage-gated sodium channel blocker. Initial dose 100–200 mg BID, titrated to 800–1200 mg/day. Provides dramatic pain relief in >80%. Requires monitoring for leukopenia, hyponatremia (SIADH), hepatotoxicity, and Stevens-Johnson syndrome.
    - *Second-Line Agents:* Oxcarbazepine, Baclofen, Gabapentin, Pregabalin, Lamotrigine.
 2. **Surgical Interventions (When Medical Therapy Fails or Causes Intolerable Toxicity):**
    - **Microvascular Decompression (JANNETTA PROCEDURE):**
@@ -183,7 +183,7 @@ CHAPTERS = [
      - Cerebellum gently retracted to expose the root entry zone of the trigeminal nerve at the pons.
      - The offending arterial loop (Superior Cerebellar Artery) is dissected free from the nerve.
      - A soft **Teflon felt sponge (or Dacron patch)** is interposed between the vessel and the nerve root, permanently cushioning the nerve from arterial pulsations.
-     - Success rate: $>90\\%$ immediate relief; $75–80\\%$ long-term cure with complete preservation of facial sensation.
+     - Success rate: >90% immediate relief; 75–80% long-term cure with complete preservation of facial sensation.
    - **Percutaneous Procedures (Through Foramen Ovale into Meckel's Cave):**
      - *Radiofrequency Rhizotomy:* Controlled thermal lesioning of pain fibers.
      - *Glycerol Rhizolysis:* Chemical neurolysis.
@@ -215,7 +215,7 @@ CHAPTERS = [
 **Anatomy of the Scalp & the 'Danger Area':**
 - Acronym **S-C-A-L-P**:
   1. **S** - *Skin:* Thick, hair-bearing, rich in sebaceous glands.
-  2. **C** - *Connective Tissue:* Dense, fibrous subcutaneous layer containing major arteries and veins anchored tightly within fibrous septa. Cut vessels cannot retract or contract $\\to$ **scalp lacerations bleed profusely**.
+  2. **C** - *Connective Tissue:* Dense, fibrous subcutaneous layer containing major arteries and veins anchored tightly within fibrous septa. Cut vessels cannot retract or contract → **scalp lacerations bleed profusely**.
   3. **A** - *Aponeurosis (Galea Aponeurotica):* Tough, tendon-like sheet connecting occipitalis and frontalis muscles. Wounds dividing the galea gape widely.
   4. **L** - *Loose Subaponeurotic Areolar Tissue:* **THE DANGER AREA OF THE SCALP.**
      - Contains valve-less **Emissary Veins** that connect scalp veins directly with intracranial dural venous sinuses (e.g. Superior Sagittal Sinus).
@@ -227,25 +227,25 @@ CHAPTERS = [
 **Comprehensive Comparative Framework: Extradural vs. Subdural Hematoma:**
 | Clinical & Radiological Feature | Extradural Hematoma (EDH) | Subdural Hematoma (SDH) |
 | :--- | :--- | :--- |
-| **Vascular Source of Bleeding** | **Middle Meningeal Artery (MMA)** ($85\\%$) or vein | **Bridging Cortical Veins** traversing subdural space |
-| **Associated Skull Fracture** | Present in $>85–90\\%$ (temporoparietal fracture) | Present in only $30–50\\%$ of cases |
+| **Vascular Source of Bleeding** | **Middle Meningeal Artery (MMA)** (85%) or vein | **Bridging Cortical Veins** traversing subdural space |
+| **Associated Skull Fracture** | Present in >85–90% (temporoparietal fracture) | Present in only 30–50% of cases |
 | **Anatomical Space** | Between inner table of skull bone and periosteal dura | Between inner layer of dura and arachnoid mater |
-| **Classical Clinical Course** | **LUCID INTERVAL** ($50–60\\%$): Initial concussion $\\to$ temporary recovery $\\to$ rapid coma | Progressive drowsiness, fluctuating consciousness, focal deficits |
+| **Classical Clinical Course** | **LUCID INTERVAL** (50–60%): Initial concussion → temporary recovery → rapid coma | Progressive drowsiness, fluctuating consciousness, focal deficits |
 | **Pupillary Changes** | Ipsilateral pupillary dilation with contralateral hemiparesis (**Hutchinson's pupil**) | Pupillary changes occur late |
 | **Non-Contrast CT Head** | **BICONVEX / LENTIFORM hyperdense collection**; limited by cranial sutures | **CRESCENTIC / CONCAVO-CONVEX collection**; crosses cranial sutures |
-| **Rate of Expansion** | Rapid arterial pressure $\\to$ surgical emergency | Slower venous pressure (acute, subacute, or chronic) |
+| **Rate of Expansion** | Rapid arterial pressure → surgical emergency | Slower venous pressure (acute, subacute, or chronic) |
 | **Emergency Surgical Intervention**| **Emergency Burr Hole / Craniotomy** with clot evacuation and MMA ligation | Craniotomy (acute) or Burr-hole washout (chronic) |
             """,
             "gcs_and_raised_icp": """
 **Glasgow Coma Scale (GCS) & Raised ICP:**
-- **Glasgow Coma Scale ($E + V + M = 3–15$):**
+- **Glasgow Coma Scale (E + V + M = 3–15):**
   - *Eye Opening (E, 1–4):* 4 Spontaneous, 3 To speech, 2 To pain, 1 None.
   - *Verbal Response (V, 1–5):* 5 Oriented, 4 Confused conversation, 3 Inappropriate words, 2 Incomprehensible sounds, 1 None.
   - *Motor Response (M, 1–6):* 6 Obeys commands, 5 Localizes pain, 4 Normal flexion (withdrawal), 3 Abnormal flexion (decorticate), 2 Extension (decerebrate), 1 None.
-  - *Severity:* Severe TBI (GCS $\\le 8$), Moderate (GCS $9–12$), Mild (GCS $13–15$).
+  - *Severity:* Severe TBI (GCS ≤ 8), Moderate (GCS 9–12), Mild (GCS 13–15).
 - **Raised Intracranial Pressure (ICP) & Monroe-Kellie Doctrine:**
-  - Rigid skull volume = Brain ($80\\%$) + Blood ($10\\%$) + CSF ($10\\%$).
-  - Normal ICP: $5–15\\text{ mmHg}$. ICP $>20–25\\text{ mmHg}$ requires immediate treatment.
+  - Rigid skull volume = Brain (80%) + Blood (10%) + CSF (10%).
+  - Normal ICP: 5–15 mmHg. ICP >20–25 mmHg requires immediate treatment.
 - **CUSHING'S TRIAD (Impending Brainstem Herniation):**
   1. **Hypertension with Widened Pulse Pressure** (vasomotor response to maintain cerebral perfusion pressure).
   2. **Bradycardia** (baroreceptor response to soaring systemic BP).
@@ -275,7 +275,7 @@ CHAPTERS = [
         "viva_pearls": [
             "What is a Lucid Interval? A temporary period of clear consciousness between the initial concussive loss of consciousness and the subsequent neurological collapse caused by an expanding extradural hematoma.",
             "Why is an Extradural Hematoma lentiform (biconvex) on CT? Because the dura mater is firmly adhered to the skull along cranial suture lines, limiting the hematoma's lateral spread and forcing it inward in a lens shape.",
-            "What is Hutchinson's pupil? Uncal herniation compresses the ipsilateral oculomotor nerve (CN III), causing uninhibited sympathetic activity $\\to$ ipsilateral pupil initially constricts, then widely dilates and becomes fixed.",
+            "What is Hutchinson's pupil? Uncal herniation compresses the ipsilateral oculomotor nerve (CN III), causing uninhibited sympathetic activity → ipsilateral pupil initially constricts, then widely dilates and becomes fixed.",
             "What is Cushing's triad in elevated intracranial pressure? Severe hypertension (with widened pulse pressure), bradycardia, and irregular or depressed respirations (Bradypnea).",
             "What radiological sign distinguishes acute epidural from subdural hematoma on non-contrast CT? Epidural hematoma is biconvex/lenticular and limited by cranial sutures; subdural hematoma is crescentic/concave and crosses cranial suture lines.",
             "Why is the subaponeurotic space termed the danger area of the scalp? Because it contains valve-less emissary veins communicating directly with intracranial dural venous sinuses, allowing superficial infections to spread directly into the brain."
@@ -301,41 +301,41 @@ CHAPTERS = [
             "autoclave_principles": """
 **Autoclaving (Moist Heat Under Pressure):**
 - **Physical Principle:**
-  - Water boils at $100^\\circ\\text{C}$ at atmospheric pressure ($14.7\\text{ psi}$).
+  - Water boils at 100°C at atmospheric pressure (14.7 psi).
   - Increasing the chamber pressure raises the boiling point and temperature of steam.
-  - Saturated steam penetrates porous materials and condenses, instantly releasing enormous **latent heat of vaporization** ($540\\text{ calories/g}$).
+  - Saturated steam penetrates porous materials and condenses, instantly releasing enormous **latent heat of vaporization** (540 calories/g).
   - Kills microorganisms by irreversible **coagulation and denaturation of essential structural and enzymatic proteins**.
 - **Standard Operating Cycles:**
-  1. *Standard Gravity Displacement Cycle:* **$121^\\circ\\text{C}$ at $15\\text{ psi}$ (approx $1.05\\text{ bar}$) for $15–20\\text{ minutes}$**.
-  2. *High-Vacuum / Flash Sterilization Cycle:* **$134^\\circ\\text{C}$ at $30\\text{ psi}$ (approx $2.05\\text{ bar}$) for $3–5\\text{ minutes}$**.
+  1. *Standard Gravity Displacement Cycle:* **121°C at 15 psi (approx 1.05 bar) for 15–20 minutes**.
+  2. *High-Vacuum / Flash Sterilization Cycle:* **134°C at 30 psi (approx 2.05 bar) for 3–5 minutes**.
 - **Quality Control & Indicators:**
   - *Physical:* Pressure gauges, thermocouples.
   - *Chemical:* Bowie-Dick test (verifies air removal in pre-vacuum sterilizers), chemical indicator tapes (Browne's tubes).
-  - *Biological Indicator (Gold Standard):* Spores of **Geobacillus stearothermophilus** (incubated at $56^\\circ\\text{C}$; if no bacterial growth occurs, sterilization is certified).
+  - *Biological Indicator (Gold Standard):* Spores of **Geobacillus stearothermophilus** (incubated at 56°C; if no bacterial growth occurs, sterilization is certified).
             """,
             "other_sterilization_methods": """
 **Other Sterilization Methods:**
 1. **Dry Heat (Hot Air Oven):**
-   - $160^\\circ\\text{C}$ for **$2\\text{ hours}$** (or $180^\\circ\\text{C}$ for $30\\text{ mins}$).
+   - 160°C for **2 hours** (or 180°C for 30 mins).
    - Kills by protein oxidation. Used for anhydrous materials: glassware, powders, waxes, oils.
    - Biological indicator: *Bacillus atrophaeus* (formerly *Bacillus subtilis*).
 2. **Ionizing Radiation (Gamma Rays / Cobalt-60):**
    - Cold industrial sterilization for single-use pre-packaged medical disposables (syringes, catheters, suture packets, scalpels).
 3. **Ethylene Oxide Gas (ETO):**
    - Alkylating agent for heat-sensitive and moisture-sensitive instruments (endoscopic cameras, fiberoptic cables, electrical equipment).
-   - Requires lengthy cycle and mandatory **aeration period ($8–12\\text{ hours}$)** to purge toxic, carcinogenic ETO gas residues.
-4. **Glutaraldehyde $2\\%$ (Cidex):**
+   - Requires lengthy cycle and mandatory **aeration period (8–12 hours)** to purge toxic, carcinogenic ETO gas residues.
+4. **Glutaraldehyde 2% (Cidex):**
    - High-level chemical liquid sterilant for optical endoscopes, laparoscopes, and bronchoscopes.
-   - *High-Level Disinfection:* **$20\\text{ minutes}$** at room temperature.
-   - *Sterilization:* **$10\\text{ hours}$** continuous immersion.
+   - *High-Level Disinfection:* **20 minutes** at room temperature.
+   - *Sterilization:* **10 hours** continuous immersion.
    - Must be rinsed thoroughly with sterile water before patient contact to avoid chemical burns.
             """,
             "surgical_antiseptics": """
 **Surgical Skin Antiseptics:**
-- **Chlorhexidine Gluconate ($2–4\\%$):** Disrupts cell membranes; excellent residual persistent activity on skin ($>6\\text{ hours}$); combined with $70\\%$ alcohol for surgical skin prep.
-- **Povidone-Iodine ($7.5–10\\%$, Betadine):** Broad-spectrum iodophor; releases free elemental iodine to iodinate proteins; rapid onset, safe on mucous membranes.
+- **Chlorhexidine Gluconate (2–4%):** Disrupts cell membranes; excellent residual persistent activity on skin (>6 hours); combined with 70% alcohol for surgical skin prep.
+- **Povidone-Iodine (7.5–10%, Betadine):** Broad-spectrum iodophor; releases free elemental iodine to iodinate proteins; rapid onset, safe on mucous membranes.
 - **Dettol (Chloroxylenol):** Phenolic derivative; used for wound cleaning and environmental disinfection.
-- **Hydrogen Peroxide ($3–6\\%$):** Effervescent mechanical debridement via oxygen bubble release; active against anaerobes.
+- **Hydrogen Peroxide (3–6%):** Effervescent mechanical debridement via oxygen bubble release; active against anaerobes.
             """
         },
         "viva_pearls": [
@@ -361,12 +361,12 @@ CHAPTERS = [
 **Classification of Suture Materials:**
 1. **Absorbable Sutures:**
    - *Natural:*
-     - **Plain Catgut:** Submucosa of sheep intestine or serosa of bovine gut; absorbs rapidly via enzymatic digestion ($7–10\\text{ days}$).
-     - **Chromic Catgut:** Treated with chromium salts to delay absorption ($21–28\\text{ days}$) and reduce tissue inflammation.
+     - **Plain Catgut:** Submucosa of sheep intestine or serosa of bovine gut; absorbs rapidly via enzymatic digestion (7–10 days).
+     - **Chromic Catgut:** Treated with chromium salts to delay absorption (21–28 days) and reduce tissue inflammation.
    - *Synthetic:* Absorbed by predictable non-enzymatic **hydrolysis**:
-     - **Vicryl (Polyglactin 910):** Braided; retains $50\\%$ tensile strength at 3 weeks; absorbs in $60–90\\text{ days}$.
-     - **Monocryl (Poliglecaprone 25):** Monofilament; smooth, low tissue drag; absorbs in $90–120\\text{ days}$.
-     - **PDS (Polydioxanone):** Monofilament; long-term support; retains $50\\%$ strength at 4 weeks; absorbs in $180–210\\text{ days}$.
+     - **Vicryl (Polyglactin 910):** Braided; retains 50% tensile strength at 3 weeks; absorbs in 60–90 days.
+     - **Monocryl (Poliglecaprone 25):** Monofilament; smooth, low tissue drag; absorbs in 90–120 days.
+     - **PDS (Polydioxanone):** Monofilament; long-term support; retains 50% strength at 4 weeks; absorbs in 180–210 days.
 2. **Non-Absorbable Sutures:**
    - *Natural:* **Silk** (braided protein filament from silkworm; exceptional handling, ties superb knots, but induces foreign body reaction), Linen.
    - *Synthetic:*
@@ -392,13 +392,13 @@ CHAPTERS = [
   3. *Reverse Cutting:* Third cutting edge located on the **convex outer curve**. Prevents suture from cutting out through tissue edges when under tension.
   4. *Tapercut:* Trocar cutting tip with round body. Penetrates dense fascia or calcified vascular walls without tearing.
 - **Timetable for Suture Removal by Anatomical Site:**
-  - **Face & Eyelids:** **$3–5\\text{ days}$** (crucial to prevent 'railroad track' cross-hatch scarring).
-  - **Scalp:** **$5\\text{ days}$**.
-  - **Neck:** **$5\\text{ days}$**.
-  - **Intraoral:** **$3–4\\text{ days}$** (or absorbable).
-  - **Abdomen:** **$7–10\\text{ days}$**.
-  - **Extremities / Limbs:** **$10–12\\text{ days}$**.
-  - **Joints & Back (High Tension):** **$12–14\\text{ days}$**.
+  - **Face & Eyelids:** **3–5 days** (crucial to prevent 'railroad track' cross-hatch scarring).
+  - **Scalp:** **5 days**.
+  - **Neck:** **5 days**.
+  - **Intraoral:** **3–4 days** (or absorbable).
+  - **Abdomen:** **7–10 days**.
+  - **Extremities / Limbs:** **10–12 days**.
+  - **Joints & Back (High Tension):** **12–14 days**.
             """
         },
         "viva_pearls": [
@@ -445,7 +445,7 @@ CHAPTERS = [
 - **Kehr's T-Tube in Detail:**
   - Placed in the CBD with the horizontal limbs inside the duct and the long vertical limb brought out through the abdominal wall.
   - Decompresses the biliary tree, prevents biliary hypertension and bile peritonitis, and provides access for postoperative cholangiography.
-  - Removed at **$10–14\\text{ days}$** post-op, only after a **T-tube Cholangiogram** demonstrates free flow of contrast into the duodenum with no residual CBD stones or distal obstruction, and after clamping for 24 hours without abdominal pain or jaundice.
+  - Removed at **10–14 days** post-op, only after a **T-tube Cholangiogram** demonstrates free flow of contrast into the duodenum with no residual CBD stones or distal obstruction, and after clamping for 24 hours without abdominal pain or jaundice.
 - **Complications of Surgical Drains:**
   - Retrograde infection track.
   - Pressure necrosis and erosion into adjacent major blood vessels (causing severe secondary hemorrhage) or hollow viscera (causing fecal/biliary fistula).
@@ -455,7 +455,7 @@ CHAPTERS = [
             """
         },
         "viva_pearls": [
-            "What is the criterion for removing a closed suction drain after mastectomy? When daily drain output drops to $<20–30\\text{ mL}$ over 24 hours.",
+            "What is the criterion for removing a closed suction drain after mastectomy? When daily drain output drops to <20–30 mL over 24 hours.",
             "Why must a T-tube stay in place for at least 10–14 days before removal? To allow a firm, fibrous peritoneal tract to mature around the tube; if pulled early, bile will leak freely into the peritoneal cavity causing bile peritonitis.",
             "What is the underwater seal mechanism in a chest drain? The distal end of the drainage tube is submerged under 2 cm of sterile water, allowing air and fluid to escape the pleural cavity during expiration, while preventing atmospheric air from being sucked back in during inspiration.",
             "When should a prophylactic surgical drain be removed? When 24-hour serosanguinous drainage drops below 20–30 mL, or immediately when it ceases to serve a diagnostic purpose, typically by postoperative day 2 to 5.",

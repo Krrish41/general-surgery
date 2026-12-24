@@ -23,8 +23,8 @@ CHAPTERS = [
   2. *Population Inversion:* A state is achieved where more atoms exist in an excited state than in the ground state.
   3. *Stimulated Emission (Einstein, 1917):* A spontaneously emitted photon collides with an already excited atom, stimulating it to drop to ground state and release a **second photon identical in frequency, phase, and direction**.
   4. *Optical Resonator Cavity:* The laser medium is placed between two parallel mirrors:
-     - One mirror is **$100\\%$ completely reflective**.
-     - The opposite mirror is **partially transmitting ($95–98\\%$ reflective, $2–5\\%$ transmitting)** (the Output Coupler).
+     - One mirror is **100% completely reflective**.
+     - The opposite mirror is **partially transmitting (95–98% reflective, 2–5% transmitting)** (the Output Coupler).
      - Photons reflect back and forth thousands of times, multiplying exponentially, before escaping through the output coupler as an intense, unified laser beam.
 - **Four Unique Properties of Laser Light:**
   1. **Monochromatic:** Exactly one single wavelength (pure color).
@@ -34,29 +34,29 @@ CHAPTERS = [
             """,
             "classification_of_lasers": """
 **Classification of Common Surgical Lasers:**
-1. **Carbon Dioxide ($CO_2$) Laser ($\\lambda = 10,600\\text{ nm}$):**
+1. **Carbon Dioxide (CO₂) Laser (λ = 10,600 nm):**
    - Far-infrared; invisible (uses helium-neon red aiming beam).
    - Extensively absorbed by intracellular **water**.
-   - Produces instantaneous superficial cellular vaporization and cutting with minimal depth of penetration ($0.1–0.2\\text{ mm}$).
+   - Produces instantaneous superficial cellular vaporization and cutting with minimal depth of penetration (0.1–0.2 mm).
    - *Applications:* ENT (laryngeal papillomatosis, vocal cord nodules), Gynecology (cervical dysplasia), Plastic surgery (skin resurfacing).
-2. **Neodymium:Yttrium-Aluminum-Garnet (Nd:YAG) Laser ($\\lambda = 1064\\text{ nm}$):**
-   - Near-infrared; poorly absorbed by water, deeply penetrates tissue ($3–5\\text{ mm}$).
+2. **Neodymium:Yttrium-Aluminum-Garnet (Nd:YAG) Laser (λ = 1064 nm):**
+   - Near-infrared; poorly absorbed by water, deeply penetrates tissue (3–5 mm).
    - Produces deep thermal coagulation and tissue necrosis.
    - *Applications:* Endoscopic hemostasis for bleeding peptic ulcers, endobronchial tumor debulking, bladder tumor ablation.
-3. **Holmium:YAG Laser ($\\lambda = 2100\\text{ nm}$):**
-   - Pulsed infrared laser; absorbed by water with shallow penetration ($0.4\\text{ mm}$).
+3. **Holmium:YAG Laser (λ = 2100 nm):**
+   - Pulsed infrared laser; absorbed by water with shallow penetration (0.4 mm).
    - *Gold standard in Urology:* **Intracorporeal Laser Lithotripsy** (shatters renal, ureteric, and bladder calculi of any chemical composition into dust) and **HoLEP** (Holmium Laser Enucleation of the Prostate).
-4. **Argon Laser ($\\lambda = 488–514\\text{ nm}$):**
+4. **Argon Laser (λ = 488–514 nm):**
    - Blue-green visible light; selectively absorbed by **melanin and hemoglobin**.
    - *Applications:* Ophthalmology (diabetic retinal photocoagulation, retinal tear sealing), dermatology (port-wine stains).
-5. **Diode Lasers ($\\lambda = 810–980\\text{ nm}$):**
+5. **Diode Lasers (λ = 810–980 nm):**
    - Compact semiconductor devices used for endovenous laser ablation of varicose veins (EVLT) and dental surgery.
             """,
             "safety_in_ot": """
 **Operating Theatre Laser Safety Protocols:**
 1. **Eye Protection:** The most vulnerable organ. Everyone in the OT must wear **wavelength-specific optical protective goggles** matching the optical density of the laser in use.
 2. **Non-Reflective Matte Instruments:** Surgical instruments must have an ebonized (black) matte finish to avoid specular reflection of stray laser beams.
-3. **Airway Fire Prevention:** When performing airway/laryngeal surgery with $CO_2$ laser, use special **metal laser-safe endotracheal tubes**; cuff filled with saline tinted with methylene blue (indicates cuff puncture immediately); $FiO_2$ kept $<30\\%$ to prevent ignition.
+3. **Airway Fire Prevention:** When performing airway/laryngeal surgery with CO₂ laser, use special **metal laser-safe endotracheal tubes**; cuff filled with saline tinted with methylene blue (indicates cuff puncture immediately); FiO₂ kept <30% to prevent ignition.
 4. **Smoke Evacuation:** Plume evacuators with high-efficiency particulate air (HEPA) filters must be used to suction mutagenic laser smoke.
             """
         },
@@ -85,7 +85,7 @@ CHAPTERS = [
   1. *Rapid Freezing Phase:*
      - Intracellular and extracellular ice crystals form.
      - Extracellular freezing draws water out of cells by osmosis, causing intracellular dehydration and toxic electrolyte hyperconcentration.
-     - Rapid freeze rates ($>100^\\circ\\text{C/min}$) force ice crystals to nucleate directly **within the cell cytoplasm and organelle membranes**, physically shearing membranes and mitochondria.
+     - Rapid freeze rates (>100°C/min) force ice crystals to nucleate directly **within the cell cytoplasm and organelle membranes**, physically shearing membranes and mitochondria.
   2. *Slow Thawing Phase:*
      - As tissue slowly thaws, micro-ice crystals fuse into larger crystals (**recrystallization**), creating further mechanical disruption.
      - Extracellular fluid rushes into hyperosmolar damaged cells, causing osmotic lysis.
@@ -97,9 +97,9 @@ CHAPTERS = [
             "freezing_agents_and_indications": """
 **Cryogens & Clinical Indications:**
 - **Common Cryogenic Agents:**
-  - **Liquid Nitrogen:** Boiling point **$-196^\\circ\\text{C}$** (the most potent, effective, and widely used agent).
-  - *Nitrous Oxide ($N_2O$):* Boiling point **$-89^\\circ\\text{C}$**.
-  - *Carbon Dioxide Snow:* Boiling point **$-79^\\circ\\text{C}$**.
+  - **Liquid Nitrogen:** Boiling point **-196°C** (the most potent, effective, and widely used agent).
+  - *Nitrous Oxide (N₂O):* Boiling point **-89°C**.
+  - *Carbon Dioxide Snow:* Boiling point **-79°C**.
 - **Surgical Indications:**
   1. *Cutaneous Malignancies:* **Basal Cell Carcinoma (Rodent Ulcer)**, especially in elderly patients or over facial cartilaginous areas (nose, eyelid, ear) where excisional surgery would be severely disfiguring.
   2. *Premalignant & Benign Skin Lesions:* Actinic keratosis, oral leukoplakia, viral warts, molluscum contagiosum, keloids, vascular hemangiomas.
@@ -113,7 +113,7 @@ CHAPTERS = [
 - **Disadvantages & Complications:**
   - **No specimen for histological margin clearance** (cannot verify complete microscopic tumor resection).
   - Immediate marked tissue edema and blistering.
-  - Permanent destruction of melanocytes $\\to$ **permanent hypopigmentation** (vitiligo-like pale scar).
+  - Permanent destruction of melanocytes → **permanent hypopigmentation** (vitiligo-like pale scar).
             """
         },
         "viva_pearls": [
@@ -140,9 +140,9 @@ CHAPTERS = [
 - History: Morton demonstrated ether anesthesia in 1846.
 - **ASA Physical Status Classification (American Society of Anesthesiologists):**
   - **ASA I:** Normal healthy patient (non-smoking, minimal/no alcohol).
-  - **ASA II:** Patient with mild systemic disease without substantive functional limitations (e.g. well-controlled hypertension, well-controlled DM, smoker, pregnancy, obesity $BMI < 40$).
-  - **ASA III:** Patient with severe systemic disease with substantive functional limitations (e.g. poorly controlled DM or HTN, stable angina, COPD, morbid obesity $BMI \\ge 40$, ESRD on regular hemodialysis).
-  - **ASA IV:** Patient with severe systemic disease that is a **constant threat to life** (e.g. unstable angina, ongoing myocardial ischemia, recent MI or CVA $<3\\text{ months}$, severe sepsis).
+  - **ASA II:** Patient with mild systemic disease without substantive functional limitations (e.g. well-controlled hypertension, well-controlled DM, smoker, pregnancy, obesity BMI < 40).
+  - **ASA III:** Patient with severe systemic disease with substantive functional limitations (e.g. poorly controlled DM or HTN, stable angina, COPD, morbid obesity BMI ≥ 40, ESRD on regular hemodialysis).
+  - **ASA IV:** Patient with severe systemic disease that is a **constant threat to life** (e.g. unstable angina, ongoing myocardial ischemia, recent MI or CVA <3 months, severe sepsis).
   - **ASA V:** Moribund patient who is **not expected to survive without the operation** (e.g. ruptured abdominal aortic aneurysm, massive pulmonary embolism, massive intracranial hemorrhage with midline shift).
   - **ASA VI:** Declared brain-dead patient whose organs are being harvested for donor transplantation.
   - *Emergency Modifier 'E':* Appended to any category if the procedure is an emergency (e.g. ASA II-E).
@@ -157,8 +157,8 @@ CHAPTERS = [
     - **Class IV:** **Only hard palate visible**; soft palate completely hidden. (Anticipated difficult intubation!).
 - **Sellick's Maneuver (Cricoid Pressure):**
   - Part of **Rapid Sequence Induction (RSI)** for patients with full stomachs or bowel obstruction.
-  - Backward and upward pressure ($20–30\\text{ Newtons}$) applied directly over the **cricoid cartilage** (the only complete circular cartilaginous ring in the respiratory tract).
-  - Compresses the underlying esophagus against the sixth cervical vertebra ($C6$), physically occluding the lumen and **preventing passive regurgitation of gastric contents into the lungs**.
+  - Backward and upward pressure (20–30 Newtons) applied directly over the **cricoid cartilage** (the only complete circular cartilaginous ring in the respiratory tract).
+  - Compresses the underlying esophagus against the sixth cervical vertebra (C6), physically occluding the lumen and **preventing passive regurgitation of gastric contents into the lungs**.
   - Maintained continuously until the endotracheal tube is placed and the cuff inflated and verified.
 - **Airway Devices:**
   - *Face Mask & Oral/Nasal Airways (Guedel airway).*
@@ -171,9 +171,9 @@ CHAPTERS = [
 - **Lignocaine (Xylocaine):**
   - Amide local anesthetic; blocks voltage-gated sodium channels on sensory axons.
   - **Maximum Safe Dose:**
-    - *Plain Lignocaine:* **$3–4\\text{ mg/kg}$** (approx $200–300\\text{ mg}$ in a $70\\text{ kg}$ adult).
-    - *Lignocaine with Adrenaline ($1:200,000$):* **$7\\text{ mg/kg}$** (approx $500\\text{ mg}$).
-  - *Benefits of Adrenaline Combination:* Induces intense vasoconstriction $\\to$ reduces surgical bleeding, slows systemic absorption of lignocaine, reduces peak plasma toxicity, and doubles the duration of local anesthesia ($2–4\\text{ hours}$).
+    - *Plain Lignocaine:* **3–4 mg/kg** (approx 200–300 mg in a 70 kg adult).
+    - *Lignocaine with Adrenaline (1:200,000):* **7 mg/kg** (approx 500 mg).
+  - *Benefits of Adrenaline Combination:* Induces intense vasoconstriction → reduces surgical bleeding, slows systemic absorption of lignocaine, reduces peak plasma toxicity, and doubles the duration of local anesthesia (2–4 hours).
 - **THE ABSOLUTE SURGICAL RULE — CONTRAINDICATION OF ADRENALINE:**
   - **NEVER, UNDER ANY CIRCUMSTANCES, USE ADRENALINE IN END-ARTERY TERMINAL ZONES:**
     1. **Fingers & Toes (Digits)**
@@ -182,8 +182,8 @@ CHAPTERS = [
     4. **Penis**
   - *Pathophysiological Rationale:* These anatomical structures are supplied exclusively by **end-arteries without collateral arcade circulation**. Intense, prolonged alpha-1 adrenergic vasoconstriction causes complete cessation of perfusion, resulting in **irreversible ischemic digital or penile gangrene and amputation!**
 - **Bupivacaine (Sensorcaine / Marcaine):**
-  - Long-acting amide ($4–8\\text{ hours}$); maximum dose $2\\text{ mg/kg}$; **highly cardiotoxic** if inadvertently injected IV (binds tightly to cardiac sodium channels, causing refractory ventricular arrhythmias).
-- **Aldrete Scoring System:** Post-anesthesia discharge scoring matrix assessing Respiration, O2 Saturation, Consciousness, Circulation (BP), and Motor Activity (score $\\ge 9/10$ required for transfer).
+  - Long-acting amide (4–8 hours); maximum dose 2 mg/kg; **highly cardiotoxic** if inadvertently injected IV (binds tightly to cardiac sodium channels, causing refractory ventricular arrhythmias).
+- **Aldrete Scoring System:** Post-anesthesia discharge scoring matrix assessing Respiration, O2 Saturation, Consciousness, Circulation (BP), and Motor Activity (score ≥ 9/10 required for transfer).
             """
         },
         "viva_pearls": [
@@ -214,9 +214,9 @@ CHAPTERS = [
   - *Xenograft (Heterograft):* Graft between **different species** (e.g. porcine skin for temporary burn coverage, bovine pericardium).
 - **Classification of Skin Grafts by Thickness:**
   1. **Split-Thickness Skin Graft (STSG / Thiersch Graft):**
-     - Contains the **entire epidermis and a variable portion of the dermis** (thin: $0.15–0.3\\text{ mm}$, intermediate: $0.3–0.45\\text{ mm}$, thick: $0.45–0.6\\text{ mm}$).
+     - Contains the **entire epidermis and a variable portion of the dermis** (thin: 0.15–0.3 mm, intermediate: 0.3–0.45 mm, thick: 0.45–0.6 mm).
      - Harvested using a Humby's knife, Watson knife, or electric dermatome.
-     - *Donor Site:* Heals spontaneously within $10–14\\text{ days}$ by re-epithelialization arising from residual epithelial appendages (hair follicles, sweat glands, sebaceous glands).
+     - *Donor Site:* Heals spontaneously within 10–14 days by re-epithelialization arising from residual epithelial appendages (hair follicles, sweat glands, sebaceous glands).
   2. **Full-Thickness Skin Graft (FTSG / Wolfe Graft):**
      - Contains the **entire epidermis and the entire dermis** (all subcutaneous fat meticulously trimmed away).
      - *Donor Site:* Cannot regenerate; must be closed primarily with sutures or covered with an STSG. Common donor sites: postauricular skin, supraclavicular fossa, groin crease.
@@ -227,7 +227,7 @@ CHAPTERS = [
    - The graft has zero vascular connections.
    - It adheres to the recipient bed by a thin layer of **fibrin**.
    - It survives purely by passive capillary diffusion, absorbing nutrient plasma and serum exuded from the recipient bed capillaries ('the graft drinks serum').
-   - Graft becomes edematous, gaining up to $30–40\\%$ in weight.
+   - Graft becomes edematous, gaining up to 30–40% in weight.
 2. **Phase 2: Inosculation (Hours 48 to 72):**
    - Recipient bed capillary buds and graft microvascular vessels align and connect **end-to-end** ('kissing of vessels').
    - Initial sluggish circulation of blood through the graft begins.
@@ -246,7 +246,7 @@ CHAPTERS = [
 | **Dermal Component** | Partial dermis | Entire dermis |
 | **Vascular Requirement / 'Take'**| Low metabolic demand; **takes easily** on marginal beds | High metabolic demand; **requires immaculate, clean bed** |
 | **Primary Contracture** | Low (minimal elastin in thin dermis) | **High** (recoils immediately when harvested) |
-| **Secondary Contracture** | **High ($50–70\\%$)**; contracts significantly as it heals | **Low / Minimal**; resists secondary contraction |
+| **Secondary Contracture** | **High (50–70%)**; contracts significantly as it heals | **Low / Minimal**; resists secondary contraction |
 | **Cosmetic Match** | Suboptimal (shiny, pale, lacks texture) | **Superior**; matches natural color, texture, and hair |
 | **Common Clinical Use**| Large burn areas, extensive trauma wounds | Face, eyelids, aesthetic zones, flexion creases |
 
@@ -279,14 +279,14 @@ CHAPTERS = [
             "embryology_and_surgical_anatomy": """
 **Embryology & Surgical Anatomy of the Thyroid Gland:**
 - **Embryological Development:**
-  - The thyroid gland originates in the 3rd–4th week of gestation as a median endodermal thickening in the floor of the primitive pharynx at the **foramen cecum** (junction of anterior $2/3$ and posterior $1/3$ of tongue).
+  - The thyroid gland originates in the 3rd–4th week of gestation as a median endodermal thickening in the floor of the primitive pharynx at the **foramen cecum** (junction of anterior 2/3 and posterior 1/3 of tongue).
   - Migrates caudally in front of the hyoid bone and laryngeal cartilages via the **thyroglossal duct**.
   - Reaches final anatomical position over the 2nd to 4th tracheal rings by the 7th week.
   - *Parafollicular C-Cells:* Arise separately from the **Neural Crest** and migrate via the ultimobranchial bodies of the 4th/5th pharyngeal pouches to incorporate into the superolateral aspects of the lobes. Produce **Calcitonin**.
 - **Surgical Anatomy:**
-  - Butterfly-shaped gland; normal weight $20–25\\text{ g}$.
+  - Butterfly-shaped gland; normal weight 20–25 g.
   - Composed of two lateral lobes connected across the midline by a central **isthmus** lying in front of the **2nd, 3rd, and 4th tracheal rings**.
-  - **Pyramidal Lobe:** Present in $50\\%$ of individuals; a narrow projection extending upward from the isthmus or left lobe toward the hyoid bone, representing the caudal remnant of the thyroglossal duct.
+  - **Pyramidal Lobe:** Present in 50% of individuals; a narrow projection extending upward from the isthmus or left lobe toward the hyoid bone, representing the caudal remnant of the thyroglossal duct.
   - **Ligament of Berry (Suspensory Ligament of the Thyroid):** Dense thickening of the pretracheal fascia that anchors the posterior surface of the thyroid lobes firmly to the cricoid cartilage and upper tracheal rings.
   - *Pathognomonic Clinical Sign:* Because the gland is anchored to the larynx via Berry's ligament, **ALL THYROID SWELLINGS MOVE UPWARD WITH DEGLUTITION** on clinical examination.
             """,
@@ -297,20 +297,20 @@ CHAPTERS = [
    - *Nerve Relation:* High in the neck, the EBSLN (supplying the cricothyroid muscle, the 'singer's nerve') runs in close proximity to the STA. As they approach the thyroid superior pole, the nerve diverges medially away from the artery toward the cricothyroid muscle.
    - **SURGICAL GOLDEN RULE 1:**
      - **The Superior Thyroid Artery must ALWAYS be ligated individually CLOSE TO THE GLAND (on the superior pole capsule).**
-     - *Catastrophe of Error:* Ligating the artery high above the pole risks ligating or damaging the EBSLN, paralyzing the cricothyroid muscle $\\to$ patient loses the ability to hit high-pitched vocal tones, develops early vocal fatigue, and experiences voice weakness (disastrous for professional singers, teachers, and public speakers).
+     - *Catastrophe of Error:* Ligating the artery high above the pole risks ligating or damaging the EBSLN, paralyzing the cricothyroid muscle → patient loses the ability to hit high-pitched vocal tones, develops early vocal fatigue, and experiences voice weakness (disastrous for professional singers, teachers, and public speakers).
 2. **Inferior Thyroid Artery (ITA) & Recurrent Laryngeal Nerve (RLN):**
    - *Artery:* Arises from the **Thyrocervical Trunk** (a branch of the first part of the Subclavian Artery). Ascends behind the carotid sheath and arches medially behind the pretracheal fascia to enter the posterior inferior pole.
    - *Nerve Relation:* The Recurrent Laryngeal Nerve (branch of CN X Vagus) ascends in the tracheoesophageal groove. Near the inferior pole, the RLN intimately crosses or weaves between the terminal branches of the ITA before passing deep to the Ligament of Berry to enter the larynx behind the cricothyroid joint.
    - **SURGICAL GOLDEN RULE 2:**
      - **The Inferior Thyroid Artery must ALWAYS be ligated AWAY FROM THE GLAND (near its origin trunk medial to the carotid artery) OR each tiny terminal capsular branch must be ligated strictly on the true thyroid capsule.**
      - *Catastrophe of Error:* Blind mass ligation of the ITA near the inferior pole will crush or divide the RLN.
-     - *Unilateral RLN Injury:* Paralyzes the ipsilateral vocal cord in the paramedian position $\\to$ **hoarseness of voice** and weak cough.
-     - *Bilateral RLN Injury:* Both vocal cords fall into the paramedian position like flail flaps, completely closing the glottic aperture on inspiration $\\to$ **acute life-threatening stridor, respiratory arrest, and death** unless an emergency endotracheal intubation or bedside tracheostomy is instantly performed!
+     - *Unilateral RLN Injury:* Paralyzes the ipsilateral vocal cord in the paramedian position → **hoarseness of voice** and weak cough.
+     - *Bilateral RLN Injury:* Both vocal cords fall into the paramedian position like flail flaps, completely closing the glottic aperture on inspiration → **acute life-threatening stridor, respiratory arrest, and death** unless an emergency endotracheal intubation or bedside tracheostomy is instantly performed!
 3. **Venous Drainage:**
-   - *Superior Thyroid Vein:* Emerges from superior pole $\\to$ drains into **Internal Jugular Vein (IJV)**.
-   - *Middle Thyroid Vein:* Short, wide vein emerging from lateral surface; crosses the common carotid artery $\\to$ drains directly into **IJV**. (Must be identified and ligated early in thyroidectomy to safely mobilize the lobe).
-   - *Inferior Thyroid Vein:* Forms a plexus on trachea $\\to$ drains into **Left Brachiocephalic (Innominate) Vein**.
-   - *Thyroidea Ima Artery / Vein:* Present in $3–10\\%$ of cases; ascends directly from aortic arch or brachiocephalic trunk into isthmus.
+   - *Superior Thyroid Vein:* Emerges from superior pole → drains into **Internal Jugular Vein (IJV)**.
+   - *Middle Thyroid Vein:* Short, wide vein emerging from lateral surface; crosses the common carotid artery → drains directly into **IJV**. (Must be identified and ligated early in thyroidectomy to safely mobilize the lobe).
+   - *Inferior Thyroid Vein:* Forms a plexus on trachea → drains into **Left Brachiocephalic (Innominate) Vein**.
+   - *Thyroidea Ima Artery / Vein:* Present in 3–10% of cases; ascends directly from aortic arch or brachiocephalic trunk into isthmus.
 4. **Lymphatic Drainage:**
    - Drains into Prelaryngeal (Delphian node), Pretracheal, Paratracheal (Level VI central compartment), and Deep Cervical lymph nodes (Levels II, III, IV) along the IJV.
             """,
@@ -336,32 +336,32 @@ CHAPTERS = [
             "investigations_and_bethesda": """
 **Diagnostic Workup of Thyroid Disease:**
 1. **Thyroid Function Tests (TFT):**
-   - **Serum TSH (Thyroid Stimulating Hormone):** The single most sensitive initial screening test. Normal: $0.4–4.0\\text{ mIU/L}$.
-   - Free $T_3$ and Free $T_4$: Unbound, biologically active hormones.
+   - **Serum TSH (Thyroid Stimulating Hormone):** The single most sensitive initial screening test. Normal: 0.4–4.0 mIU/L.
+   - Free T₃ and Free T₄: Unbound, biologically active hormones.
 2. **High-Resolution Ultrasonography (USG Neck):**
    - Differentiates solid from cystic lesions; identifies retrosternal extension and cervical lymphadenopathy.
    - **USG Features Suggesting Malignancy (TIRADS Criteria):**
      - Marked **Hypoechogenicity**.
      - **Microcalcifications** (psammoma bodies).
      - **Irregular, lobulated, or microlobulated margins**.
-     - **Taller-than-wide shape** (AP diameter $>$ transverse diameter).
+     - **Taller-than-wide shape** (AP diameter > transverse diameter).
      - Absence of a peripheral hypoechoic halo.
      - Chaotic internal / central intranodal vascularity on color Doppler.
 3. **Fine Needle Aspiration Cytology (FNAC) — THE BETHESDA SYSTEM (I to VI):**
    - Single most important, accurate diagnostic test for solitary thyroid nodules.
    | Bethesda Category | Diagnostic Description | Risk of Malignancy | Standard Surgical Management |
    | :--- | :--- | :--- | :--- |
-   | **I** | **Non-diagnostic / Unsatisfactory** | $5–10\\%$ | Repeat USG-guided FNAC |
-   | **II** | **Benign** (Colloid nodule, Hashimoto's) | $0–3\\%$ | Clinical & USG observation |
-   | **III** | **Atypia of Undetermined Significance (AUS / FLUS)** | $10–30\\%$ | Repeat FNAC or molecular testing |
-   | **IV** | **Follicular Neoplasm / Suspicious for Follicular Neoplasm** | **$25–40\\%$** | **Diagnostic Hemithyroidectomy** (FNAC cannot assess capsular invasion!) |
-   | **V** | **Suspicious for Malignancy** | $50–75\\%$ | Lobectomy or Total Thyroidectomy |
-   | **VI** | **Malignant** (Papillary, Medullary, Anaplastic) | **$97–99\\%$** | **Total Thyroidectomy** $\\pm$ Neck Dissection |
+   | **I** | **Non-diagnostic / Unsatisfactory** | 5–10% | Repeat USG-guided FNAC |
+   | **II** | **Benign** (Colloid nodule, Hashimoto's) | 0–3% | Clinical & USG observation |
+   | **III** | **Atypia of Undetermined Significance (AUS / FLUS)** | 10–30% | Repeat FNAC or molecular testing |
+   | **IV** | **Follicular Neoplasm / Suspicious for Follicular Neoplasm** | **25–40%** | **Diagnostic Hemithyroidectomy** (FNAC cannot assess capsular invasion!) |
+   | **V** | **Suspicious for Malignancy** | 50–75% | Lobectomy or Total Thyroidectomy |
+   | **VI** | **Malignant** (Papillary, Medullary, Anaplastic) | **97–99%** | **Total Thyroidectomy** ± Neck Dissection |
 4. **Radioisotope Scintigraphy (I-123 or Tc-99m Pertechnetate):**
    - Indicated primarily when TSH is suppressed (subclinical or overt hyperthyroidism).
-   - **Cold Nodule ($80–85\\%$ of all nodules):** Decreased uptake compared to normal parenchyma; **$15–20\\%$ carry risk of malignancy**.
-   - **Hot Nodule ($5\\%$):** Autonomous hyperfunctioning nodule with suppressed background gland; virtually always benign ($<1\\%$ risk of malignancy).
-   - *Warm Nodule ($10\\%$):* Normal uptake matching background gland; low malignancy risk.
+   - **Cold Nodule (80–85% of all nodules):** Decreased uptake compared to normal parenchyma; **15–20% carry risk of malignancy**.
+   - **Hot Nodule (5%):** Autonomous hyperfunctioning nodule with suppressed background gland; virtually always benign (<1% risk of malignancy).
+   - *Warm Nodule (10%):* Normal uptake matching background gland; low malignancy risk.
 5. **Serum Calcitonin:** Tumor marker for **Medullary Thyroid Carcinoma**; screening test in patients with MEN 2A/2B or family history.
 6. **Serum Thyroglobulin (Tg):** Not useful for initial cancer diagnosis, but the **gold-standard tumor marker for post-thyroidectomy surveillance** in Differentiated Thyroid Cancer (rising Tg indicates recurrence).
             """,
@@ -371,9 +371,9 @@ CHAPTERS = [
 - **Classification:**
   1. *Simple (Euthyroid) Goitre:*
      - Physiological (puberty, pregnancy).
-     - Endemic (iodine deficiency in mountainous regions; $>10\\%$ of population).
+     - Endemic (iodine deficiency in mountainous regions; >10% of population).
      - Sporadic (goitrogens: cabbage, turnips, cassava, lithium, sulfonamides).
-     - Pathogenesis: Low $T_3/T_4 \\to$ elevated TSH $\\to$ diffuse follicular hyperplasia $\\to$ repetitive cycles of hyperplasia and involution $\\to$ **Multinodular Colloid Goitre (MNG)**.
+     - Pathogenesis: Low T₃/T₄ → elevated TSH → diffuse follicular hyperplasia → repetitive cycles of hyperplasia and involution → **Multinodular Colloid Goitre (MNG)**.
   2. *Toxic Goitre (Thyrotoxicosis):*
      - **Primary Thyrotoxicosis (GRAVES' DISEASE):**
        - Autoimmune disorder; diffuse toxic goitre.
@@ -388,7 +388,7 @@ CHAPTERS = [
        - *Extrathyroidal Manifestations:* **Pretibial Myxedema** (non-pitting, orange-peel violaceous thickening over pretibial area) and **Thyroid Acropachy** (clubbing of fingers).
      - **Secondary Thyrotoxicosis (PLUMMER'S DISEASE / Toxic Multinodular Goitre & Toxic Adenoma):**
        - Long-standing simple euthyroid multinodular goitre where one or more autonomous nodules begin hypersecreting thyroid hormones independent of TSH.
-       - Characteristically occurs in older patients ($>50\\text{ years}$).
+       - Characteristically occurs in older patients (>50 years).
        - **Clinical Distinctions from Graves':**
          - Eye signs and pretibial myxedema are completely **ABSENT**.
          - **Cardiac signs predominate:** Atrial fibrillation, tachycardia, palpitations, high-output congestive heart failure.
@@ -397,13 +397,13 @@ CHAPTERS = [
 **Solitary Thyroid Nodule (STN) Evaluation Algorithm:**
 - **Definition:** A discrete, palpably distinct swelling within an otherwise clinically normal thyroid gland.
 - **Differential Diagnosis:**
-  - Dominant nodule of a multinodular goitre ($50\\%$).
-  - Follicular Adenoma (benign neoplasm, $20\\%$).
-  - Thyroid Cyst ($10–15\\%$, usually degenerated colloid nodule).
-  - **Thyroid Carcinoma ($10–15\\%$, Papillary, Follicular, Medullary, Anaplastic)**.
+  - Dominant nodule of a multinodular goitre (50%).
+  - Follicular Adenoma (benign neoplasm, 20%).
+  - Thyroid Cyst (10–15%, usually degenerated colloid nodule).
+  - **Thyroid Carcinoma (10–15%, Papillary, Follicular, Medullary, Anaplastic)**.
   - Hashimoto's thyroiditis focus.
 - **Clinical High-Risk Red Flags for Malignancy:**
-  - Extremes of age ($<20\\text{ years}$ or $>60\\text{ years}$).
+  - Extremes of age (<20 years or >60 years).
   - Male gender (nodules in males carry a much higher malignancy rate).
   - History of head/neck ionizing radiation in childhood.
   - Rapid, painless enlargement.
@@ -412,59 +412,59 @@ CHAPTERS = [
   - Pressure symptoms: Dysphonia/hoarseness (RLN infiltration), stridor, dysphagia.
 - **Stepwise Algorithmic Approach:**
   1. *Step 1:* Measure **Serum TSH**.
-     - If TSH is suppressed $\\to$ Perform Radioisotope Scan $\\to$ If 'Hot', treat hyperthyroidism; if 'Cold', proceed to USG/FNAC.
-     - If TSH is normal or elevated $\\to$ Proceed immediately to Step 2.
+     - If TSH is suppressed → Perform Radioisotope Scan → If 'Hot', treat hyperthyroidism; if 'Cold', proceed to USG/FNAC.
+     - If TSH is normal or elevated → Proceed immediately to Step 2.
   2. *Step 2:* High-Resolution **USG of Neck**.
      - Evaluates TIRADS score, identifies occult nodules, assesses lymph nodes.
   3. *Step 3:* **USG-Guided FNAC**.
      - Report according to Bethesda System Categories I–VI.
-     - If Bethesda II (Benign) $\\to$ Conservative follow-up.
-     - If Bethesda IV (Follicular Neoplasm) $\\to$ **Diagnostic Hemithyroidectomy**.
-     - If Bethesda V/VI (Suspicious/Malignant) $\\to$ **Total Thyroidectomy**.
+     - If Bethesda II (Benign) → Conservative follow-up.
+     - If Bethesda IV (Follicular Neoplasm) → **Diagnostic Hemithyroidectomy**.
+     - If Bethesda V/VI (Suspicious/Malignant) → **Total Thyroidectomy**.
             """,
             "thyroid_malignancies": """
 **Classification & Monograph of Thyroid Carcinomas:**
-1. **Papillary Thyroid Carcinoma (PTC, $80–85\\%$):**
-   - Most common thyroid malignancy. Female:Male $3:1$, young adults ($20–40\\text{ years}$).
+1. **Papillary Thyroid Carcinoma (PTC, 80–85%):**
+   - Most common thyroid malignancy. Female:Male 3:1, young adults (20–40 years).
    - Etiology: Childhood ionizing radiation exposure; *BRAF* V600E mutation, *RET/PTC* rearrangement.
-   - Pathology: Multifocal in up to $40\\%$. Unencapsulated.
-   - **Route of Spread:** Spreads predominantly via **LYMPHATICS to regional cervical lymph nodes** ($50\\%$ have nodal metastases at presentation). Hematogenous spread is rare.
+   - Pathology: Multifocal in up to 40%. Unencapsulated.
+   - **Route of Spread:** Spreads predominantly via **LYMPHATICS to regional cervical lymph nodes** (50% have nodal metastases at presentation). Hematogenous spread is rare.
    - **Diagnostic Histopathology Hallmarks:**
      - Ground-glass / optically clear nuclei with peripheral chromatin condensation (**'Orphan Annie Eyes' nuclei**).
      - Longitudinal nuclear grooves ('coffee bean' appearance).
      - Intranuclear cytoplasmic pseudo-inclusions.
-     - **PSAMMOMA BODIES:** Concentric, round, laminated calcific spherules representing necrotic papillary tips ($50\\%$ of cases).
-   - Prognosis: Excellent ($>90–95\\%$ 10-year survival).
-   - Treatment: **Total Thyroidectomy** $\\pm$ Central compartment (Level VI) neck dissection; postoperative **Radioactive Iodine (RAI, $^{131}\\text{I}$) Ablation**; lifelong suppressive Levothyroxine.
-2. **Follicular Thyroid Carcinoma (FTC, $10–15\\%$):**
-   - Older age group ($40–60\\text{ years}$); higher in iodine-deficient areas; *RAS* mutations, *PAX8-PPAR$\\gamma$*.
+     - **PSAMMOMA BODIES:** Concentric, round, laminated calcific spherules representing necrotic papillary tips (50% of cases).
+   - Prognosis: Excellent (>90–95% 10-year survival).
+   - Treatment: **Total Thyroidectomy** ± Central compartment (Level VI) neck dissection; postoperative **Radioactive Iodine (RAI, ¹³¹I) Ablation**; lifelong suppressive Levothyroxine.
+2. **Follicular Thyroid Carcinoma (FTC, 10–15%):**
+   - Older age group (40–60 years); higher in iodine-deficient areas; *RAS* mutations, *PAX8-PPARγ*.
    - Typically solitary, fleshy, encapsulated tumor.
-   - **Route of Spread:** Spreads predominantly via **HEMATOGENOUS ROUTE to bones and lungs**. Lymphatic spread is exceedingly rare ($<5\\%$).
+   - **Route of Spread:** Spreads predominantly via **HEMATOGENOUS ROUTE to bones and lungs**. Lymphatic spread is exceedingly rare (<5%).
    - *Clinical Presentation of Metastasis:* Classical presentation is a **pulsatile, osteolytic bone metastasis** in the skull, sternum, or pelvis!
    - **Crucial Diagnostic Axiom:**
      - **FNAC CANNOT DIFFERENTIATE FOLLICULAR ADENOMA FROM FOLLICULAR CARCINOMA!**
      - Both show sheets of identical follicular cells. Carcinoma is diagnosed **ONLY by demonstrating capsular invasion or vascular invasion** on permanent histology.
      - Hence, any Bethesda IV nodule must undergo **Diagnostic Hemithyroidectomy**.
-   - Treatment: Total Thyroidectomy followed by $^{131}\\text{I}$ RAI ablation.
-3. **Medullary Thyroid Carcinoma (MTC, $5–7\\%$):**
+   - Treatment: Total Thyroidectomy followed by ¹³¹I RAI ablation.
+3. **Medullary Thyroid Carcinoma (MTC, 5–7%):**
    - Neuroendocrine tumor arising from **Parafollicular C-cells** (Neural Crest origin, APUD system).
    - Secretes **Calcitonin** (biomarker for diagnosis and recurrence) and Carcinoembryonic Antigen (CEA).
    - **Two Clinical Forms:**
-     - *Sporadic ($75\\%$):* Unilateral solitary tumor in 5th–6th decades.
-     - *Familial ($25\\%$):* Associated with **Multiple Endocrine Neoplasia (MEN 2A and MEN 2B)** and Familial MTC (FMTC). Point mutations in the **RET Proto-Oncogene** (Chromosome 10). Multicentric, bilateral, C-cell hyperplasia.
+     - *Sporadic (75%):* Unilateral solitary tumor in 5th–6th decades.
+     - *Familial (25%):* Associated with **Multiple Endocrine Neoplasia (MEN 2A and MEN 2B)** and Familial MTC (FMTC). Point mutations in the **RET Proto-Oncogene** (Chromosome 10). Multicentric, bilateral, C-cell hyperplasia.
    - **Histopathology:**
      - Sheets and cords of uniform polygonal cells separated by an **AMYLOID STROMA** (derived from procalcitonin).
      - Stains with **Congo Red**, showing pathognomonic **apple-green birefringence** under polarized light.
    - **Treatment:**
-     - **Total Thyroidectomy with Bilateral Central Compartment Neck Dissection (Level VI)** $\\pm$ Lateral neck dissection.
-     - *Critical Note:* **MTC cells DO NOT trap iodine!** Radioactive iodine ($^{131}\\text{I}$) and TSH suppression have **NO therapeutic role**.
-4. **Anaplastic (Undifferentiated) Carcinoma ($1–2\\%$):**
-   - Highly aggressive; elderly patients ($>65\\text{ years}$).
+     - **Total Thyroidectomy with Bilateral Central Compartment Neck Dissection (Level VI)** ± Lateral neck dissection.
+     - *Critical Note:* **MTC cells DO NOT trap iodine!** Radioactive iodine (¹³¹I) and TSH suppression have **NO therapeutic role**.
+4. **Anaplastic (Undifferentiated) Carcinoma (1–2%):**
+   - Highly aggressive; elderly patients (>65 years).
    - Presents as a rapidly enlarging, stony hard, fixed neck mass with severe hoarseness, dysphagia, stridor, and tracheal compression within weeks.
    - Histopathology: Pleomorphic giant cells, spindle cells.
-   - Dismal prognosis: Median survival $3–6\\text{ months}$; nearly all patients succumb to local airway asphyxia.
+   - Dismal prognosis: Median survival 3–6 months; nearly all patients succumb to local airway asphyxia.
    - Treatment: Palliative. Maintain airway (tracheostomy or tracheal stenting), palliative radiation, and doxorubicin chemotherapy.
-5. **Thyroid Lymphoma ($1–2\\%$):**
+5. **Thyroid Lymphoma (1–2%):**
    - Non-Hodgkin B-cell lymphoma. Arises almost exclusively on a background of long-standing **Hashimoto's Thyroiditis**.
    - Rapidly enlarging goiter; dramatically responsive to systemic chemotherapy (CHOP regimen) and radiotherapy (surgery is not indicated except for biopsy).
             """,
@@ -472,14 +472,14 @@ CHAPTERS = [
 **Inflammatory Disorders of the Thyroid (Thyroiditis):**
 1. **Hashimoto's Thyroiditis (Chronic Lymphocytic Thyroiditis):**
    - Autoimmune destruction; most common cause of hypothyroidism in non-endemic areas.
-   - Antibodies: **Anti-TPO (Thyroid Peroxidase)** antibodies ($>90\\%$) and Anti-Thyroglobulin antibodies.
+   - Antibodies: **Anti-TPO (Thyroid Peroxidase)** antibodies (>90%) and Anti-Thyroglobulin antibodies.
    - Pathology: Dense lymphocytic and plasma cell infiltration with germinal centers; follicular atrophy; oxyphilic metaplasia creating **Hürthle / Askanazy cells**.
    - Presents with diffuse, rubbery, bosselated goitre with gradual hypothyroidism.
    - Treatment: Lifelong Levothyroxine replacement.
 2. **Subacute Granulomatous Thyroiditis (De Quervain's Thyroiditis):**
    - Viral etiology (following mumps, coxsackie, adenovirus upper respiratory infection).
-   - **Hallmark Presentation:** **EXQUISITELY PAINFUL AND TENDER THYROID GLAND**, radiation of pain to ears/jaw, fever, and markedly elevated ESR ($>60–100\\text{ mm/h}$).
-   - Triphasic course: Transient hyperthyroidism (from follicular disruption) $\\to$ transient hypothyroidism $\\to$ complete euthyroid recovery.
+   - **Hallmark Presentation:** **EXQUISITELY PAINFUL AND TENDER THYROID GLAND**, radiation of pain to ears/jaw, fever, and markedly elevated ESR (>60–100 mm/h).
+   - Triphasic course: Transient hyperthyroidism (from follicular disruption) → transient hypothyroidism → complete euthyroid recovery.
    - Treatment: Self-limiting. High-dose NSAIDs (Ibuprofen); oral Prednisolone for severe pain.
 3. **Riedel's Thyroiditis (Invasive Fibrous Thyroiditis):**
    - Rare autoimmune/IgG4-related systemic fibro-inflammatory disease.
@@ -489,8 +489,8 @@ CHAPTERS = [
             """,
             "thyroidectomy_operative_steps": """
 **Operative Surgery — Total Thyroidectomy Step-by-Step:**
-1. **Position:** Supine, neck extended over an interscapular sandbag (Rose position), head-up tilt of $15^\\circ$ (reverse Trendelenburg) to promote venous drainage.
-2. **Incision:** Transverse, symmetrical collar incision (**Kocher's incision**) made along a natural skin crease, approximately **$2\\text{ cm}$ above the suprasternal notch**, extending between the anterior borders of both SCM muscles.
+1. **Position:** Supine, neck extended over an interscapular sandbag (Rose position), head-up tilt of 15° (reverse Trendelenburg) to promote venous drainage.
+2. **Incision:** Transverse, symmetrical collar incision (**Kocher's incision**) made along a natural skin crease, approximately **2 cm above the suprasternal notch**, extending between the anterior borders of both SCM muscles.
 3. **Flap Elevation:** Subplatysmal flaps raised:
    - Superior flap elevated to the level of the thyroid cartilage notch.
    - Inferior flap elevated to the suprasternal notch.
@@ -507,8 +507,8 @@ CHAPTERS = [
    - **The Recurrent Laryngeal Nerve (RLN) is formally identified** in the tracheoesophageal groove as it passes deep to Berry's ligament.
    - **The branches of the Inferior Thyroid Artery (ITA) are ligated on the capsule or far laterally**, preserving the arterial branches supplying the Parathyroid Glands.
 8. **Parathyroid Preservation:**
-   - Superior and inferior parathyroid glands (mustard-yellow/brown discs, $3–6\\text{ mm}$) identified with their feeding vessels and dissected cleanly away from the posterior thyroid capsule.
-   - Any inadvertently devascularized parathyroid is immediately minced into $1\\text{ mm}$ fragments and **auto-transplanted into the sternocleidomastoid or brachioradialis muscle**.
+   - Superior and inferior parathyroid glands (mustard-yellow/brown discs, 3–6 mm) identified with their feeding vessels and dissected cleanly away from the posterior thyroid capsule.
+   - Any inadvertently devascularized parathyroid is immediately minced into 1 mm fragments and **auto-transplanted into the sternocleidomastoid or brachioradialis muscle**.
 9. **Release of Ligament of Berry & Isthmusectomy:**
    - The lobe is gently shaved off the trachea, dividing the suspensory Ligament of Berry under direct RLN visualization.
    - Repeated on contralateral side for Total Thyroidectomy.
@@ -529,27 +529,27 @@ CHAPTERS = [
      - This immediately relieves tracheal compression.
      - Endotracheal intubation is secured, and the patient is transferred urgently to the operating theatre to ligate the bleeding vessel under sterile conditions.
 2. **Recurrent Laryngeal Nerve (RLN) Injury:**
-   - *Unilateral Injury ($1–2\\%$, transient in $5\\%$):* Cord paralyzed in paramedian position $\\to$ hoarseness, breathy voice. Managed with speech therapy; vocal cord medialization thyroplasty if permanent.
-   - *Bilateral Injury ($<0.5\\%$):* Both cords fall into paramedian position $\\to$ **acute inspiratory stridor and airway asphyxia** immediately upon extubation. Requires immediate re-intubation or emergency bedside tracheostomy.
+   - *Unilateral Injury (1–2%, transient in 5%):* Cord paralyzed in paramedian position → hoarseness, breathy voice. Managed with speech therapy; vocal cord medialization thyroplasty if permanent.
+   - *Bilateral Injury (<0.5%):* Both cords fall into paramedian position → **acute inspiratory stridor and airway asphyxia** immediately upon extubation. Requires immediate re-intubation or emergency bedside tracheostomy.
 3. **External Branch of Superior Laryngeal Nerve (EBSLN) Injury:**
-   - Paralyzes cricothyroid muscle $\\to$ loss of high-pitch vocal register and rapid vocal fatigue.
+   - Paralyzes cricothyroid muscle → loss of high-pitch vocal register and rapid vocal fatigue.
 4. **Hypocalcemia & Hypoparathyroidism (Tetany):**
    - Results from inadvertent excision, devascularization, or ischemic stunning of parathyroid glands.
    - Occurs **24 to 72 hours** postoperatively.
    - *Symptoms:* Perioral tingling, numbness in fingers and toes, anxiety, painful muscle cramps, carpopedal spasm.
    - *Classic Clinical Signs:*
      - **Chvostek's Sign:** Tapping over the facial nerve trunk anterior to the tragus produces involuntary twitching of ipsilateral facial muscles (angle of mouth, nose).
-     - **Trousseau's Sign:** Inflating a sphygmomanometer blood pressure cuff to $20\\text{ mmHg}$ above systolic blood pressure for **$3\\text{ minutes}$** induces painful carpal spasm (flexion of wrist and metacarpophalangeal joints, extension of interphalangeal joints, adduction of thumb — 'obstetrician's hand').
-   - *Emergency Treatment:* **Slow Intravenous infusion of $10\\text{ mL}$ of $10\\%\\text{ Calcium Gluconate}$ in $100\\text{ mL}$ saline over 10 to 15 minutes** (cardiac monitoring required). Followed by oral elemental calcium ($1–3\\text{ g/day}$) and active Vitamin D (**Calcitriol** $0.25–1.0\\mu\\text{g/day}$).
+     - **Trousseau's Sign:** Inflating a sphygmomanometer blood pressure cuff to 20 mmHg above systolic blood pressure for **3 minutes** induces painful carpal spasm (flexion of wrist and metacarpophalangeal joints, extension of interphalangeal joints, adduction of thumb — 'obstetrician's hand').
+   - *Emergency Treatment:* **Slow Intravenous infusion of 10 mL of 10% Calcium Gluconate in 100 mL saline over 10 to 15 minutes** (cardiac monitoring required). Followed by oral elemental calcium (1–3 g/day) and active Vitamin D (**Calcitriol** 0.25–1.0µg/day).
 5. **Thyroid Storm (Thyrotoxic Crisis):**
    - Rare, life-threatening hypermetabolic emergency caused by massive release of thyroid hormones into circulation during surgery on an inadequately prepared thyrotoxic patient.
-   - *Features:* Hyperpyrexia ($>40^\\circ\\text{C}$), marked tachycardia ($>140–160\\text{ bpm}$), cardiac arrhythmias, delirium, agitation, high-output heart failure.
+   - *Features:* Hyperpyrexia (>40°C), marked tachycardia (>140–160 bpm), cardiac arrhythmias, delirium, agitation, high-output heart failure.
    - *Emergency Management:*
      - ICU admission, active external cooling blankets.
-     - **Beta-Blockers:** IV Propranolol ($1–2\\text{ mg}$ slow IV) to control adrenergic storm and block peripheral $T_4 \\to T_3$ conversion.
-     - **Antithyroid Drugs:** High-dose Propylthiouracil (PTU $600–1000\\text{ mg}$ loading via NG tube) or Methimazole.
-     - **Iodine Therapy:** Lugol's iodine ($10\\text{ drops}$ orally) administered **at least 1 hour after PTU** to prevent organification.
-     - **Corticosteroids:** IV Hydrocortisone ($100\\text{ mg}$ every 8 hours) to prevent relative adrenal insufficiency and inhibit peripheral conversion.
+     - **Beta-Blockers:** IV Propranolol (1–2 mg slow IV) to control adrenergic storm and block peripheral T₄ → T₃ conversion.
+     - **Antithyroid Drugs:** High-dose Propylthiouracil (PTU 600–1000 mg loading via NG tube) or Methimazole.
+     - **Iodine Therapy:** Lugol's iodine (10 drops orally) administered **at least 1 hour after PTU** to prevent organification.
+     - **Corticosteroids:** IV Hydrocortisone (100 mg every 8 hours) to prevent relative adrenal insufficiency and inhibit peripheral conversion.
             """
         },
         "viva_pearls": [

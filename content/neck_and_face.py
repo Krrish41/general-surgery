@@ -47,7 +47,7 @@ CHAPTERS = [
 - **The Fluctuation Test:**
   - *Definition:* The transmission of a fluid impulse across a cavity in two planes perpendicular to each other.
   - *Technique:* Two fingers (watchers) are placed on the swelling without moving. A third finger (displacer) applies gentle vertical pressure between them. An expansile impulse is felt by the watching fingers.
-  - *Mandatory Rule:* The test **MUST BE REPEATED IN A PLANE AT RIGHT ANGLES ($90\\circ$)** to the first plane.
+  - *Mandatory Rule:* The test **MUST BE REPEATED IN A PLANE AT RIGHT ANGLES (90°)** to the first plane.
   - *Why one plane is fallacious:* In normal muscle (e.g. quadriceps femoris), an impulse can be transmitted transversely across the fibers, but is completely absent in the longitudinal axis. Valid fluctuation requires transmission in BOTH perpendicular axes.
 - **The Transillumination Test:**
   - Evaluates whether light can pass unobstructed through the swelling.
@@ -92,15 +92,15 @@ CHAPTERS = [
             "thyroglossal_cyst": """
 **Thyroglossal Cyst (15-Mark Essay Framework):**
 - **Embryological Basis:**
-  - The thyroid gland begins as a median endodermal diverticulum at the **foramen cecum** at the junction of the anterior $2/3$ and posterior $1/3$ of the tongue.
+  - The thyroid gland begins as a median endodermal diverticulum at the **foramen cecum** at the junction of the anterior 2/3 and posterior 1/3 of the tongue.
   - It descends caudally in the midline through the developing hyoid bone to reach its adult pretracheal position.
   - Normally, the thyroglossal duct obliterates between the 6th and 8th weeks of gestation.
   - Failure of obliteration leaves an epithelial tract. Secretions accumulate in the persistent patent canal, creating a **tubulo-embryonic dermoid cyst**.
 - **Anatomical Locations:**
-  - Subhyoid ($65\\%$, most common, just below the hyoid bone).
-  - Suprahyoid ($20\\%$).
-  - At the level of the thyroid cartilage ($10\\%$).
-  - Base of the tongue / foramen cecum (lingual thyroglossal cyst, $2\\%$).
+  - Subhyoid (65%, most common, just below the hyoid bone).
+  - Suprahyoid (20%).
+  - At the level of the thyroid cartilage (10%).
+  - Base of the tongue / foramen cecum (lingual thyroglossal cyst, 2%).
 - **Clinical Presentation:**
   - Most common in children and young adults (under 20 years).
   - Painless, smooth, globular, soft, cystic swelling strictly in the midline of the neck.
@@ -112,16 +112,16 @@ CHAPTERS = [
 - **Complications:**
   - Secondary infection and abscess formation.
   - **Thyroglossal Fistula:** Always secondary/iatrogenic (never congenital!), resulting from spontaneous rupture or ill-advised simple incision and drainage of an infected thyroglossal cyst. Discharges mucoid fluid and has a crescentic puckered opening.
-  - Malignant transformation ($1–2\\%$, usually Papillary Thyroid Carcinoma arising from ectopic thyroid rests).
+  - Malignant transformation (1–2%, usually Papillary Thyroid Carcinoma arising from ectopic thyroid rests).
 - **Definitive Surgical Management — SISTRUNK OPERATION:**
-  - *Rationale:* Simple enucleation of the cyst carries an unacceptable recurrence rate of $50–60\\%$ because microscopic ductal branches weave through and around the hyoid bone.
+  - *Rationale:* Simple enucleation of the cyst carries an unacceptable recurrence rate of 50–60% because microscopic ductal branches weave through and around the hyoid bone.
   - *Procedure:*
     1. Transverse skin-crease incision over the cyst.
     2. Cyst mobilized carefully up to the body of the hyoid bone.
-    3. **Resection of the central core ($1–1.5\\text{ cm}$) of the body of the hyoid bone** in continuity with the cyst.
+    3. **Resection of the central core (1–1.5 cm) of the body of the hyoid bone** in continuity with the cyst.
     4. Coring out of a core of genioglossus muscle tissue and the proximal ductal tract extending up to the **foramen cecum** at the base of the tongue.
     5. The tongue base is repaired, hemostasis achieved, and wound closed in layers with a small drain.
-    6. Recurrence drops to $<3\\%$ with Sistrunk operation.
+    6. Recurrence drops to <3% with Sistrunk operation.
             """,
             "branchial_cyst": """
 **Branchial Cyst (15-Mark Essay Framework):**
@@ -129,7 +129,7 @@ CHAPTERS = [
 - **Anatomical Location:**
   - Characteristically located in the upper anterior triangle of the neck, emerging from **underneath the anterior border of the upper third of the Sternocleidomastoid muscle (SCM)**, at the junction of its upper and middle thirds.
 - **Clinical Features:**
-  - Typically presents in young adults ($20–30\\text{ years}$) following an upper respiratory infection that causes rapid enlargement.
+  - Typically presents in young adults (20–30 years) following an upper respiratory infection that causes rapid enlargement.
   - Painless, smooth, globular, well-circumscribed, soft cystic swelling.
   - **Fluctuation Test:** Positive.
   - **Transillumination Test:** **NEGATIVE** (contains thick, creamy, turbid fluid rich in cholesterol crystals).
@@ -158,7 +158,7 @@ CHAPTERS = [
    - *Pathology:* Benign tumor of mature adipocytes; can be encapsulated or diffuse (nape of neck).
    - *Pathognomonic Signs:*
      - **Slipping Test Positive:** When the edge of the swelling is pressed gently, it slips away from beneath the examining finger.
-     - **Pseudofluctuation Positive:** Soft, fluid-like feel due to liquid consistency of human fat at body temperature ($37^\\circ\\text{C}$).
+     - **Pseudofluctuation Positive:** Soft, fluid-like feel due to liquid consistency of human fat at body temperature (37°C).
      - Transillumination negative; lobulated surface with distinct edges.
    - *Treatment:* Surgical excision with intact fibrous capsule.
 5. **Ludwig's Angina:**
@@ -197,8 +197,8 @@ CHAPTERS = [
     - *Malignant Change:* Very rare transformation into Basal Cell Carcinoma.
 11. **Vascular Malformations & Capillary Hemangiomas:**
     - *Salmon Patch:* Bluish-pink flat patch on forehead or eyelids present at birth; spontaneously disappears by 1 year of age; requires **reassurance only**.
-    - *Port-Wine Stain (Nevus Flammeus):* Permanent, flat, purple-red vascular discoloration on face, neck, or trunk; does not regress; blanches on pressure. Treated with pulsed dye laser ($585\text{ nm}$).
-    - **Sturge-Weber Syndrome:** Triad of facial Port-Wine stain in $V_1$ trigeminal distribution + ipsilateral leptomeningeal cerebral angiomatosis + epilepsy, mental retardation, and glaucoma.
+    - *Port-Wine Stain (Nevus Flammeus):* Permanent, flat, purple-red vascular discoloration on face, neck, or trunk; does not regress; blanches on pressure. Treated with pulsed dye laser (585 nm).
+    - **Sturge-Weber Syndrome:** Triad of facial Port-Wine stain in V₁ trigeminal distribution + ipsilateral leptomeningeal cerebral angiomatosis + epilepsy, mental retardation, and glaucoma.
             """,
 
             "master_comparison_table": """
@@ -212,7 +212,7 @@ CHAPTERS = [
 | **Branchial Cyst** | Anterior triangle (upper 1/3 SCM) | Soft / Tense cystic | **+ve** | **-ve** | No | No | Deep to anterior border SCM; cholesterol crystals | Complete surgical excision |
 | **Lipoma** | Any triangle | Soft lobulated | **Pseudo +ve**| **-ve** | No | No | **Slipping test positive**; lobulated margin | Excision with capsule |
 | **Ludwig's Angina** | Submandibular & sublingual | Woody brawny | **-ve** | **-ve** | No | No | Elevated tongue; dental sepsis; airway stridor | Airway + Debridement + Antibiotics |
-| **Carotid Body Tumor** | Carotid triangle | Firm pulsating | **-ve** | **-ve** | No | No | **Fontaine's sign** (horizontal mobility only) | Subadventitial excision $\\pm$ bypass |
+| **Carotid Body Tumor** | Carotid triangle | Firm pulsating | **-ve** | **-ve** | No | No | **Fontaine's sign** (horizontal mobility only) | Subadventitial excision ± bypass |
 | **Sternomastoid Tumor**| Lower 1/3 SCM | Firm fibrous | **-ve** | **-ve** | No | No | Head tilted to same side, chin to opposite | Bipolar release (tenotomy) |
 | **Cystic Hygroma** | Posterior triangle (lower 1/3) | Soft compressible | **+ve** | **BRILLIANT** | No | No | **Brilliantly transilluminant**; jugular sac remnant | Excision / Bleomycin sclerotherapy |
             """
@@ -270,12 +270,12 @@ CHAPTERS = [
 **Management of Tuberculous Cervical Lymphadenitis & Cold Abscess:**
 1. **Anti-Tubercular Therapy (ATT):**
    - The cornerstone of definitive treatment.
-   - *Intensive Phase (2 Months):* Isoniazid ($H$), Rifampicin ($R$), Pyrazinamide ($Z$), Ethambutol ($E$).
-   - *Continuation Phase (4 Months):* Isoniazid ($H$) and Rifampicin ($R$).
+   - *Intensive Phase (2 Months):* Isoniazid (H), Rifampicin (R), Pyrazinamide (Z), Ethambutol (E).
+   - *Continuation Phase (4 Months):* Isoniazid (H) and Rifampicin (R).
    - Co-prescribe **Pyridoxine (Vitamin B6)** to prevent isoniazid-induced peripheral neuropathy.
 2. **Aspiration Technique for Cold Abscess:**
    - **Absolute Surgical Rule:** **NEVER INCISION AND DRAINAGE!** Incising a cold abscess results in a chronic, unhealed, secondary infected tuberculous sinus that can persist for years.
-   - *Technique:* Aspiration performed using a wide-bore needle ($16\\text{G}$ or $18\\text{G}$) introduced through **healthy skin at a non-dependent site** via a zig-zag subcutaneous track (Z-track technique). When the needle is withdrawn, the overlapping tissue layers prevent sinus formation.
+   - *Technique:* Aspiration performed using a wide-bore needle (16G or 18G) introduced through **healthy skin at a non-dependent site** via a zig-zag subcutaneous track (Z-track technique). When the needle is withdrawn, the overlapping tissue layers prevent sinus formation.
 3. **Surgical Excision:**
    - Reserved for diagnostic biopsy when FNAC is inconclusive, or for persistent large matted necrotic masses that fail to resolve after full ATT.
             """,
@@ -289,15 +289,15 @@ CHAPTERS = [
      - When firm pressure is applied over the lesion with a transparent glass slide, the surrounding reactive hyperemia blanches away, revealing pathognomonic translucent, yellowish-brown **'apple-jelly' nodules**.
    - As nodules ulcerate, healing occurs with dense, disfiguring cicatricial fibrosis at the center while the active border continues spreading like a wolf (*lupus* = wolf).
    - Facial fibrosis leads to rigid contraction and distortion of facial features (**leonine facies**).
-   - **Malignancy Risk:** Approximately $1–2\\%$ of long-standing lupus scars undergo malignant transformation into Squamous Cell Carcinoma (**Marjolin's ulcer**).
+   - **Malignancy Risk:** Approximately 1–2% of long-standing lupus scars undergo malignant transformation into Squamous Cell Carcinoma (**Marjolin's ulcer**).
 
 2. **Directly Observed Treatment Short-Course (DOTS) Strategy:**
    - Failure of patient compliance with daily medications is the single greatest cause of treatment failure and multi-drug resistant tuberculosis (MDR-TB).
    - The Revised National Tuberculosis Control Program (RNTCP / NTEP) incorporates DOTS:
      - Every dose of anti-tubercular medication is ingested under the **direct observation of an assigned healthcare provider or trained treatment observer**.
-     - Standard 6-month regimen: 2 months of intensive 4-drug therapy ($HRZE$) followed by 4 months of continuation therapy ($HR$).
-     - Dosing: Isoniazid ($300\text{ mg/day}$, $5\text{ mg/kg}$), Rifampicin ($450–600\text{ mg/day}$, $10\text{ mg/kg}$), Pyrazinamide ($1500\text{ mg/day}$, $30\text{ mg/kg}$), Ethambutol ($800\text{ mg/day}$, $25\text{ mg/kg}$). Co-prescribe Pyridoxine ($10–20\text{ mg/day}$).
-     - Ensures cure rates exceeding $90\\%$, prevents emergence of MDR-TB, and permits early detection of hepatotoxicity and optic neuritis.
+     - Standard 6-month regimen: 2 months of intensive 4-drug therapy (HRZE) followed by 4 months of continuation therapy (HR).
+     - Dosing: Isoniazid (300 mg/day, 5 mg/kg), Rifampicin (450–600 mg/day, 10 mg/kg), Pyrazinamide (1500 mg/day, 30 mg/kg), Ethambutol (800 mg/day, 25 mg/kg). Co-prescribe Pyridoxine (10–20 mg/day).
+     - Ensures cure rates exceeding 90%, prevents emergence of MDR-TB, and permits early detection of hepatotoxicity and optic neuritis.
 """
         },
         "viva_pearls": [
@@ -351,7 +351,7 @@ A wound is defined as a break in the continuity of the lining surface epithelium
    - *Management:* Prevention of infection by thorough mechanical scrubbing with soap, warm sterile water, and saline under local or regional anesthesia. Abrasions of the face may be left open without dressings. Re-epithelialization occurs in about **10 days**. Secondary bacterial infection may convert an abrasion into full-thickness skin loss.
 2. **Contusion (Bruise):**
    - Skin surface remains intact, but blunt force causes subcutaneous capillary disruption and bleeding into tissue spaces, causing local swelling and discoloration.
-   - *Color Evolution:* Initially red $\\to$ turns blue $\\to$ black $\\to$ fades to greenish-yellow $\\to$ returns to normal skin color as hemoglobin degrades into biliverdin and hemosiderin.
+   - *Color Evolution:* Initially red → turns blue → black → fades to greenish-yellow → returns to normal skin color as hemoglobin degrades into biliverdin and hemosiderin.
    - *Management:* Conservative; cold compresses initially, no surgical treatment required.
 3. **Hematoma:**
    - Collection of a larger volume of extravasated blood in subcutaneous, subfascial, or intramuscular tissue planes following severe blunt trauma.
@@ -378,7 +378,7 @@ A wound is defined as a break in the continuity of the lining surface epithelium
    - *Missile Injuries (Bullet Wounds):*
      - *Low-Velocity Bullets:* Cause damage in a straight tract without extensive lateral damage.
      - *High-Velocity Bullets:* Generate sonic shock waves, causing severe lateral cavitational tissue destruction (temporary cavity expands to 30 times the bullet diameter).
-     - *Management of Limb Bullet Wounds (Box 6.1):* Liberal skin incision along the axis $\\to$ thorough wound toilet $\\to$ identification and preservation of neurovascular bundles $\\to$ complete excision of devitalized tissues $\\to$ absolute hemostasis $\\to$ **leave wound open**.
+     - *Management of Limb Bullet Wounds (Box 6.1):* Liberal skin incision along the axis → thorough wound toilet → identification and preservation of neurovascular bundles → complete excision of devitalized tissues → absolute hemostasis → **leave wound open**.
 7. **Avulsion Wound (Degloving Injury):**
    - Severe shearing forces detach skin and subcutaneous fat from the underlying deep fascia (commonest plane of cleavage: between subcutaneous fat and deep fascia).
    - Commonly seen in industrial workers when hair, limbs, or garments are caught in rotating factory rollers.
@@ -386,7 +386,7 @@ A wound is defined as a break in the continuity of the lining surface epithelium
    - *Management:* Thorough wound toilet, conservative excision of obviously nonviable tissue, and repositioning of the viable flap with a few loose anchoring stitches. If the skin flap is crushed or completely detached, it is converted into a full-thickness or split-thickness graft and applied to the clean bed.
 8. **Crushed Wound & Compartment Syndrome:**
    - Severe blunt crushing injury (run-over accidents, earthquakes, industrial machinery) causing extensive bleeding and edema within closed, unyielding osteofascial compartments.
-   - *Vicious Pathophysiological Cycle (Box 6.2):* Blunt crush injury $\\to$ interstitial bleeding and edema $\\to$ rise in closed compartment pressure $\\to$ compression of capillary microcirculation $\\to$ muscle and nerve ischemia $\\to$ worsened capillary permeability and further interstitial edema $\\to$ irreversible neuromuscular necrosis (**Compartment Syndrome**).
+   - *Vicious Pathophysiological Cycle (Box 6.2):* Blunt crush injury → interstitial bleeding and edema → rise in closed compartment pressure → compression of capillary microcirculation → muscle and nerve ischemia → worsened capillary permeability and further interstitial edema → irreversible neuromuscular necrosis (**Compartment Syndrome**).
    - Ischemic muscle lysis releases large quantities of **myoglobin** into the bloodstream, precipitating in renal tubules and causing **acute renal failure**.
    - *Clinical Hallmarks:* Peripheral pulses are usually palpable initially; the single most reliable clinical sign is **excruciating pain on passive stretching of the muscles of the affected compartment**.
    - *Definitive Treatment:* **Urgent emergency fasciotomy**—generous longitudinal incisions dividing skin and deep investing fascia over the entire compartment length to decompress muscles and re-establish microcirculation.
@@ -402,13 +402,13 @@ Wound healing is a continuous physiological continuum divided into three distinc
      - Immediate trauma causes transient arteriolar vasoconstriction lasting a few seconds to minutes.
      - Extravasated blood comes in contact with exposed subendothelial collagen, activating the intrinsic clotting cascade, tissue thromboplastin, and the kinin and complement systems.
      - Platelets adhere, aggregate, and form a hemostatic fibrin clot that seals the wound edges.
-     - Platelet degranulation releases potent chemoattractants and growth factors: **PDGF (Platelet-Derived Growth Factor), TGF-$\\beta$ (Transforming Growth Factor-beta), and FGF (Fibroblast Growth Factor)**.
+     - Platelet degranulation releases potent chemoattractants and growth factors: **PDGF (Platelet-Derived Growth Factor), TGF-β (Transforming Growth Factor-beta), and FGF (Fibroblast Growth Factor)**.
      - Persistent progressive vasodilatation follows, accompanied by marked increase in capillary permeability mediated by histamine, prostaglandins, and kinins. This allows escape of plasma proteins (exudate) and extravasation of red and white blood cells into the wound bed.
    - **Cellular Infiltration (Scavenger Mechanism):**
      - **Polymorphonuclear Leukocytes (Neutrophils / PMNs):** Enter the wound within hours and reach peak density at **24 to 48 hours**. They act as primary cellular scavengers, engulfing bacteria, debris, and foreign particles via phagocytosis and releasing proteolytic enzymes.
      - **Monocytes / Macrophages:** Enter the wound on the **3rd to 5th day** and replace PMNs as the dominant cell type. Macrophages are the **master coordinating cells of wound repair**:
        - They continue debridement of tissue debris.
-       - They secrete essential cytokines and growth factors (VEGF, TGF-$\\alpha$, TGF-$\\beta$, bFGF) that stimulate endothelial capillary budding and recruit fibroblasts.
+       - They secrete essential cytokines and growth factors (VEGF, TGF-α, TGF-β, bFGF) that stimulate endothelial capillary budding and recruit fibroblasts.
      - By Day 5, capillary budding (angiogenesis) and fibroblast migration are well established, transitioning the wound into the granulation phase.
 
 2. **Phase of Granulation Tissue (Day 5 to 20) — Proliferative Phase:**
@@ -418,7 +418,7 @@ Wound healing is a continuous physiological continuum divided into three distinc
      - Ground substance is a thin gel-like binding agent (composed of proteoglycans, glycosaminoglycans, and hyaluronic acid) that cements the tissue bed.
      - Fibroblasts synthesize **protocollagen** (the immature, soluble precursor).
      - Protocollagen is converted into mature, insoluble **collagen** by enzymatic hydroxylation of proline and lysine residues.
-     - **Biochemical Requirement:** This hydroxylation process strictly requires **molecular oxygen, Vitamin C (ascorbic acid), and ferrous iron ($Fe^{2+}$)**. Deficiency of Vitamin C prevents hydroxylation, leading to defective collagen synthesis and wound dehiscence (scurvy).
+     - **Biochemical Requirement:** This hydroxylation process strictly requires **molecular oxygen, Vitamin C (ascorbic acid), and ferrous iron (Fe²⁺)**. Deficiency of Vitamin C prevents hydroxylation, leading to defective collagen synthesis and wound dehiscence (scurvy).
      - The early collagen produced in granulation tissue is predominantly **Type III collagen**.
    - **Angiogenesis:** Driven by VEGF and bFGF, capillary endothelial cells sprout from venules and form new vascular loops across the wound bed.
 
@@ -463,7 +463,7 @@ Wounds heal through different pathways depending upon the presence of tissue los
    - **Mechanism:**
      - The wound gap is large and open.
      - Healing occurs slowly from the base and floor of the cavity upward through the proliferation of exuberant **granulation tissue**.
-     - **Wound Contraction:** Played by specialized **myofibroblasts** (fibroblasts containing contractile smooth muscle $\\alpha$-actin filaments). Myofibroblasts pull the wound edges together, substantially reducing the surface area of the defect.
+     - **Wound Contraction:** Played by specialized **myofibroblasts** (fibroblasts containing contractile smooth muscle α-actin filaments). Myofibroblasts pull the wound edges together, substantially reducing the surface area of the defect.
      - Epithelialization occurs very slowly by centripetal migration from the wound margins across the granulation bed.
    - **Outcome:**
      - Prolonged healing time (weeks to months).
@@ -499,7 +499,7 @@ Wound healing can be delayed or impaired by systemic general factors or local wo
 | :--- | :--- |
 | **Old Age:** Decreased fibroblast proliferation, diminished collagen synthesis, poor microcirculation. | **Wound Hematoma:** Provides ideal culture media for bacteria; separates wound edges. |
 | **Anemia:** Tissue hypoxia impairs proline/lysine hydroxylation during collagen synthesis. | **Wound Infection:** Bacterial toxins destroy tissue cells, release collagenases, cause wound breakdown. |
-| **Hypoproteinemia:** Serum albumin $<2\\text{ gm\\%}$ deprives fibroblasts of amino acids needed for collagen synthesis. | **Necrotic Tissue:** Dead devitalized tissue harbors bacteria and inhibits granulation growth. |
+| **Hypoproteinemia:** Serum albumin <2 gm% deprives fibroblasts of amino acids needed for collagen synthesis. | **Necrotic Tissue:** Dead devitalized tissue harbors bacteria and inhibits granulation growth. |
 | **Uremia:** Chronic renal failure inhibits cellular proliferation and impairs immune function. | **Foreign Material:** Dirt, grit, non-absorbable debris perpetuate chronic inflammation. |
 | **Diabetes Mellitus:** Microangiopathy causes ischemia; hyperglycemia impairs PMN phagocytosis. | **Poor Blood Supply (Ischemia):** Inadequate arterial inflow causes tissue hypoxia and cell death. |
 | **Jaundice:** High bilirubin levels and hepatic dysfunction impair protein synthesis and cellular repair. | **Tension on Suture Line:** Causes local capillary ischemia, cutting through of sutures, and necrosis. |
@@ -521,8 +521,8 @@ Wound healing can be delayed or impaired by systemic general factors or local wo
   - *Skin:* Remove only a minimal strip of crushed, nonviable skin (especially on the face and hands where tissue conservation is vital).
   - *Deeper Vital Structures:* Nerves, major blood vessels, and tendons are identified, preserved, and left in continuity.
   - *Tissues to Excise:*
-    - **Dead Fat:** Appears pale, pink, or grayish and does not bleed $\\to$ completely excised.
-    - **Dead Muscle:** Identified by the 4 C's (non-Contractile on pinching, dark Color, mushy Consistency, lack of Capillary bleeding) $\\to$ excised aggressively.
+    - **Dead Fat:** Appears pale, pink, or grayish and does not bleed → completely excised.
+    - **Dead Muscle:** Identified by the 4 C's (non-Contractile on pinching, dark Color, mushy Consistency, lack of Capillary bleeding) → excised aggressively.
     - **Loose Bone Fragments:** Any loose fragment devoid of periosteal attachment is excised.
   - Debridement continues until healthy, bright red bleeding is observed from all surfaces and the wound resembles a clean anatomical dissection.
             """,
@@ -531,8 +531,8 @@ Wound healing can be delayed or impaired by systemic general factors or local wo
 The face has unique anatomical and aesthetic considerations that dictate special surgical rules:
 1. **Profuse Hemorrhage:** Facial tissues are exceptionally vascular. Bleeding is profuse, but the **facial artery can be safely ligated** without any risk of ischemic tissue necrosis due to the rich collateral circulation across the facial midline and from the transverse facial vessels.
 2. **Exclusion of Deep Injuries:** Careful clinical examination is mandatory to exclude laceration of:
-   - Branches of the **facial nerve (CN VII)** $\\to$ test for facial asymmetry, inability to close eyes, drooping of mouth.
-   - **Parotid duct (Stensen's duct)** $\\to$ suspect if laceration crosses the line from the tragus to the mid-upper lip.
+   - Branches of the **facial nerve (CN VII)** → test for facial asymmetry, inability to close eyes, drooping of mouth.
+   - **Parotid duct (Stensen's duct)** → suspect if laceration crosses the line from the tragus to the mid-upper lip.
    - Associated facial bone fractures (mandible, maxilla, zygoma).
 3. **Oral Cavity Inspection:** Always examine inside the oral cavity for mucosal tears, loose teeth, or orocutaneous fistulae.
 4. **Conservative Trimming:** Ragged skin edges should receive **minimal trimming**; skin must never be sacrifice unnecessarily on the face.
@@ -593,7 +593,7 @@ Legally, wounds and bodily hurt are categorized into three distinct classes:
    - It has an active, itching, erythematous, raised advancing margin. It continues to grow even after 1 year, and may progress for 5 to 10 years.
    - *Etiology:* Maturation and stabilization of collagen fibers is genetically inhibited.
    - *Predilection:* Common on presternum, back, shoulders, deltoid, and earlobes. More common in females, dark-skinned races (Negroes), and runs in families.
-   - *Management:* Extremely difficult. Simple surgical excision results in a **high recurrence rate ($50–80\\%$)** that is often larger than the original lesion.
+   - *Management:* Extremely difficult. Simple surgical excision results in a **high recurrence rate (50–80%)** that is often larger than the original lesion.
    - *Treatment Protocol:* Pressure garments, intralesional injection of **Triamcinolone Acetonide with Hyalase**, silicone gel sheeting, and postoperative low-dose superficial radiotherapy.
 
 **Master Comparative Matrix: Hypertrophic Scar vs. Keloid (Box 6.5):**
@@ -606,7 +606,7 @@ Legally, wounds and bodily hurt are categorized into three distinct classes:
 | **Anatomical Site** | Common over **flexor surfaces** and joints | Common over **sternum, shoulder, deltoid, earlobe, back** |
 | **Tissue Extent** | Confined strictly **within the boundaries** of original wound | **Spreads like claws into adjoining normal tissues** |
 | **Spontaneous Resolution**| Occurs spontaneously within 1–2 years | **Never regresses spontaneously** |
-| **Response to Excision**| Excision with tension-free closure is curative | **Surgical excision leads to frequent recurrence ($50–80\\%$)** |
+| **Response to Excision**| Excision with tension-free closure is curative | **Surgical excision leads to frequent recurrence (50–80%)** |
 | **Treatment Modality**| Moisturizing cream, pressure garments, reassurance | **Pressure garments, intralesional steroid injections (triamcinolone + hyalase), silicone sheeting** |
 
 4. **Wound Contractures:**
@@ -647,17 +647,17 @@ Legally, wounds and bodily hurt are categorized into three distinct classes:
             "principles": """
 **Physics & Principles of Surgical Diathermy:**
 - First clinical use by William T. Bovie and Harvey Cushing in 1926.
-- Converts high-frequency alternating current ($300\\text{ kHz}–3\\text{ MHz}$) into thermal energy.
-- *Why no electrocution?* Nerve and cardiac depolarization thresholds operate at low frequencies ($50–60\\text{ Hz}$). High-frequency current passes harmlessly across membranes without inducing neuromuscular stimulation or cardiac arrhythmias.
+- Converts high-frequency alternating current (300 kHz–3 MHz) into thermal energy.
+- *Why no electrocution?* Nerve and cardiac depolarization thresholds operate at low frequencies (50–60 Hz). High-frequency current passes harmlessly across membranes without inducing neuromuscular stimulation or cardiac arrhythmias.
 - **Waveforms:**
-  - *Cut Mode:* Continuous sinusoidal waveform $\\to$ rapid, intense intracellular vaporization and cellular explosion with minimal thermal coagulum.
-  - *Coagulation Mode:* Interrupted, damped waveform with high peak voltage $\\to$ slower heating, cellular dehydration, protein denaturation, and hemostatic coagulum.
+  - *Cut Mode:* Continuous sinusoidal waveform → rapid, intense intracellular vaporization and cellular explosion with minimal thermal coagulum.
+  - *Coagulation Mode:* Interrupted, damped waveform with high peak voltage → slower heating, cellular dehydration, protein denaturation, and hemostatic coagulum.
             """,
             "monopolar_vs_bipolar": """
 **Comparison between Monopolar and Bipolar Diathermy:**
 | Feature | Monopolar Diathermy | Bipolar Diathermy |
 | :--- | :--- | :--- |
-| **Current Flow** | Active pencil $\\to$ Patient's body $\\to$ Dispersive return plate | Confined strictly **between the two blades** of the forceps |
+| **Current Flow** | Active pencil → Patient's body → Dispersive return plate | Confined strictly **between the two blades** of the forceps |
 | **Patient Return Plate**| **Mandatory**; large dispersive grounding pad on thigh/buttock | **Not required** |
 | **Tissue Resistance** | Current traverses the entire human body | Only local tissue grasped between forceps blades is heated |
 | **Suitability** | Rapid cutting and coagulation over large surgical fields | Delicate dissection near nerves, brain, eyes, and digits |
@@ -670,9 +670,9 @@ Legally, wounds and bodily hurt are categorized into three distinct classes:
 3. **Capacitive Coupling & Insulation Failure:** Stray currents jump through laparoscopic cannula walls to bowel.
 4. **Surgical Smoke Plume:** Contains toxic benzene, formaldehyde, and viable viral particles (HPV); requires dedicated smoke evacuation systems.
 5. **Harmonic Scalpel (Ultrasonic Shear):**
-   - Mechanism: Piezoelectric transducer vibrates blade longitudinally at **$55.5\\text{ kHz}$**.
-   - Mechanically breaks hydrogen bonds, denatures proteins, and induces **cavitation** to seal vessels up to $5\\text{ mm}$.
-   - Advantage: Minimal lateral thermal tissue spread ($<1–2\\text{ mm}$) compared to diathermy ($2–5\\text{ mm}$).
+   - Mechanism: Piezoelectric transducer vibrates blade longitudinally at **55.5 kHz**.
+   - Mechanically breaks hydrogen bonds, denatures proteins, and induces **cavitation** to seal vessels up to 5 mm.
+   - Advantage: Minimal lateral thermal tissue spread (<1–2 mm) compared to diathermy (2–5 mm).
             """
         },
         "viva_pearls": [
@@ -704,11 +704,11 @@ Legally, wounds and bodily hurt are categorized into three distinct classes:
   - Horseshoe-shaped ring articulating with temporal bones at TM joints.
   - *Biomechanical Axiom:* The mandible acts as a closed ring; a fracture at one site is frequently accompanied by a second fracture on the opposite side (e.g. body fracture with contralateral condylar fracture).
 - **Anatomical Distribution:**
-  - **Condylar Neck ($30–35\\%$):** Weakest part of the bone; absorbs impact to prevent intracranial penetration.
-  - **Angle of Mandible ($25\\%$):** Thin area, weakened by impacted third molar (wisdom tooth).
-  - **Body of Mandible ($20\\%$):** Between canine socket and mental foramen.
-  - **Parasymphysis ($15\\%$):** Between mental foramen and midline symphysis.
-  - **Symphysis ($5–10\\%$):** True midline fracture.
+  - **Condylar Neck (30–35%):** Weakest part of the bone; absorbs impact to prevent intracranial penetration.
+  - **Angle of Mandible (25%):** Thin area, weakened by impacted third molar (wisdom tooth).
+  - **Body of Mandible (20%):** Between canine socket and mental foramen.
+  - **Parasymphysis (15%):** Between mental foramen and midline symphysis.
+  - **Symphysis (5–10%):** True midline fracture.
 - **Biomechanical Classification (Favorable vs. Unfavorable):**
   - Dependent on the direction of the fracture line relative to the vector pull of powerful masticatory muscles (*Masseter, Temporalis, Medial Pterygoid* elevate the ramus; *Digastric, Mylohyoid, Geniohyoid* depress the anterior body).
   - *Horizontally Favorable:* Fracture line runs downward and backward; muscle pull impacts bone fragments together, preventing displacement.
@@ -722,7 +722,7 @@ Legally, wounds and bodily hurt are categorized into three distinct classes:
 - **Principles of Treatment:**
   1. *Immediate:* Maintain airway (prevent posterior tongue fall), analgesia, tetanus prophylaxis, IV antibiotics.
   2. *Reduction & Immobilization:*
-     - **Closed Reduction:** Maxillomandibular Fixation (MMF / Intermaxillary Fixation) using Erich arch bars or eyelet wires with dental elastics/wires for $4–6\\text{ weeks}$.
+     - **Closed Reduction:** Maxillomandibular Fixation (MMF / Intermaxillary Fixation) using Erich arch bars or eyelet wires with dental elastics/wires for 4–6 weeks.
      - **Open Reduction and Internal Fixation (ORIF):** Gold standard. Intraoral or submandibular incision, direct anatomical reduction, and rigid fixation using **titanium miniplates along Champy's lines of ideal osteosynthesis**.
             """,
             "lefort_fractures": """
@@ -746,15 +746,15 @@ Legally, wounds and bodily hurt are categorized into three distinct classes:
 **Management of CSF Rhinorrhea in Maxillary Trauma:**
 - **Diagnostic Differentiation (CSF vs. Nasal Mucus):**
   - *Halo / Target Sign:* Drop of fluid placed on filter paper creates a central red blood ring surrounded by a clear, watery halo ring of CSF.
-  - *Biochemical Test:* **Beta-2 Transferrin** (pathognomonic of CSF; absent in nasal secretions) and glucose content ($>30–40\\text{ mg/dL}$).
-- **Treatment:** Head elevation ($30^\\circ$), avoid nose blowing or packing, prophylactic antibiotics, surgical dural repair if persistent.
+  - *Biochemical Test:* **Beta-2 Transferrin** (pathognomonic of CSF; absent in nasal secretions) and glucose content (>30–40 mg/dL).
+- **Treatment:** Head elevation (30°), avoid nose blowing or packing, prophylactic antibiotics, surgical dural repair if persistent.
             """,
             "radiological_investigations_and_zmc": """
 **Radiological Projections for Faciomaxillary Trauma:**
 1. **Water's View (Posteroanterior Maxillary Projection):**
-   - Head tilted backward with chin touching cassette ($37\\circ$ angle).
+   - Head tilted backward with chin touching cassette (37° angle).
    - Optimal radiographic view for demonstrating the maxilla, maxillary antra, zygomatic bones, and infraorbital margins.
-2. **$30\\circ$ Occipitomental Projection (Sinus View):**
+2. **30° Occipitomental Projection (Sinus View):**
    - Delineates midface fractures, orbital rim fractures, and fluid levels (hemosinus) in maxillary antra.
 3. **Submentovertex (SMV) / Jug Handle View:**
    - Superoinferior cranial projection demonstrating both **zygomatic arches** side-by-side like the handles of a jug; gold standard for depressed zygomatic arch fractures.
@@ -772,7 +772,7 @@ Legally, wounds and bodily hurt are categorized into three distinct classes:
   - **Hypoglobus:** Downward vertical displacement of the ocular globe due to disruption of the suspensory ligament of Lockwood.
   - **Diplopia:** Upward gaze diplopia caused by herniation and entrapment of the *inferior rectus* and *inferior oblique* muscles into the fractured orbital floor (Blowout fracture).
   - **Trismus:** Inability to open the mouth due to mechanical impingement of the depressed zygomatic arch on the underlying *temporalis* muscle tendon and coronoid process.
-  - Anesthesia / paresthesia of the upper lip, cheek, and lateral nose due to shearing injury of the **Infraorbital Nerve** ($V_2$).
+  - Anesthesia / paresthesia of the upper lip, cheek, and lateral nose due to shearing injury of the **Infraorbital Nerve** (V₂).
 - **Surgical Reduction:**
   - **Gillies' Temporal Approach:** Incision made in the temporal hairline behind the hair border; elevator passed deep to the deep temporal fascia under the zygomatic arch to lever the bone outward and forward.
   - Rigid fixation with titanium miniplates at the frontozygomatic suture and inferior orbital margin if unstable.

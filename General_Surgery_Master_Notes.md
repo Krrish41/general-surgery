@@ -86,7 +86,7 @@ Shock is defined as an acute, life-threatening state of generalized systemic hyp
  - Inadequate cellular perfusion leads to cellular hypoxia.
  - Cells lose oxygen required for mitochondrial oxidative phosphorylation (36 ATP per glucose molecule) and switch to **anaerobic glycolysis** (2 ATP per glucose molecule).
  - Pyruvate is converted to **Lactic Acid**, precipitating severe lactic acidosis.
- - ATP depletion leads to failure of the ATP-dependent ** Na^+/ K^+ pump**:
+ - ATP depletion leads to failure of the ATP-dependent **Na⁺/K⁺ pump**:
  - Sodium and water accumulate inside cells → **cellular swelling and intracellular edema**.
  - Potassium leaks out into the extracellular space.
  - Breakdown of glycogen, accelerated proteolysis, and lipolysis.
@@ -144,14 +144,14 @@ Shock is defined as an acute, life-threatening state of generalized systemic hyp
 
 **Central Venous Pressure (CVP) Monitoring:**
 - **Principle:** CVP measures the pressure in the right atrium and vena cava, reflecting the relationship between circulating blood volume and right ventricular cardiac compliance.
-- **Normal Value:** **5–10 cm H_2 O**.
+- **Normal Value:** **5–10 cm H₂O**.
 - **Technique:**
  - Central venous cannula placed into the subclavian vein or internal jugular vein with its tip at the cavoatrial junction.
  - Connected to a water manometer via a 3-way stopcock.
  - **Zero Reference Point:** The zero mark of the manometer must be positioned exactly at the level of the **patient's mid-axillary line** (phlebostatic axis) (Fig. 9.2).
 - **Interpretation:**
- - *Low CVP (< 5 cm H_2 O):* Indicates hypovolemia; rapid IV fluid replacement is indicated.
- - *Normal or High CVP (> 10–12 cm H_2 O):* Indicates fluid overload or cardiogenic failure; IV fluids must be restricted.
+ - *Low CVP (< 5 cm H₂O):* Indicates hypovolemia; rapid IV fluid replacement is indicated.
+ - *Normal or High CVP (> 10–12 cm H₂O):* Indicates fluid overload or cardiogenic failure; IV fluids must be restricted.
 - **Complications of Central Venous Cannulation (Box 9.6):**
  1. Pneumothorax (most common with subclavian approach)
  2. Hemothorax
@@ -174,9 +174,9 @@ Shock is defined as an acute, life-threatening state of generalized systemic hyp
 
 2. **After 24 Hours:**
  - Fluid requirement is calculated by measuring previous day's urine output and adding insensible losses and abnormal ongoing losses:
- - Insensible losses (skin, lungs): \approx 1000 mL
- - Normal urine output: \approx 1500 mL
- - Total baseline fluid requirement: \mathbf{2500–3000 mL/day}
+ - Insensible losses (skin, lungs): ≈ 1000 mL
+ - Normal urine output: ≈ 1500 mL
+ - Total baseline fluid requirement: 2500–3000 mL/day
  - Electrolyte replacement:
  - **Sodium:** 70–100 mmol/day
  - **Potassium:** 40–60 mmol/day (added only after adequate urine output > 30–40 mL/hr is established).
@@ -192,7 +192,7 @@ Shock is defined as an acute, life-threatening state of generalized systemic hyp
 | **Composition** | Aqueous solutions of mineral salts or small water-soluble molecules | High-molecular-weight substances (proteins, starch, gelatin) dissolved in water |
 | **Common Examples** | Ringer's Lactate (Hartmann's), Normal Saline (0.9%), 5% Dextrose, Isolyte G/M/E | Natural (Albumin, FFP); Synthetic (Dextran 40/70, Gelatins/Haemaccel, HES) |
 | **Intravascular Persistence** | Short (75–80% extravasates into interstitial space within 1 hour) | Prolonged (2–6 hours in circulation due to oncotic pressure) |
-| **Volume Required** | 3 mL of crystalloid needed for every 1 mL of blood lost | 1 mL of colloid expands volume by \approx 1 mL |
+| **Volume Required** | 3 mL of crystalloid needed for every 1 mL of blood lost | 1 mL of colloid expands volume by ≈ 1 mL |
 | **Adverse Effects** | Hyperchloremic acidosis (large-volume Normal Saline), peripheral/pulmonary edema | Anaphylactoid reactions, coagulopathy (interferes with platelet aggregation), renal impairment |
 | **Cost & Availability** | Inexpensive, readily available, long shelf-life | Expensive, limited availability, potential infection risk (natural colloids) |
 
@@ -202,18 +202,18 @@ Shock is defined as an acute, life-threatening state of generalized systemic hyp
 **Acid-Base Disorders & Sodium Bicarbonate Therapy:**
 - **Normal Arterial Blood Gas (ABG) Values (Box 9.15):**
  - pH: 7.35–7.45
- - PaO_2: 80–100 mmHg
- - PaCO_2: 35–45 mmHg
- - HCO_3^- (Standard Bicarbonate): 22–26 mEq/L
+ - PaO₂: 80–100 mmHg
+ - PaCO₂: 35–45 mmHg
+ - HCO₃⁻ (Standard Bicarbonate): 22–26 mEq/L
  - Base Excess / Base Deficit (BE): -2 to +2 mEq/L
  - Anion Gap: 12–18 mEq/L
 
 **Metabolic Acidosis in Shock:**
-- Characterized by pH < 7.35, HCO_3^- < 22 mEq/L, and a negative base excess (Base Deficit).
+- Characterized by pH < 7.35, HCO₃⁻ < 22 mEq/L, and a negative base excess (Base Deficit).
 - Primary treatment is rapid restoration of microvascular tissue perfusion with balanced crystalloids (Ringer's Lactate) and oxygenation.
-- **Sodium Bicarbonate (	ext{NaHCO}_3) Administration Formula:**
- - Indicated only for severe metabolic acidosis (	ext{pH} < 7.20 or base deficit > 10 mEq/L).
- HCO_3^- Requirement (mmol) = 0.3 × Body Weight (kg) × Base Deficit (mmol/L)
+- **Sodium Bicarbonate (NaHCO₃) Administration Formula:**
+ - Indicated only for severe metabolic acidosis (pH < 7.20 or base deficit > 10 mEq/L).
+ HCO₃⁻ Requirement (mmol) = 0.3 × Body Weight (kg) × Base Deficit (mmol/L)
  - 1 mL of 7.5% Sodium Bicarbonate solution contains 0.9 mmol of bicarbonate.
  - **Surgical Dictum:** Administer only **half** of the calculated dose slowly over 1 to 2 hours, and re-evaluate arterial blood gas before repeating.
 
@@ -222,7 +222,7 @@ Shock is defined as an acute, life-threatening state of generalized systemic hyp
 2. **Hypocalcemia:** Decreases ionized calcium, causing tetany and cardiac arrhythmias.
 3. **Hyperosmolarity & Hypernatremia:** Precipitates volume overload and intracranial hemorrhage.
 4. **Impaired Tissue Oxygen Delivery:** Shifts the oxyhemoglobin dissociation curve to the left (Bohr effect), impeding oxygen unloading at the capillary level.
-5. **Paradoxical Intracellular & CSF Acidosis:** Bicarbonate combines with H^+ to generate CO_2. Lipophilic CO_2 diffuses rapidly across cell membranes and the blood-brain barrier while polar HCO_3^- does not, worsening intracellular and cerebral acidosis.
+5. **Paradoxical Intracellular & CSF Acidosis:** Bicarbonate combines with H⁺ to generate CO₂. Lipophilic CO₂ diffuses rapidly across cell membranes and the blood-brain barrier while polar HCO₃⁻ does not, worsening intracellular and cerebral acidosis.
 
 
 ### High-Yield Viva & Clinical Pearls
@@ -321,15 +321,15 @@ Shock is defined as an acute, life-threatening state of generalized systemic hyp
 - **Indications for Specific Blood Components:**
  1. **Packed Red Blood Cells (PRBCs):**
  - Prepared by centrifuging whole blood and removing 80% of plasma; hematocrit 55–65%.
- - Indicated in chronic surgical anemia (	ext{Hb} < 7–8 g/dL) or active acute blood loss.
+ - Indicated in chronic surgical anemia (Hb < 7–8 g/dL) or active acute blood loss.
  - **Advantage in Congestive Heart Failure (CHF) and Renal Failure:** Delivers oxygen-carrying erythrocytes without an osmotic plasma volume load, preventing circulatory overload (pulmonary edema).
- - 1 unit PRBC raises adult hemoglobin by \approx 1 g/dL and hematocrit by 3%.
+ - 1 unit PRBC raises adult hemoglobin by ≈ 1 g/dL and hematocrit by 3%.
  2. **Fresh Frozen Plasma (FFP):**
  - Separated and frozen within 8 hours; contains all coagulation factors (including labile Factors V and VIII) and fibrinogen.
- - Indications: Massive transfusion, documented coagulopathy (	ext{INR} > 1.5), liver disease, urgent reversal of warfarin.
+ - Indications: Massive transfusion, documented coagulopathy (INR > 1.5), liver disease, urgent reversal of warfarin.
  3. **Platelet Concentrates (PRP / RDP / SDP):**
  - Stored at **room temperature (20–24°C)** under continuous gentle agitation (never refrigerated).
- - Indications: Severe thrombocytopenia with bleeding or preoperative threshold (< 50,000/µ L for major surgery; < 100,000/µ L for neurosurgery/ophthalmic surgery).
+ - Indications: Severe thrombocytopenia with bleeding or preoperative threshold (< 50,000/µL for major surgery; < 100,000/µL for neurosurgery/ophthalmic surgery).
  4. **Cryoprecipitate:**
  - Precipitate harvested from thawing FFP at 4°C.
  - Highly concentrated in **Fibrinogen, Factor VIII, von Willebrand Factor, and Factor XIII**.
@@ -378,7 +378,7 @@ Shock is defined as an acute, life-threatening state of generalized systemic hyp
  - *Preoperative Management:* Infuse **Factor VIII concentrate** to achieve 80–100% normal activity prior to major surgery, or Cryoprecipitate if concentrate is unavailable.
  - *Hemophilia B (Factor IX Deficiency / Christmas Disease):* X-linked recessive, prolonged aPTT. Preoperative Factor IX concentrate or FFP.
  - *von Willebrand Disease (vWD):* Defect in von Willebrand factor causing defective platelet adhesion; prolonged bleeding time and prolonged aPTT.
- - *Preoperative Management:* **DDAVP (Desmopressin 0.3 µ g/kg IV)** stimulates release of vWF and Factor VIII from endothelial Weibel-Palade bodies; or infuse Cryoprecipitate / Factor VIII-vWF concentrate.
+ - *Preoperative Management:* **DDAVP (Desmopressin 0.3 µg/kg IV)** stimulates release of vWF and Factor VIII from endothelial Weibel-Palade bodies; or infuse Cryoprecipitate / Factor VIII-vWF concentrate.
 
 
 ### High-Yield Viva & Clinical Pearls
@@ -430,8 +430,8 @@ Shock is defined as an acute, life-threatening state of generalized systemic hyp
  - **SIRS Criteria (Box 3.3):** Systemic Inflammatory Response Syndrome manifested by ≥ 2 of:
  - Temp > 38°C or < 36°C
  - Heart rate > 90 bpm
- - Respiratory rate > 20 bpm or PaCO_2 < 32 mmHg
- - Total Leukocyte Count > 12,000/µ L, < 4000/µ L, or > 10% immature band forms.
+ - Respiratory rate > 20 bpm or PaCO₂ < 32 mmHg
+ - Total Leukocyte Count > 12,000/µL, < 4000/µL, or > 10% immature band forms.
  - **Multiple Organ Dysfunction Syndrome (MODS / MSOF, Box 3.4):** Progressive, reversible dysfunction of two or more organ systems in an acutely ill patient.
 
 
@@ -698,7 +698,7 @@ Infection occurring within **30 days** of an operative procedure (or within **90
  - *Antimicrobial Prophylaxis:* Administer appropriate IV antibiotic within **30 to 60 minutes prior to surgical incision** (at induction of anesthesia); redose if surgery exceeds two half-lives of the antibiotic or if blood loss exceeds 1500 mL.
  - *Surgical Skin Preparation:* Chlorhexidine gluconate (2%) in **70% isopropyl alcohol** (superior to aqueous povidone-iodine).
  - *Normothermia:* Maintain core body temperature **> 36°C** with forced-air warming blankets.
- - *Hyperoxygenation:* Maintain intraoperative FiO_2 = 0.80 to optimize neutrophil oxidative burst killing.
+ - *Hyperoxygenation:* Maintain intraoperative FiO₂ = 0.80 to optimize neutrophil oxidative burst killing.
 3. **Postoperative Care:**
  - Maintain sterile dressing over closed incisions for **48 hours** until epithelial sealing is complete.
 
@@ -741,7 +741,7 @@ Infection occurring within **30 days** of an operative procedure (or within **90
  2. Release of lethal exotoxins:
  - **Alpha Toxin (Lecithinase C / Phospholipase C):** Cleaves membrane phospholipids, causing widespread lysis of erythrocytes (intravascular hemolysis), platelets, and capillary endothelial cells, leading to extensive microvascular thrombosis and ischemic muscle death.
  - *Theta Toxin:* Produces profound myocardial depression and circulatory collapse.
- 3. Clostridia ferment muscle carbohydrates (glycogen) to generate insoluble gases (** CO_2 and H_2**) that track along fascial planes.
+ 3. Clostridia ferment muscle carbohydrates (glycogen) to generate insoluble gases (**CO₂ and H₂**) that track along fascial planes.
  4. On autopsy, extensive liver necrosis with gas bubbles is described as the **"foaming liver"**.
 - **Clinical Presentation:**
  - Incubation period: Usually 1–3 days (can be as short as 6 hours).
@@ -762,7 +762,7 @@ Infection occurring within **30 days** of an operative procedure (or within **90
  - Aggressively excise all non-viable muscle until healthy, bleeding, contractile muscle fibers are reached.
  - Amputation of the limb is indicated if muscles are extensively destroyed.
  2. *Antimicrobial Therapy:* High-dose IV Crystalline Penicillin G (3–4 million units IV 4-hourly) combined with IV Metronidazole (500 mg 8-hourly) or Clindamycin (600–900 mg 8-hourly to halt exotoxin synthesis).
- 3. *Hyperbaric Oxygen Therapy (HBOT):* 100% O_2 at 2.5–3.0 atmospheres in a multiplace chamber stops alpha-toxin production and kills vegetative anaerobes.
+ 3. *Hyperbaric Oxygen Therapy (HBOT):* 100% O₂ at 2.5–3.0 atmospheres in a multiplace chamber stops alpha-toxin production and kills vegetative anaerobes.
  4. *Synergistic Gangrenes:* **Fournier's Gangrene** (necrotizing fasciitis of perineum/scrotum) and **Meleney's Gangrene** (postoperative bacterial synergistic gangrene).
 
 
@@ -1021,8 +1021,8 @@ Infection occurring within **30 days** of an operative procedure (or within **90
  - *Malignant Change:* Very rare transformation into Basal Cell Carcinoma.
 11. **Vascular Malformations & Capillary Hemangiomas:**
  - *Salmon Patch:* Bluish-pink flat patch on forehead or eyelids present at birth; spontaneously disappears by 1 year of age; requires **reassurance only**.
- - *Port-Wine Stain (Nevus Flammeus):* Permanent, flat, purple-red vascular discoloration on face, neck, or trunk; does not regress; blanches on pressure. Treated with pulsed dye laser (585	ext{ nm}).
- - **Sturge-Weber Syndrome:** Triad of facial Port-Wine stain in V_1 trigeminal distribution + ipsilateral leptomeningeal cerebral angiomatosis + epilepsy, mental retardation, and glaucoma.
+ - *Port-Wine Stain (Nevus Flammeus):* Permanent, flat, purple-red vascular discoloration on face, neck, or trunk; does not regress; blanches on pressure. Treated with pulsed dye laser (585 nm).
+ - **Sturge-Weber Syndrome:** Triad of facial Port-Wine stain in V₁ trigeminal distribution + ipsilateral leptomeningeal cerebral angiomatosis + epilepsy, mental retardation, and glaucoma.
 
 
 #### Master Comparison Table
@@ -1114,7 +1114,7 @@ Infection occurring within **30 days** of an operative procedure (or within **90
  - Co-prescribe **Pyridoxine (Vitamin B6)** to prevent isoniazid-induced peripheral neuropathy.
 2. **Aspiration Technique for Cold Abscess:**
  - **Absolute Surgical Rule:** **NEVER INCISION AND DRAINAGE!** Incising a cold abscess results in a chronic, unhealed, secondary infected tuberculous sinus that can persist for years.
- - *Technique:* Aspiration performed using a wide-bore needle (16 G or 18 G) introduced through **healthy skin at a non-dependent site** via a zig-zag subcutaneous track (Z-track technique). When the needle is withdrawn, the overlapping tissue layers prevent sinus formation.
+ - *Technique:* Aspiration performed using a wide-bore needle (16G or 18G) introduced through **healthy skin at a non-dependent site** via a zig-zag subcutaneous track (Z-track technique). When the needle is withdrawn, the overlapping tissue layers prevent sinus formation.
 3. **Surgical Excision:**
  - Reserved for diagnostic biopsy when FNAC is inconclusive, or for persistent large matted necrotic masses that fail to resolve after full ATT.
 
@@ -1137,7 +1137,7 @@ Infection occurring within **30 days** of an operative procedure (or within **90
  - The Revised National Tuberculosis Control Program (RNTCP / NTEP) incorporates DOTS:
  - Every dose of anti-tubercular medication is ingested under the **direct observation of an assigned healthcare provider or trained treatment observer**.
  - Standard 6-month regimen: 2 months of intensive 4-drug therapy (HRZE) followed by 4 months of continuation therapy (HR).
- - Dosing: Isoniazid (300	ext{ mg/day}, 5	ext{ mg/kg}), Rifampicin (450–600	ext{ mg/day}, 10	ext{ mg/kg}), Pyrazinamide (1500	ext{ mg/day}, 30	ext{ mg/kg}), Ethambutol (800	ext{ mg/day}, 25	ext{ mg/kg}). Co-prescribe Pyridoxine (10–20	ext{ mg/day}).
+ - Dosing: Isoniazid (300 mg/day, 5 mg/kg), Rifampicin (450–600 mg/day, 10 mg/kg), Pyrazinamide (1500 mg/day, 30 mg/kg), Ethambutol (800 mg/day, 25 mg/kg). Co-prescribe Pyridoxine (10–20 mg/day).
  - Ensures cure rates exceeding 90%, prevents emergence of MDR-TB, and permits early detection of hepatotoxicity and optic neuritis.
 
 
@@ -1271,7 +1271,7 @@ Wound healing is a continuous physiological continuum divided into three distinc
  - Ground substance is a thin gel-like binding agent (composed of proteoglycans, glycosaminoglycans, and hyaluronic acid) that cements the tissue bed.
  - Fibroblasts synthesize **protocollagen** (the immature, soluble precursor).
  - Protocollagen is converted into mature, insoluble **collagen** by enzymatic hydroxylation of proline and lysine residues.
- - **Biochemical Requirement:** This hydroxylation process strictly requires **molecular oxygen, Vitamin C (ascorbic acid), and ferrous iron (Fe^{2+})**. Deficiency of Vitamin C prevents hydroxylation, leading to defective collagen synthesis and wound dehiscence (scurvy).
+ - **Biochemical Requirement:** This hydroxylation process strictly requires **molecular oxygen, Vitamin C (ascorbic acid), and ferrous iron (Fe²⁺)**. Deficiency of Vitamin C prevents hydroxylation, leading to defective collagen synthesis and wound dehiscence (scurvy).
  - The early collagen produced in granulation tissue is predominantly **Type III collagen**.
  - **Angiogenesis:** Driven by VEGF and bFGF, capillary endothelial cells sprout from venules and form new vascular loops across the wound bed.
 
@@ -1663,7 +1663,7 @@ Legally, wounds and bodily hurt are categorized into three distinct classes:
  - **Hypoglobus:** Downward vertical displacement of the ocular globe due to disruption of the suspensory ligament of Lockwood.
  - **Diplopia:** Upward gaze diplopia caused by herniation and entrapment of the *inferior rectus* and *inferior oblique* muscles into the fractured orbital floor (Blowout fracture).
  - **Trismus:** Inability to open the mouth due to mechanical impingement of the depressed zygomatic arch on the underlying *temporalis* muscle tendon and coronoid process.
- - Anesthesia / paresthesia of the upper lip, cheek, and lateral nose due to shearing injury of the **Infraorbital Nerve** (V_2).
+ - Anesthesia / paresthesia of the upper lip, cheek, and lateral nose due to shearing injury of the **Infraorbital Nerve** (V₂).
 - **Surgical Reduction:**
  - **Gillies' Temporal Approach:** Incision made in the temporal hairline behind the hair border; elevator passed deep to the deep temporal fascia under the zygomatic arch to lever the bone outward and forward.
  - Rigid fixation with titanium miniplates at the frontozygomatic suture and inferior orbital margin if unstable.
@@ -1858,9 +1858,9 @@ Legally, wounds and bodily hurt are categorized into three distinct classes:
 
 **Anatomy & Neurovascular Compression:**
 - **Cranial Nerve V (Trigeminal):** Three sensory divisions:
- - V_1 (Ophthalmic): Forehead, eyes, nose tip.
- - V_2 (Maxillary): Cheek, upper lip, upper teeth, maxillary sinus.
- - V_3 (Mandibular): Lower jaw, lower lip, chin, lower teeth, anterior 2/3 tongue sensation.
+ - V₁ (Ophthalmic): Forehead, eyes, nose tip.
+ - V₂ (Maxillary): Cheek, upper lip, upper teeth, maxillary sinus.
+ - V₃ (Mandibular): Lower jaw, lower lip, chin, lower teeth, anterior 2/3 tongue sensation.
 - **Etiology:**
  - *Primary (Classical, > 95%):* Microvascular compression of the trigeminal root entry zone (REZ) in the prepontine cistern by an aberrant, tortuous arterial loop—most commonly the **Superior Cerebellar Artery (SCA)**, rarely the Anterior Inferior Cerebellar Artery (AICA) or petrosal vein.
  - Pulsatile arterial friction causes focal mechanical demyelination of sensory axons, generating ectopic action potentials and ephaptic cross-talk ('short-circuiting') between light touch Aβ fibers and pain Aδ/C fibers.
@@ -1874,7 +1874,7 @@ Legally, wounds and bodily hurt are categorized into three distinct classes:
 - **Pain Characteristics:**
  - Paroxysms of excruciating, lancinating, sharp, stabbing, electric shock-like pain.
  - Lasts from a fraction of a second to **two minutes**.
- - Confined strictly to the distribution of one or more divisions of CN V: **V_2 and V_3 are most common (95%)**; V_1 alone is exceedingly rare (< 5%).
+ - Confined strictly to the distribution of one or more divisions of CN V: **V₂ and V₃ are most common (95%)**; V₁ alone is exceedingly rare (< 5%).
  - Strictly **unilateral** (bilateral in < 2%, which raises suspicion of Multiple Sclerosis).
  - Pain-free refractory interval between paroxysms.
 - **Trigger Zones & Precipitation:**
@@ -2277,22 +2277,22 @@ Legally, wounds and bodily hurt are categorized into three distinct classes:
 #### Classification Of Lasers
 
 **Classification of Common Surgical Lasers:**
-1. **Carbon Dioxide (CO₂) Laser (\lambda = 10,600 nm):**
+1. **Carbon Dioxide (CO₂) Laser (λ = 10,600 nm):**
  - Far-infrared; invisible (uses helium-neon red aiming beam).
  - Extensively absorbed by intracellular **water**.
  - Produces instantaneous superficial cellular vaporization and cutting with minimal depth of penetration (0.1–0.2 mm).
  - *Applications:* ENT (laryngeal papillomatosis, vocal cord nodules), Gynecology (cervical dysplasia), Plastic surgery (skin resurfacing).
-2. **Neodymium:Yttrium-Aluminum-Garnet (Nd:YAG) Laser (\lambda = 1064 nm):**
+2. **Neodymium:Yttrium-Aluminum-Garnet (Nd:YAG) Laser (λ = 1064 nm):**
  - Near-infrared; poorly absorbed by water, deeply penetrates tissue (3–5 mm).
  - Produces deep thermal coagulation and tissue necrosis.
  - *Applications:* Endoscopic hemostasis for bleeding peptic ulcers, endobronchial tumor debulking, bladder tumor ablation.
-3. **Holmium:YAG Laser (\lambda = 2100 nm):**
+3. **Holmium:YAG Laser (λ = 2100 nm):**
  - Pulsed infrared laser; absorbed by water with shallow penetration (0.4 mm).
  - *Gold standard in Urology:* **Intracorporeal Laser Lithotripsy** (shatters renal, ureteric, and bladder calculi of any chemical composition into dust) and **HoLEP** (Holmium Laser Enucleation of the Prostate).
-4. **Argon Laser (\lambda = 488–514 nm):**
+4. **Argon Laser (λ = 488–514 nm):**
  - Blue-green visible light; selectively absorbed by **melanin and hemoglobin**.
  - *Applications:* Ophthalmology (diabetic retinal photocoagulation, retinal tear sealing), dermatology (port-wine stains).
-5. **Diode Lasers (\lambda = 810–980 nm):**
+5. **Diode Lasers (λ = 810–980 nm):**
  - Compact semiconductor devices used for endovenous laser ablation of varicose veins (EVLT) and dental surgery.
 
 
@@ -2340,7 +2340,7 @@ Legally, wounds and bodily hurt are categorized into three distinct classes:
  1. *Rapid Freezing Phase:*
  - Intracellular and extracellular ice crystals form.
  - Extracellular freezing draws water out of cells by osmosis, causing intracellular dehydration and toxic electrolyte hyperconcentration.
- - Rapid freeze rates (> 100° C/min) force ice crystals to nucleate directly **within the cell cytoplasm and organelle membranes**, physically shearing membranes and mitochondria.
+ - Rapid freeze rates (> 100°C/min) force ice crystals to nucleate directly **within the cell cytoplasm and organelle membranes**, physically shearing membranes and mitochondria.
  2. *Slow Thawing Phase:*
  - As tissue slowly thaws, micro-ice crystals fuse into larger crystals (**recrystallization**), creating further mechanical disruption.
  - Extracellular fluid rushes into hyperosmolar damaged cells, causing osmotic lysis.
@@ -2853,7 +2853,7 @@ Legally, wounds and bodily hurt are categorized into three distinct classes:
  - *Classic Clinical Signs:*
  - **Chvostek's Sign:** Tapping over the facial nerve trunk anterior to the tragus produces involuntary twitching of ipsilateral facial muscles (angle of mouth, nose).
  - **Trousseau's Sign:** Inflating a sphygmomanometer blood pressure cuff to 20 mmHg above systolic blood pressure for **3 minutes** induces painful carpal spasm (flexion of wrist and metacarpophalangeal joints, extension of interphalangeal joints, adduction of thumb — 'obstetrician's hand').
- - *Emergency Treatment:* **Slow Intravenous infusion of 10 mL of 10% Calcium Gluconate in 100 mL saline over 10 to 15 minutes** (cardiac monitoring required). Followed by oral elemental calcium (1–3 g/day) and active Vitamin D (**Calcitriol** 0.25–1.0µ g/day).
+ - *Emergency Treatment:* **Slow Intravenous infusion of 10 mL of 10% Calcium Gluconate in 100 mL saline over 10 to 15 minutes** (cardiac monitoring required). Followed by oral elemental calcium (1–3 g/day) and active Vitamin D (**Calcitriol** 0.25–1.0µg/day).
 5. **Thyroid Storm (Thyrotoxic Crisis):**
  - Rare, life-threatening hypermetabolic emergency caused by massive release of thyroid hormones into circulation during surgery on an inadequately prepared thyrotoxic patient.
  - *Features:* Hyperpyrexia (> 40°C), marked tachycardia (> 140–160 bpm), cardiac arrhythmias, delirium, agitation, high-output heart failure.
@@ -2902,7 +2902,7 @@ Legally, wounds and bodily hurt are categorized into three distinct classes:
 * **Hemodynamic Equations:**
  * Blood Pressure: BP = CO × PR (where CO is Cardiac Output, PR is Peripheral Resistance).
  * Cardiac Output: CO = SV × HR (Stroke Volume × Heart Rate).
- * Mean Arterial Pressure (MAP): MAP = DBP + \frac{1}{3}(SBP - DBP). Target in resuscitation: ≥ 65 mmHg.
+ * Mean Arterial Pressure (MAP): MAP = DBP + 1/3 (SBP - DBP). Target in resuscitation: ≥ 65 mmHg.
 * **Hemodynamic Profiles by Shock Type:**
  * *Hypovolemic Shock:* CO ↓↓, SVR ↑↑, CVP ↓↓, PCWP ↓↓, Skin: Cold/Clammy.
  * *Cardiogenic Shock:* CO ↓↓↓, SVR ↑↑, CVP ↑↑, PCWP ↑↑, Skin: Cold/Cyanotic, JVP elevated.
@@ -2912,7 +2912,7 @@ Legally, wounds and bodily hurt are categorized into three distinct classes:
 * **Emergency Resuscitation Pearls:**
  * Fluid of choice: **Ringer's Lactate (Hartmann's)** (avoids hyperchloremic metabolic acidosis seen with 0.9% NaCl).
  * Crystalloid vs Blood: In trauma Class III/IV hemorrhage, activate **Massive Transfusion Protocol (1:1:1 ratio of PRBC : FFP : Platelets)**.
- * Parkland Burn Formula: 4 mL × Weight (kg) × % TBSA burned of Ringer's Lactate in first 24 hours (half given in first 8 hours from time of burn injury, remainder over next 16 hours).
+ * Parkland Burn Formula: 4 mL × Weight (kg) × %TBSA burned of Ringer's Lactate in first 24 hours (half given in first 8 hours from time of burn injury, remainder over next 16 hours).
 
 
 #### Transfusion Reactions Matrix
