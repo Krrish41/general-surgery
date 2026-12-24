@@ -601,7 +601,6 @@ def generate_interactive_dashboard(chapters, b64_images):
     chapters_json, topic_files_json = VAULT.split_chapters(enriched_chapters)
     images_json = json.dumps(b64_images)
     rubric_json = json.dumps(EXAM_RUBRIC_CRITERIA)
-    comparisons_json = json.dumps(COMPARISON_PAIRS)
     spotters_json = json.dumps(SPOTTER_HOTSPOTS)
     presets_json = json.dumps(CLASSIFICATION_PRESETS)
 
@@ -638,9 +637,6 @@ def generate_interactive_dashboard(chapters, b64_images):
         }} catch(e) {{}}
     }})();
     </script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="portal-core/core-shell.css?v={VAULT.core_version()}">
     <script src="portal-core/core-engine.js?v={VAULT.core_version()}"></script>
     <style>
@@ -2532,7 +2528,6 @@ def generate_interactive_dashboard(chapters, b64_images):
         const DIAGRAMS = {images_json};
         const PRESETS = {presets_json};
         const SPOTTERS = {spotters_json};
-        const COMPARISONS = {comparisons_json};
         const RUBRIC = {rubric_json};
 
         let currentChapterIdx = -1;
@@ -3090,6 +3085,7 @@ def generate_interactive_dashboard(chapters, b64_images):
                 <div class="dashboard-topic-cards-grid">
             `;
 
+            const cards = [];
             CHAPTERS.forEach((ch, idx) => {{
                 const isDone = !!completedTopics[ch.id];
                 const hasNote = ((localStorage.getItem('surgery_notes_' + ch.id) || '').trim().length > 0);
@@ -3098,7 +3094,7 @@ def generate_interactive_dashboard(chapters, b64_images):
                 if (currentDashFilter === 'pending' && isDone) return;
                 if (currentDashFilter === 'notes' && !hasNote) return;
 
-                html += `
+                cards.push(`
                     <div class="dash-topic-card ${{isDone ? 'completed' : ''}}">
                         <div>
                             <div class="dash-card-header-row">
@@ -3117,11 +3113,12 @@ def generate_interactive_dashboard(chapters, b64_images):
                             </button>
                         </div>
                     </div>
-                `;
+                `);
             }});
 
             html += `</div>`;
             main.innerHTML = html;
+            CoreEngine.fillCards(main.querySelector('.dashboard-topic-cards-grid'), cards);
         }}
 
         function renderChapterView() {{
