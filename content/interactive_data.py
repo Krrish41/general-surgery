@@ -380,15 +380,55 @@ COMPARISON_PAIRS = {
 }
 
 EXAM_RUBRIC_CRITERIA = [
-    {"num": 1, "title": "Definition, Classification & Epidemiology", "marks": 1.5, "desc": "Formal clinical definition, subtypes, incidence & peak demographics"},
-    {"num": 2, "title": "Surgical Anatomy & Applied Embryology", "marks": 2.0, "desc": "Fascial compartments, landmarks, triangle boundaries & embryonic remnants"},
-    {"num": 3, "title": "Etiopathogenesis & Microbiology", "marks": 1.5, "desc": "Cellular injury mechanism, causative organisms, toxins & molecular triggers"},
-    {"num": 4, "title": "Clinical Presentation & Named Physical Signs", "marks": 2.0, "desc": "Chronological symptoms, inspection, palpation (temperature, transillumination, movement)"},
-    {"num": 5, "title": "Structured Differential Diagnosis Table", "marks": 1.0, "desc": "Structured comparative table contrasting close surgical conditions"},
-    {"num": 6, "title": "Diagnostic Workup & Staging Protocols", "marks": 1.5, "desc": "Gold-standard investigations (Biopsy/FNAC, CT/MRI, ultrasound & staging classifications)"},
-    {"num": 7, "title": "Resuscitation & Preoperative Optimization Bundle", "marks": 1.0, "desc": "ATLS ABCDE, fluid resuscitation, cross-matching, prophylactic antibiotics & glycemic control"},
-    {"num": 8, "title": "Surgical Technique & Dissection Landmarks", "marks": 2.5, "desc": "Position, incision, exposure steps, neurovascular preservation & anatomical closure"},
-    {"num": 9, "title": "Complications Management (Immediate, Early, Late)", "marks": 1.0, "desc": "Post-op hemorrhage, airway compromise, wound infection, nerve palsy & definitive remedies"},
-    {"num": 10, "title": "Viva Pearls & Must-Draw Schematics", "marks": 1.0, "desc": "Examiner cross-examination points, high-yield numbers & clear labeled diagram outlines"}
+    {
+        "section": "1. Definition, Classification & Epidemiology",
+        "weight": "1.5 Marks",
+        "criteria": "Formal clinical definition, subtypes, incidence & peak demographics"
+    },
+    {
+        "section": "2. Surgical Anatomy & Applied Embryology",
+        "weight": "2 Marks",
+        "criteria": "Fascial compartments, landmarks, triangle boundaries & embryonic remnants"
+    },
+    {
+        "section": "3. Etiopathogenesis & Microbiology",
+        "weight": "1.5 Marks",
+        "criteria": "Cellular injury mechanism, causative organisms, toxins & molecular triggers"
+    },
+    {
+        "section": "4. Clinical Presentation & Named Physical Signs",
+        "weight": "2 Marks",
+        "criteria": "Chronological symptoms, inspection, palpation (temperature, transillumination, movement)"
+    },
+    {
+        "section": "5. Structured Differential Diagnosis Table",
+        "weight": "1 Mark",
+        "criteria": "Structured comparative table contrasting close surgical conditions"
+    },
+    {
+        "section": "6. Diagnostic Workup & Staging Protocols",
+        "weight": "1.5 Marks",
+        "criteria": "Gold-standard investigations (Biopsy/FNAC, CT/MRI, ultrasound & staging classifications)"
+    },
+    {
+        "section": "7. Resuscitation & Preoperative Optimization Bundle",
+        "weight": "1 Mark",
+        "criteria": "ATLS ABCDE, fluid resuscitation, cross-matching, prophylactic antibiotics & glycemic control"
+    },
+    {
+        "section": "8. Surgical Technique & Dissection Landmarks",
+        "weight": "2.5 Marks",
+        "criteria": "Position, incision, exposure steps, neurovascular preservation & anatomical closure"
+    },
+    {
+        "section": "9. Complications Management (Immediate, Early, Late)",
+        "weight": "1 Mark",
+        "criteria": "Post-op hemorrhage, airway compromise, wound infection, nerve palsy & definitive remedies"
+    },
+    {
+        "section": "10. Viva Pearls & Must-Draw Schematics",
+        "weight": "1 Mark",
+        "criteria": "Examiner cross-examination points, high-yield numbers & clear labeled diagram outlines"
+    }
 ]
 
