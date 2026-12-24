@@ -1137,7 +1137,7 @@ Infection occurring within **30 days** of an operative procedure (or within **90
  - The Revised National Tuberculosis Control Program (RNTCP / NTEP) incorporates DOTS:
  - Every dose of anti-tubercular medication is ingested under the **direct observation of an assigned healthcare provider or trained treatment observer**.
  - Standard 6-month regimen: 2 months of intensive 4-drug therapy (HRZE) followed by 4 months of continuation therapy (HR).
- - Dosing: Isoniazid (300 mg/day, 5 mg/kg), Rifampicin (450–600 mg/day, 10 mg/kg), Pyrazinamide (1500 mg/day, 30 mg/kg), Ethambutol (800 mg/day, 25 mg/kg). Co-prescribe Pyridoxine (10–20 mg/day).
+ - Dosing: Isoniazid (300 mg/day, 5 mg/kg), Rifampicin (450–600 mg/day, 10 mg/kg), Pyrazinamide (1500 mg/day, 25 mg/kg, range 20–30), Ethambutol (800 mg/day, 15 mg/kg). Co-prescribe Pyridoxine (10–20 mg/day).
  - Ensures cure rates exceeding 90%, prevents emergence of MDR-TB, and permits early detection of hepatotoxicity and optic neuritis.
 
 
