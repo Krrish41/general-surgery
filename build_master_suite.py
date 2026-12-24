@@ -23,7 +23,7 @@ from content.neck_and_face import CHAPTERS as c2
 from content.infections_neuro_ot import CHAPTERS as c3
 from content.advanced_and_thyroid import CHAPTERS as c4
 from content.cheat_sheet import CHAPTERS as c5
-from content.formatter import ICONS, FAVICON_SVG, clean_latex, parse_markdown_to_html, format_inline_markdown
+from content.formatter import ICONS, clean_latex, parse_markdown_to_html, format_inline_markdown
 from content.interactive_data import CLASSIFICATION_PRESETS, SPOTTER_HOTSPOTS, COMPARISON_PAIRS, EXAM_RUBRIC_CRITERIA
 
 ALL_CHAPTERS = c1 + c2 + c3 + c4 + c5
@@ -610,10 +610,10 @@ def generate_interactive_dashboard(chapters, b64_images):
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" type="image/svg+xml" href="favicon.svg?v=4">
-    <link rel="alternate icon" href="favicon.ico?v=3">
-    <link rel="apple-touch-icon" href="apple-touch-icon.png?v=4">
-    <link rel="manifest" href="manifest.json?v=4">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg?v={VAULT.icon_version()}">
+    <link rel="alternate icon" href="favicon.ico?v={VAULT.icon_version()}">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png?v={VAULT.icon_version()}">
+    <link rel="manifest" href="manifest.json?v={VAULT.icon_version()}">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <meta name="apple-mobile-web-app-title" content="Surgery Pro">
