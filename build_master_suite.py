@@ -3023,7 +3023,7 @@ def generate_interactive_dashboard(chapters, b64_images):
                 return;
             }}
             if (hash.startsWith('#/topic/')) {{
-                const targetSlug = hash.replace('#/topic/', '').toLowerCase();
+                const targetSlug = hash.replace('#/topic/', '').split('?')[0].toLowerCase();
                 const foundIdx = CHAPTERS.findIndex((ch, i) => {{
                     const s = getSlugForChapter(i);
                     return s === targetSlug || (ch.id && ch.id.toLowerCase() === targetSlug) || ('chap' + (i + 1) === targetSlug) || (String(i + 1) === targetSlug);
@@ -3048,7 +3048,11 @@ def generate_interactive_dashboard(chapters, b64_images):
             currentChapterIdx = idx;
             if (updateHash) {{
                 const slug = getSlugForChapter(idx);
-                if (slug && window.location.hash !== `#/topic/${{slug}}`) {{
+                const [route, query] = window.location.hash.split('?');
+                if (slug && route === `#/topic/${{slug}}`) {{
+                    const tab = new URLSearchParams(query || '').get('tab');
+                    if (['master', 'layman', 'types', 'diagrams', 'viva', 'quiz', 'exam', 'notes'].includes(tab)) activeTab = tab;
+                }} else if (slug) {{
                     history.pushState(null, '', `#/topic/${{slug}}`);
                 }}
             }}
