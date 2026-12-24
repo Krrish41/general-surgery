@@ -2,6 +2,14 @@
 
 *Comprehensive Medical & Surgical Study Guide based on Lecture Notes & Clinical Surgical Blueprints*
 
+**[Star BDS Clinical Vault on GitHub](https://github.com/Krrish41/bds-vault)** if these notes help you.
+
+**Books behind these notes**
+
+- **RSN Notes** = Class lecture notes, General Surgery. Page numbers are pages of the notes.
+- **TGN Notes** = Class lecture notes, thyroid gland
+- **NSN Notes** = Class lecture notes, neck swellings
+
 ---
 
 ## Table of Contents

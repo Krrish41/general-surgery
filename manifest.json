@@ -1,7 +1,7 @@
 {
-  "name": "Surgery Pro — University Exam Monograph | BDS Clinical Vault",
+  "name": "General Surgery Pro | BDS Clinical Vault",
   "short_name": "Surgery Pro",
-  "description": "Paper I: General Surgery University Exam Preparation Suite & Clinical Monograph",
+  "description": "Surgical anatomy, wound healing, shock resuscitation, Parkland burns formula, cervical triangles, and thyroid oncology monographs.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",

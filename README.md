@@ -1,44 +1,33 @@
-# General Surgery Master Exam Companion & Monograph
-### Comprehensive 15-Mark University Examination Blueprints, Clinical Viva Pearls & Interactive Study Portal for MBBS & MS General Surgery
+<p align="center"><img src="favicon.svg" width="88" alt="General Surgery Pro icon"></p>
 
-[![GitHub Pages](https://img.shields.io/badge/Live%20Web%20App-GitHub%20Pages-0284c7?style=for-the-badge&logo=github)](https://krrish41.github.io/general-surgery/)
-[![Exam Compendium PDF](https://img.shields.io/badge/Exam%20Compendium-Download%20PDF-dc2626?style=for-the-badge&logo=adobeacrobatreader)](https://krrish41.github.io/general-surgery/General_Surgery_Master_Notes.pdf)
-[![Syllabus Chapters](https://img.shields.io/badge/University%20Chapters-24%20Complete-16a34a?style=for-the-badge)](General_Surgery_Master_Notes.md)
-[![Answer Standard](https://img.shields.io/badge/Answer%20Standard-15--Mark%20Format-d97706?style=for-the-badge)](General_Surgery_Master_Notes.md)
+# General Surgery Pro
 
----
+**Paper I · Surgery** in the [BDS Clinical Vault](https://krrish41.github.io/bds-vault/): Surgical anatomy, wound healing, shock resuscitation, Parkland burns formula, cervical triangles, and thyroid oncology monographs.
 
-## BDS Clinical Vault Multi-Portal Ecosystem
+**[Open the website](https://krrish41.github.io/general-surgery/)** · **[Download the notes as a PDF](https://krrish41.github.io/general-surgery/General_Surgery_Master_Notes.pdf)** · [Read them as Markdown](General_Surgery_Master_Notes.md)
 
-This repository is **Paper I** in the 4-part BDS Clinical Vault 3rd Year examination ecosystem:
+If these notes help you, please [star the BDS Clinical Vault repository](https://github.com/Krrish41/bds-vault). It helps other students find it.
 
-| Portal | Subject / Domain | Live Web Application | Master Monograph PDF | GitHub Repository |
-| :--- | :--- | :--- | :--- | :--- |
-| **Central Hub** | **BDS Clinical Vault** (Master Directory & Cockpit) | [Launch Hub](https://krrish41.github.io/bds-vault/) | — | [Krrish41/bds-vault](https://github.com/Krrish41/bds-vault) |
-| **Paper I** *(This)* | **General Surgery Pro** (Surgical Principles & Trauma) | [Launch Portal](https://krrish41.github.io/general-surgery/) | [Download PDF](https://krrish41.github.io/general-surgery/General_Surgery_Master_Notes.pdf) | [Krrish41/general-surgery](https://github.com/Krrish41/general-surgery) |
-| **Paper II** | **General Medicine Pro** (Internal Medicine & Therapeutics) | [Launch Portal](https://krrish41.github.io/General-Medicine/) | [Download PDF](https://krrish41.github.io/General-Medicine/General_Medicine_Master_Notes.pdf) | [Krrish41/General-Medicine](https://github.com/Krrish41/General-Medicine) |
-| **Paper III** | **Oral Pathology Pro** (Maxillofacial Pathology & Spotters) | [Launch Portal](https://krrish41.github.io/Oral-Pathology/) | [Download PDF](https://krrish41.github.io/Oral-Pathology/Oral_Pathology_Master_Notes.pdf) | [Krrish41/Oral-Pathology](https://github.com/Krrish41/Oral-Pathology) |
+## What is inside
 
----
+- **24 topics**, each written as a 15-mark university answer.
+- A plain-language explanation, classifications, a labelled diagram, viva questions and flashcards for each topic.
+- A rapid revision cheat sheet with the definitions, classifications and numbers that examiners ask for.
+- **Voice Walk** (reads the notes aloud), **Exam Simulator** (25 minutes, marked part by part), **Spotters** and a focus timer.
+- Your progress and your own notes are saved in your browser only. There is no account.
+- Works on a phone, tablet or laptop, in dark or light mode.
 
-## Live Interactive Portal & Deliverables
+## Topics by section
 
-- **Live Study Dashboard & Web App**: [https://krrish41.github.io/general-surgery/](https://krrish41.github.io/general-surgery/)
-  - Real-time syllabus completion tracker with persistent checkmarks (`localStorage`).
-  - Interactive **Audio Walkthrough Player** with speed controls (1x, 1.25x, 1.5x, 2x) and docked mobile bottom sheet.
-  - Built-in **Pomodoro Focus Timer** (25m / 50m presets with gentle audio chime).
-  - Instant **Command Palette (`Ctrl + K`)** for curriculum search with instant keyboard navigation.
-  - Timed **University Exam Simulator** with randomized clinical scenario questions.
-  - Interactive **Types & Subtypes Explorer** (Shock hemodynamics, Transfusion reactions, Neck triangles, Le Fort fractures, Intracranial hematomas, Thyroid malignancies).
-  - Active Recall **Flashcard Deck & Quiz** with 149 high-yield viva questions and mastery tracking.
-  - High-resolution anatomical diagrams & surgical schematics viewer.
-  - Touch-optimized responsive mobile layout with Dark Obsidian default (`#090a12`) and Light mode toggle.
-- **Master Exam Monograph (Typeset PDF)**: [`General_Surgery_Master_Notes.pdf`](https://krrish41.github.io/general-surgery/General_Surgery_Master_Notes.pdf)
-  - 143-page, print-ready, 100% copyable and selectable typeset compendium with all clinical diagrams, flowcharts, and schematics preserved.
-- **Master Markdown Notes**: [`General_Surgery_Master_Notes.md`](General_Surgery_Master_Notes.md)
+| Section | Topics |
+| :--- | ---: |
+| General Surgery & Critical Care | 6 |
+| Neck & Faciomaxillary Surgery | 5 |
+| Specialized Infections, Neuro & Operative | 7 |
+| Advanced Technologies & Endocrine | 5 |
+| Rapid Revision & Cheat Sheet | 1 |
 
----
-
+<!-- keep -->
 ## 15-Mark University Examination Structure
 
 Every surgical topic in this monograph strictly adheres to the university 15-mark essay blueprint:
@@ -56,8 +45,6 @@ Every surgical topic in this monograph strictly adheres to the university 15-mar
 8. **Prognosis & Follow-up**
 9. **High-Yield Examiner Viva Pearls**
 10. **Must-Draw Schematics & Diagrams**
-
----
 
 ## Complete Syllabus Coverage (24 Chapters)
 
@@ -94,31 +81,65 @@ Every surgical topic in this monograph strictly adheres to the university 15-mar
 
 ### Part V: Rapid Revision
 - **Chapter 24**: Master Surgery Rapid Revision Cheat Sheet *(High-yield matrices, formulas, scores, and exam night pearls)*
+<!-- /keep -->
 
----
+## How a 15-mark answer is marked here
 
-## Repository Directory Structure
+| Part | Marks | What to write |
+| :--- | ---: | :--- |
+| Definition, Classification & Epidemiology | 1.5 | Formal clinical definition, subtypes, incidence & peak demographics |
+| Surgical Anatomy & Applied Embryology | 2 | Fascial compartments, landmarks, triangle boundaries & embryonic remnants |
+| Etiopathogenesis & Microbiology | 1.5 | Cellular injury mechanism, causative organisms, toxins & molecular triggers |
+| Clinical Presentation & Named Physical Signs | 2 | Chronological symptoms, inspection, palpation (temperature, transillumination, movement) |
+| Structured Differential Diagnosis Table | 1 | Structured comparative table contrasting close surgical conditions |
+| Diagnostic Workup & Staging Protocols | 1.5 | Gold-standard investigations (Biopsy/FNAC, CT/MRI, ultrasound & staging classifications) |
+| Resuscitation & Preoperative Optimization Bundle | 1 | ATLS ABCDE, fluid resuscitation, cross-matching, prophylactic antibiotics & glycemic control |
+| Surgical Technique & Dissection Landmarks | 2.5 | Position, incision, exposure steps, neurovascular preservation & anatomical closure |
+| Complications Management (Immediate, Early, Late) | 1 | Post-op hemorrhage, airway compromise, wound infection, nerve palsy & definitive remedies |
+| Viva Pearls & Must-Draw Schematics | 1 | Examiner cross-examination points, high-yield numbers & clear labeled diagram outlines |
+
+## Books behind the notes
+
+The code after a fact names the book and the page, so you can open it and check. Where two books differ, the notes give the answer to write first and still cite both.
+
+| Code | Book | Authors | Page numbers |
+| :--- | :--- | :--- | :--- |
+| `RSN Notes` | Class lecture notes, General Surgery |  | Page numbers are pages of the notes. |
+| `TGN Notes` | Class lecture notes, thyroid gland |  |  |
+| `NSN Notes` | Class lecture notes, neck swellings |  |  |
+
+These are study notes, not clinical guidance. Check every drug dose in a current formulary before using it on a patient.
+
+## The whole vault
+
+| Year | Subject | Topics | Website | Notes (PDF) | Repository |
+| :--- | :--- | ---: | :--- | :--- | :--- |
+| III | **General Surgery Pro (this one)** | 24 | [Open](https://krrish41.github.io/general-surgery/) | [Download](https://krrish41.github.io/general-surgery/General_Surgery_Master_Notes.pdf) | [GitHub](https://github.com/Krrish41/general-surgery) |
+| III | **General Medicine Pro** | 21 | [Open](https://krrish41.github.io/General-Medicine/) | [Download](https://krrish41.github.io/General-Medicine/General_Medicine_Master_Notes.pdf) | [GitHub](https://github.com/Krrish41/General-Medicine) |
+| III | **Oral Pathology Pro** | 21 | [Open](https://krrish41.github.io/Oral-Pathology/) | [Download](https://krrish41.github.io/Oral-Pathology/Oral_Pathology_Master_Notes.pdf) | [GitHub](https://github.com/Krrish41/Oral-Pathology) |
+| IV | **Prosthodontics Pro** | 266 | [Open](https://krrish41.github.io/prosthodontics/) | [Download](https://krrish41.github.io/prosthodontics/Prosthodontics_Master_Notes.pdf) | [GitHub](https://github.com/Krrish41/prosthodontics) |
+| IV | **Oral and Maxillofacial Surgery Pro** | 480 | [Open](https://krrish41.github.io/oral-surgery/) | [Download](https://krrish41.github.io/oral-surgery/Oral_Surgery_Master_Notes.pdf) | [GitHub](https://github.com/Krrish41/oral-surgery) |
+| IV | **Periodontology Pro** | 308 | [Open](https://krrish41.github.io/periodontology/) | [Download](https://krrish41.github.io/periodontology/Periodontology_Master_Notes.pdf) | [GitHub](https://github.com/Krrish41/periodontology) |
+| IV | **Orthodontics Pro** | 115 | [Open](https://krrish41.github.io/orthodontics/) | [Download](https://krrish41.github.io/orthodontics/Orthodontics_Master_Notes.pdf) | [GitHub](https://github.com/Krrish41/orthodontics) |
+| IV | **Oral Medicine and Radiology Pro** | 971 | [Open](https://krrish41.github.io/oral-medicine-radiology/) | [Download](https://krrish41.github.io/oral-medicine-radiology/Oral_Medicine_and_Radiology_Master_Notes.pdf) | [GitHub](https://github.com/Krrish41/oral-medicine-radiology) |
+| IV | **Pedodontics Pro** | 450 | [Open](https://krrish41.github.io/pedodontics/) | [Download](https://krrish41.github.io/pedodontics/Pedodontics_Master_Notes.pdf) | [GitHub](https://github.com/Krrish41/pedodontics) |
+
+## For developers
+
+The site is one static page built by a Python script. Nothing in `index.html` is edited by hand.
 
 ```text
-├── assets/
-│   ├── diagrams/             # High-resolution clinical schematics and original anatomical sketches
-│   └── illustrations/        # High-definition medical illustrations
-├── content/
-│   ├── general_surgery.py    # Chapters 1–6 (Core General Surgery Principles)
-│   ├── neck_and_face.py      # Chapters 7–11 (Neck Swellings, Diathermy, Trauma)
-│   ├── infections_neuro_ot.py# Chapters 12–18 (Infections, Neurosurgery, OT Setup)
-│   ├── advanced_and_thyroid.py# Chapters 19–23 (Lasers, Anesthesia, Thyroid Gland)
-│   ├── cheat_sheet.py        # Chapter 24 (Rapid Revision Cheat Sheet)
-│   ├── formatter.py          # Markdown, LaTeX, responsive table parser & SVG icon library
-│   └── interactive_data.py   # Interactive presets for Types & Subtypes explorer
-├── portal-core/              # Ecosystem design tokens, core-shell CSS, and engine JS mirror
-├── tests_ui_consistency/     # Automated Playwright multi-viewport UI consistency tests
-├── build_master_suite.py     # Unified compilation script (Markdown + HTML + PDF + Web App)
-├── index.html                # Interactive, mobile-responsive study dashboard (GitHub Pages)
-├── 404.html                  # Branded ecosystem routing & fallback page
-├── General_Surgery_Master_Notes.pdf # Typeset 15-mark university compendium PDF (143 pages)
-├── General_Surgery_Master_Notes.html# Styled print-ready template
-├── General_Surgery_Master_Notes.md  # Complete master markdown text
-├── favicon.svg               # Scalpel & surgical crest SVG icon
-└── README.md                 # Repository documentation & guide
+content/                 the notes, as Python modules (edit these)
+build_master_suite.py    builds the website, the Markdown and the PDF
+portal-core/             shared design and engine, copied from the bds-vault repository
+index.html, data/        the website; each topic loads when it is opened
+topics.json              the topic list, also used by the hub
 ```
+
+```bash
+python build_master_suite.py                     # website, Markdown and PDF (needs Chrome or Edge)
+VAULT_SKIP_PDF=1 python build_master_suite.py    # quick build without the PDF
+python -m http.server                            # then open http://localhost:8000
+```
+
+Every push to `main` publishes the site through GitHub Pages.
