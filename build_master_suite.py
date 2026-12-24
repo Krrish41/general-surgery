@@ -748,7 +748,7 @@ def generate_interactive_dashboard(chapters, b64_images):
         }}
 
         /* Tactile button feedback */
-        .btn:active, .nav-btn:active, .speed-pill:active, .filter-chip:active {{
+        .btn:active, .nav-btn:active, .filter-chip:active {{
             transform: scale(0.96) translateY(1px);
         }}
 
@@ -1564,213 +1564,6 @@ def generate_interactive_dashboard(chapters, b64_images):
             box-shadow: 0 0 0 3px var(--accent-glow);
         }}
 
-        /* Modern Floating Island Audio Player Dock */
-        .audio-dock {{
-            position: fixed;
-            bottom: 20px;
-            left: 50%;
-            transform: translateX(-50%);
-            width: calc(100% - 48px);
-            max-width: 1040px;
-            z-index: 1050;
-            background: rgba(255, 255, 255, 0.94);
-            border: 1px solid rgba(20, 184, 166, 0.35);
-            border-radius: 22px;
-            box-shadow: 0 16px 42px -6px rgba(15, 23, 42, 0.25), 0 4px 16px rgba(0, 0, 0, 0.05);
-            padding: 12px 22px;
-            display: block;
-            transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.35s ease;
-        }}
-        body.dark .audio-dock,
-        html[data-theme="dark"] .audio-dock {{
-            background: rgba(16, 19, 34, 0.95);
-            border: 1px solid rgba(20, 184, 166, 0.4);
-            box-shadow: 0 20px 50px -8px rgba(0, 0, 0, 0.75);
-        }}
-        .audio-dock.hidden {{
-            transform: translate(-50%, 150%);
-            opacity: 0;
-            pointer-events: none;
-        }}
-        .audio-dock-inner {{
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 18px;
-            flex-wrap: wrap;
-        }}
-        .audio-dock-meta {{
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            min-width: 200px;
-            max-width: 300px;
-            flex-shrink: 0;
-        }}
-        .audio-dock-track-icon {{
-            width: 42px;
-            height: 42px;
-            border-radius: 12px;
-            background: var(--accent-btn-bg);
-            color: #fff;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            flex-shrink: 0;
-            box-shadow: 0 4px 12px rgba(147, 51, 234, 0.3);
-        }}
-        .audio-dock.is-playing .audio-dock-track-icon {{
-            animation: pulseTrackIcon 2.4s ease-in-out infinite;
-        }}
-        @keyframes pulseTrackIcon {{
-            0%, 100% {{ transform: scale(1); box-shadow: 0 4px 12px rgba(147, 51, 234, 0.3); }}
-            50% {{ transform: scale(1.05); box-shadow: 0 6px 18px rgba(147, 51, 234, 0.45); }}
-        }}
-        .audio-dock-track-title {{
-            font-size: 9pt;
-            font-weight: 700;
-            color: var(--text-primary);
-            white-space: nowrap;
-            overflow: hidden;
-            text-overflow: ellipsis;
-        }}
-        .audio-dock-chapter-title {{
-            font-size: 7.5pt;
-            color: var(--text-secondary);
-            white-space: nowrap;
-            overflow: hidden;
-            text-overflow: ellipsis;
-            margin-top: 2px;
-        }}
-        .audio-dock-controls-wrap {{
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            gap: 6px;
-            flex: 1;
-            min-width: 240px;
-        }}
-        .audio-dock-buttons {{
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }}
-        .audio-control-btn {{
-            background: transparent;
-            border: none;
-            color: var(--text-primary);
-            cursor: pointer;
-            padding: 6px;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            transition: all 0.2s ease;
-        }}
-        .audio-control-btn:hover {{
-            background: var(--bg-card-hover);
-            color: var(--accent-primary);
-        }}
-        .audio-btn-playpause {{
-            width: 40px;
-            height: 40px;
-            border-radius: 50%;
-            background: var(--accent-btn-bg);
-            border: 1px solid var(--accent-btn-border);
-            color: #ffffff !important;
-            box-shadow: 0 4px 14px var(--accent-glow);
-        }}
-        .audio-btn-playpause:hover {{
-            background: var(--accent-btn-hover);
-        }}
-        .audio-dock-progress-wrap {{
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            width: 100%;
-            max-width: 440px;
-        }}
-        .audio-time-label {{
-            font-family: 'JetBrains Mono', monospace;
-            font-size: 7.5pt;
-            color: var(--text-secondary);
-            min-width: 36px;
-            font-weight: 600;
-        }}
-        .audio-scrubber {{
-            flex: 1;
-            -webkit-appearance: none;
-            appearance: none;
-            height: 4px;
-            border-radius: 999px;
-            background: #cbd5e1;
-            outline: none;
-            cursor: pointer;
-        }}
-        body.dark .audio-scrubber {{
-            background: #334155;
-        }}
-        .audio-scrubber::-webkit-slider-thumb {{
-            -webkit-appearance: none;
-            width: 12px;
-            height: 12px;
-            border-radius: 50%;
-            background: var(--accent-primary);
-            cursor: pointer;
-        }}
-        .audio-dock-options {{
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            flex-shrink: 0;
-        }}
-        .audio-voice-select {{
-            background: var(--bg-base);
-            border: 1px solid var(--border-color);
-            color: var(--text-primary);
-            font-size: 7.5pt;
-            font-weight: 600;
-            padding: 4px 8px;
-            border-radius: 8px;
-            outline: none;
-            cursor: pointer;
-            max-width: 160px;
-        }}
-        .audio-speed-selector {{
-            display: flex;
-            align-items: center;
-            gap: 4px;
-            background: var(--bg-base);
-            border: 1px solid var(--border-color);
-            border-radius: 8px;
-            padding: 3px 6px;
-        }}
-        .speed-label {{
-            font-size: 7.5pt;
-            color: var(--text-primary);
-            font-weight: 700;
-            margin-right: 2px;
-        }}
-        .speed-pill {{
-            background: transparent;
-            border: none;
-            color: var(--text-secondary);
-            font-size: 7.5pt;
-            font-weight: 700;
-            padding: 3px 6px;
-            border-radius: 4px;
-            cursor: pointer;
-            transition: all 0.15s ease;
-        }}
-        .speed-pill:hover {{
-            color: var(--accent-primary);
-        }}
-        .speed-pill.active {{
-            background: var(--accent-btn-bg);
-            color: #ffffff !important;
-            border: 1px solid var(--accent-btn-border);
-            font-weight: 700;
-        }}
         .audio-dock-close {{
             background: transparent;
             border: none;
@@ -1830,10 +1623,6 @@ def generate_interactive_dashboard(chapters, b64_images):
         }}
 
         @media (max-width: 1024px) {{
-            .audio-dock {{
-                bottom: calc(12px + env(safe-area-inset-bottom, 0px)) !important;
-                padding: 10px 16px;
-            }}
             .sidebar {{
                 position: fixed;
                 left: 0;
@@ -1922,57 +1711,6 @@ def generate_interactive_dashboard(chapters, b64_images):
             }}
             .chapter-title-display {{
                 font-size: 1.6rem;
-            }}
-            .audio-dock {{
-                bottom: 0 !important;
-                left: 0 !important;
-                right: 0 !important;
-                width: 100% !important;
-                max-width: 100% !important;
-                transform: translateX(0) translateY(0) !important;
-                border-radius: 18px 18px 0 0 !important;
-                border-left: none !important;
-                border-right: none !important;
-                border-bottom: none !important;
-                padding: 10px 14px calc(10px + env(safe-area-inset-bottom, 16px)) 14px !important;
-                box-shadow: 0 -8px 32px rgba(0, 0, 0, 0.7) !important;
-            }}
-            .audio-dock.hidden {{
-                transform: translateX(0) translateY(120%) !important;
-                opacity: 0 !important;
-                pointer-events: none !important;
-            }}
-            .audio-dock-inner {{
-                gap: 8px !important;
-            }}
-            .audio-dock-meta {{
-                min-width: 0 !important;
-                flex: 1 !important;
-                gap: 8px !important;
-            }}
-            .audio-dock-track-icon {{
-                width: 32px !important;
-                height: 32px !important;
-                border-radius: 8px !important;
-            }}
-            .audio-dock-controls-wrap {{
-                min-width: 0 !important;
-                width: 100% !important;
-                order: 3 !important;
-                gap: 4px !important;
-            }}
-            .audio-dock-buttons {{
-                gap: 14px !important;
-            }}
-            .audio-btn-playpause {{
-                width: 34px !important;
-                height: 34px !important;
-            }}
-            .audio-dock-options {{
-                gap: 8px !important;
-            }}
-            .audio-voice-wrap {{
-                display: none;
             }}
         }}
 
@@ -2403,52 +2141,7 @@ def generate_interactive_dashboard(chapters, b64_images):
         <main class="content-area" id="mainContent">
             <!-- Dynamically rendered (Dashboard or Chapter View) -->
         </main>
-    </div>
-
-    <!-- Floating Island Audio Dock -->
-    <div id="masterAudioDock" class="audio-dock hidden">
-        <div class="audio-dock-inner">
-            <div class="audio-dock-meta">
-                <div class="audio-dock-track-icon">{ICONS["headphones"]}</div>
-                <div class="audio-dock-text">
-                    <div style="display: flex; align-items: center; gap: 8px;">
-                        <div class="audio-dock-track-title" id="audioDockTrackTitle">15-Mark Answer</div>
-                        <button class="audio-switch-pill" onclick="openAudioSectionModal()" title="Switch Audio Section">Switch ▾</button>
-                    </div>
-                    <div class="audio-dock-chapter-title" id="audioDockChapterTitle">General Surgery Monograph</div>
-                </div>
-            </div>
-
-            <div class="audio-dock-controls-wrap">
-                <div class="audio-dock-buttons">
-                    <button class="audio-control-btn" onclick="prevAudioTrack()" title="Previous Section">{ICONS["prev_track"]}</button>
-                    <button class="audio-control-btn audio-btn-playpause" onclick="togglePlayPauseAudio()" id="audioDockPlayPauseBtn" title="Play / Pause">{ICONS["play"]}</button>
-                    <button class="audio-control-btn" onclick="nextAudioTrack()" title="Next Section">{ICONS["next_track"]}</button>
-                </div>
-                <div class="audio-dock-progress-wrap">
-                    <span class="audio-time-label" id="audioCurrentTime">0:00</span>
-                    <input type="range" class="audio-scrubber" id="audioProgressScrubber" min="0" max="100" value="0" oninput="onAudioScrub(this.value)" aria-label="Audio playback progress scrubber">
-                    <span class="audio-time-label" id="audioDuration">0:00</span>
-                </div>
-            </div>
-
-            <div class="audio-dock-options">
-                <div class="audio-voice-wrap" title="Narration Voice Engine">
-                    <span class="speed-label">Voice:</span>
-                    <select id="audioVoiceSelect" class="audio-voice-select" onchange="onVoiceSelected(this.value)" aria-label="Select Narration Voice">
-                        <option value="auto">Natural / System Default</option>
-                    </select>
-                </div>
-                <div class="audio-speed-selector">
-                    <span class="speed-label">Speed:</span>
-                    <button class="speed-pill active" onclick="setAudioPlaybackRate(1.0)" data-speed="1.0">1x</button>
-                    <button class="speed-pill" onclick="setAudioPlaybackRate(1.25)" data-speed="1.25">1.25x</button>
-                    <button class="speed-pill" onclick="setAudioPlaybackRate(1.5)" data-speed="1.5">1.5x</button>
-                    <button class="speed-pill" onclick="setAudioPlaybackRate(2.0)" data-speed="2.0">2x</button>
-                </div>
-                <button class="audio-dock-close" onclick="closeAudioDock()" title="Stop and Close Player">{ICONS["close"]}</button>
-            </div>
-        </div>
+        {VAULT.player_html(ICONS)}
     </div>
 
     <!-- Audio Section Selection Modal -->
@@ -2546,6 +2239,7 @@ def generate_interactive_dashboard(chapters, b64_images):
         let activeAudioSectionType = 'master'; // 'master' or 'viva'
         let currentSentences = [];
         let currentSentenceIdx = 0;
+        let currentUtterance = null;
         let estTotalDurationSec = 0;
         let speechTickerTimer = null;
         let audioElapsedSec = 0;
@@ -2563,11 +2257,11 @@ def generate_interactive_dashboard(chapters, b64_images):
                 }};
 
                 const curated = [
-                    {{ key: 'auto', label: 'Natural / System Default', voice: null }},
-                    {{ key: 'us', label: 'English (United States)', voice: pickVoice('en-US') }},
-                    {{ key: 'gb', label: 'English (United Kingdom)', voice: pickVoice('en-GB') }},
-                    {{ key: 'in', label: 'English (India)', voice: pickVoice('en-IN') }},
-                    {{ key: 'au', label: 'English (Australia)', voice: pickVoice('en-AU') }}
+                    {{ key: 'auto', label: 'Auto', voice: null }},
+                    {{ key: 'us', label: 'American', voice: pickVoice('en-US') }},
+                    {{ key: 'gb', label: 'British', voice: pickVoice('en-GB') }},
+                    {{ key: 'in', label: 'Indian', voice: pickVoice('en-IN') }},
+                    {{ key: 'au', label: 'Australian', voice: pickVoice('en-AU') }}
                 ].filter(item => item.key === 'auto' || item.voice !== null);
 
                 availableVoices = curated;
@@ -2751,6 +2445,9 @@ def generate_interactive_dashboard(chapters, b64_images):
             if (durEl) durEl.innerText = formatTime(estTotalDurationSec);
 
             isAudioPlaying = true;
+            CoreEngine.playerAt(0);
+            const nowEl = document.getElementById('audioCurrentTime');
+            if (nowEl) nowEl.innerText = formatTime(0);
             updateAudioUI();
             speakCurrentSentence();
 
@@ -2759,10 +2456,7 @@ def generate_interactive_dashboard(chapters, b64_images):
                     audioElapsedSec += 0.5;
                     const curTimeEl = document.getElementById('audioCurrentTime');
                     if (curTimeEl) curTimeEl.innerText = formatTime(audioElapsedSec);
-                    const scrubber = document.getElementById('audioProgressScrubber');
-                    if (scrubber && estTotalDurationSec > 0) {{
-                        scrubber.value = Math.min(100, (audioElapsedSec / estTotalDurationSec) * 100);
-                    }}
+                    if (estTotalDurationSec > 0) CoreEngine.playerAt((audioElapsedSec / estTotalDurationSec) * 100);
                 }}
             }}, 500);
         }}
@@ -2787,16 +2481,17 @@ def generate_interactive_dashboard(chapters, b64_images):
                 utterance.voice = selectedVoice;
             }}
 
+            // cancel() also ends the old sentence: only the current one may move on
+            currentUtterance = utterance;
             utterance.onend = () => {{
-                if (isAudioPlaying) {{
+                if (isAudioPlaying && utterance === currentUtterance) {{
                     currentSentenceIdx++;
                     speakCurrentSentence();
                 }}
             }};
 
             utterance.onerror = (e) => {{
-                console.warn('Speech error on sentence:', e);
-                if (isAudioPlaying) {{
+                if (isAudioPlaying && utterance === currentUtterance) {{
                     currentSentenceIdx++;
                     speakCurrentSentence();
                 }}
@@ -2827,15 +2522,15 @@ def generate_interactive_dashboard(chapters, b64_images):
         }}
 
         function setAudioPlaybackRate(rate) {{
+            const change = audioPlaybackSpeed / rate;
             audioPlaybackSpeed = rate;
-            document.querySelectorAll('.speed-pill').forEach(pill => {{
-                const pSpeed = parseFloat(pill.getAttribute('data-speed'));
-                if (Math.abs(pSpeed - rate) < 0.01) {{
-                    pill.classList.add('active');
-                }} else {{
-                    pill.classList.remove('active');
-                }}
-            }});
+            audioElapsedSec *= change;
+            estTotalDurationSec *= change;
+            const nowEl = document.getElementById('audioCurrentTime'), durEl = document.getElementById('audioDuration');
+            if (nowEl) nowEl.innerText = formatTime(audioElapsedSec);
+            if (durEl) durEl.innerText = formatTime(estTotalDurationSec);
+            const speedEl = document.getElementById('playerSpeed');
+            if (speedEl) speedEl.value = String(rate);
             if (isAudioPlaying) {{
                 window.speechSynthesis.cancel();
                 speakCurrentSentence();
@@ -2847,6 +2542,7 @@ def generate_interactive_dashboard(chapters, b64_images):
             const pct = parseFloat(val) / 100;
             currentSentenceIdx = Math.min(currentSentences.length - 1, Math.floor(pct * currentSentences.length));
             audioElapsedSec = pct * estTotalDurationSec;
+            CoreEngine.playerAt(parseFloat(val));
             const curTimeEl = document.getElementById('audioCurrentTime');
             if (curTimeEl) curTimeEl.innerText = formatTime(audioElapsedSec);
             if (isAudioPlaying) {{
@@ -2859,9 +2555,7 @@ def generate_interactive_dashboard(chapters, b64_images):
             if (currentChapterIdx > 0) {{
                 currentChapterIdx--;
                 selectChapter(currentChapterIdx);
-                if (isAudioPlaying) {{
-                    playAudioSection(activeAudioSectionType);
-                }}
+                if (currentSentences.length) playAudioSection(activeAudioSectionType);
             }}
         }}
 
@@ -2869,9 +2563,7 @@ def generate_interactive_dashboard(chapters, b64_images):
             if (currentChapterIdx + 1 < CHAPTERS.length) {{
                 currentChapterIdx++;
                 selectChapter(currentChapterIdx);
-                if (isAudioPlaying) {{
-                    playAudioSection(activeAudioSectionType);
-                }}
+                if (currentSentences.length) playAudioSection(activeAudioSectionType);
             }}
         }}
 
@@ -2893,6 +2585,7 @@ def generate_interactive_dashboard(chapters, b64_images):
             const dock = document.getElementById('masterAudioDock');
             if (btn) {{
                 btn.innerHTML = isAudioPlaying ? '{ICONS["pause"]}' : '{ICONS["play"]}';
+                btn.setAttribute('aria-label', isAudioPlaying ? 'Pause' : 'Play');
             }}
             if (dock) {{
                 if (isAudioPlaying) dock.classList.add('is-playing');
