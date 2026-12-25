@@ -6,18 +6,15 @@ Chapters 7-11: Neck Swellings, Cervical Nodes, Wound Healing, Diathermy & Facial
 CHAPTERS = [
     {
         "id": "chap7",
-        "title": "Swellings of the Neck: Comprehensive Master Chapter",
+        "title": "Swellings of the Neck",
+        "address": "swellings-of-the-neck-comprehensive-master-chapter",
         "source": "NSN Notes (Pages 1–8) & RSN Notes (Pages 31–32)",
         "essay_prompt": "Classify swellings of the neck by anatomical triangles. Discuss in detail the etiopathogenesis, clinical features, differential diagnosis, and surgical management of Thyroglossal Cyst (including Sistrunk operation) and Branchial Cyst. Provide the master comparison table for all 10 neck swellings.",
         "layman_explanation": "The neck is organized into distinct triangular rooms separated by the sternocleidomastoid muscle. Swellings in the exact centerline are usually remnants of how the tongue and thyroid gland developed as an embryo. Swellings on the side are either lymph nodes, cysts from the embryonic gills (branchial cysts), or vascular tumors. For example, a thyroglossal cyst is like a tiny leftover straw running from the base of the tongue through the neck bone (hyoid) down to the thyroid. Because the straw is anchored to the tongue base, whenever the patient sticks out their tongue or swallows, the cyst is yanked upward! To cure it, the surgeon must remove the entire straw, including the middle chunk of the hyoid bone (Sistrunk operation), or it will inevitably return.",
         "diagrams": [
-            {"filename": "cervical_neck_triangles.jpg", "title": "Surgical Anatomy: Anterior and Posterior Triangles of the Neck & Subdivisions"},
-            {"filename": "thyroglossal_cyst_tract_hd.png", "title": "[Generated High-Res Schematic] Thyroglossal Cyst Tract & Sistrunk Operation Rationale"},
-            {"filename": "thyroglossal_cyst_tract.png", "title": "[Original Lecture Sketch] Thyroglossal Duct Anatomical Pathway & Hyoid Bone"},
-            {"filename": "lipoma_pathology_hd.png", "title": "[Generated High-Res Schematic] Lipoma Pathology: Encapsulated vs Diffuse Lipomatosis"},
-            {"filename": "lipoma_types.png", "title": "[Original Lecture Sketch] Lipoma Pathology: Encapsulated vs Diffuse Adipose Tissue"},
-            {"filename": "neck_swellings_master_matrix_hd.png", "title": "[Generated High-Res Clinical Matrix] Comprehensive Diagnostic Comparison of 10 Neck Swellings"},
-            {"filename": "neck_swellings_master_table.png", "title": "[Original Lecture Handwritten Table] Master Comparison Matrix of All 10 Neck Swellings"}
+            {"drawing": "neck_triangles"},
+            {"drawing": "thyroglossal"},
+            {"drawing": "lipoma"}
         ],
         "sections": {
             "cyst_definition_and_physical_examination": """
@@ -90,7 +87,7 @@ CHAPTERS = [
    - Subclavian Artery Aneurysm / Cervical Rib
             """,
             "thyroglossal_cyst": """
-**Thyroglossal Cyst (15-Mark Essay Framework):**
+**Thyroglossal Cyst:**
 - **Embryological Basis:**
   - The thyroid gland begins as a median endodermal diverticulum at the **foramen cecum** at the junction of the anterior 2/3 and posterior 1/3 of the tongue.
   - It descends caudally in the midline through the developing hyoid bone to reach its adult pretracheal position.
@@ -113,7 +110,7 @@ CHAPTERS = [
   - Secondary infection and abscess formation.
   - **Thyroglossal Fistula:** Always secondary/iatrogenic (never congenital!), resulting from spontaneous rupture or ill-advised simple incision and drainage of an infected thyroglossal cyst. Discharges mucoid fluid and has a crescentic puckered opening.
   - Malignant transformation (1–2%, usually Papillary Thyroid Carcinoma arising from ectopic thyroid rests).
-- **Definitive Surgical Management — SISTRUNK OPERATION:**
+- **Definitive Surgical Management, SISTRUNK OPERATION:**
   - *Rationale:* Simple enucleation of the cyst carries an unacceptable recurrence rate of 50–60% because microscopic ductal branches weave through and around the hyoid bone.
   - *Procedure:*
     1. Transverse skin-crease incision over the cyst.
@@ -124,7 +121,7 @@ CHAPTERS = [
     6. Recurrence drops to <3% with Sistrunk operation.
             """,
             "branchial_cyst": """
-**Branchial Cyst (15-Mark Essay Framework):**
+**Branchial Cyst:**
 - **Embryological Basis:** Remnant of the cervical sinus of His, formed by the failure of complete obliteration of the **second branchial cleft**.
 - **Anatomical Location:**
   - Characteristically located in the upper anterior triangle of the neck, emerging from **underneath the anterior border of the upper third of the Sternocleidomastoid muscle (SCM)**, at the junction of its upper and middle thirds.
@@ -140,7 +137,7 @@ CHAPTERS = [
 - **Treatment:** Surgical excision through a transverse skin-crease incision. The tract must be traced upward between the internal and external carotid arteries to the pharyngeal wall (fossa tonsillaris) to avoid recurrence.
             """,
             "other_neck_swellings": """
-**Key Profiles of Remaining Major Neck Swellings:**
+**Other Neck Swellings:**
 1. **Ranula & Plunging Ranula:**
    - *Definition:* A retention or extravasation cyst arising from the sublingual salivary gland or minor glands of Blandin-Nuhn in the floor of the mouth.
    - *Appearance:* Translucent, bluish, soft cystic swelling resembling the swollen belly of a frog (Latin *rana* = frog).
@@ -157,24 +154,24 @@ CHAPTERS = [
 4. **Lipoma ('Universal Tumor'):**
    - *Pathology:* Benign tumor of mature adipocytes; can be encapsulated or diffuse (nape of neck).
    - *Pathognomonic Signs:*
-     - **Slipping Test Positive:** When the edge of the swelling is pressed gently, it slips away from beneath the examining finger.
+     - **Slipping Test Positive:** When the edge of the swelling is pressed gently, it slips away from beneath the examining finger. This distinguishes a lipoma from a cystic swelling.
      - **Pseudofluctuation Positive:** Soft, fluid-like feel due to liquid consistency of human fat at body temperature (37°C).
      - Transillumination negative; lobulated surface with distinct edges.
    - *Treatment:* Surgical excision with intact fibrous capsule.
 5. **Ludwig's Angina:**
    - *Definition:* Rapidly spreading, indurated cellulitis of the bilateral submandibular, sublingual, and submental fascial spaces.
    - *Etiology:* Dental sepsis (lower 2nd and 3rd molar roots penetrate below mylohyoid ridge), *Streptococci*.
-   - *Signs:* Brawny, woody-hard floor of mouth; tongue elevated and pushed against palate; trismus, stridor, drooling. **Life-threatening asphyxia risk!**
+   - *Signs:* Brawny, woody-hard floor of mouth; tongue elevated and pushed against palate; edema of the surrounding tissue; trismus, odynophagia (pain on swallowing), dyspnea, stridor, drooling. **Life-threatening asphyxia risk!**
    - *Treatment:* Early airway control (intubation/tracheostomy), IV Ceftriaxone + Metronidazole, curved submandibular incision releasing the mylohyoid muscle.
 6. **Carotid Body Tumor ('Potato Tumor' / Chemodectoma):**
    - *Pathology:* Non-chromaffin paraganglioma of neural crest chemoreceptors at the carotid bifurcation.
-   - *Pathognomonic Sign — FONTAINE'S SIGN:* The tumor can be moved freely from side to side (**horizontally**), but is strictly fixed vertically because it is anchored to the carotid bifurcating vessels.
+   - *Pathognomonic Sign: FONTAINE'S SIGN:* The tumor can be moved freely from side to side (**horizontally**), but is strictly fixed vertically because it is anchored to the carotid bifurcating vessels.
    - *Signs:* Transmitted pulsations positive; bruit audible; transillumination negative.
    - *Treatment:* Subadventitial surgical excision with vascular control and bypass graft if necessary.
 7. **Sternomastoid Tumor (Congenital Torticollis):**
-   - *Pathology:* Fibroma / ischemia of SCM muscle following birth injury (breech delivery).
+   - *Pathology:* Fibroma / ischemia of SCM muscle following birth injury (difficult labor, breech delivery). Fibrosis of the muscle on the affected side causes the head position.
    - *Signs:* Smooth, firm mass in lower third of SCM. Head tilted towards the affected side, chin rotated towards the opposite side.
-   - *Treatment:* Physiotherapy; refractory cases undergo bipolar surgical release (tenotomy) of SCM.
+   - *Treatment:* Physiotherapy; refractory cases undergo bipolar surgical release (tenotomy) of SCM or excision of the fibrosed muscle.
 8. **Cystic Hygroma (Lymphangioma):**
    - *Pathology:* Congenital lymphatic malformation from sequestered jugular lymph sacs.
    - *Location:* Lower third of the posterior triangle of the neck.
@@ -202,7 +199,7 @@ CHAPTERS = [
             """,
 
             "master_comparison_table": """
-**Master Comparative Matrix for All 10 Neck Swellings (Exam Goldmine):**
+**All 10 Neck Swellings Compared:**
 | Swelling | Triangle / Location | Consistency | Fluctuation | Transillumination | Movement on Deglutition | Movement on Tongue Protrusion | Defining Clinical Feature | Definitive Treatment |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Ranula** | Floor of mouth / Midline | Soft cystic | **+ve** | **+ve** | No | No | Bluish translucent 'frog belly' | Marsupialization / Sublingual gland excision |
@@ -231,9 +228,9 @@ CHAPTERS = [
         "title": "Cervical Lymphadenopathy & Scrofula / TB Lymphadenitis",
         "source": "RSN Notes (Pages 33–39, 58–61)",
         "essay_prompt": "Discuss the differential diagnosis of cervical lymphadenopathy. Detail the stages of Tuberculous Cervical Lymphadenitis (Scrofula) and explain the pathogenesis and management of Collar-Stud Abscess.",
-        "layman_explanation": "When tuberculosis bacteria lodge in the lymph nodes of the neck, they slowly digest the center of the node into soft white cheese (caseation). Over months, multiple nodes melt together into a lumpy mass. Eventually, this cold, painless pus pool breaks through a small hole in the deep tough sheet of neck muscle (deep fascia) and spreads out into the loose fat right under the skin. This creates a two-chambered hourglass collection connected by a narrow bottleneck hole through the fascia—exactly like a two-headed collar-stud button used to fasten vintage shirts. If a surgeon simply cuts the superficial bump, the deeper disease remains behind and turns into a weeping, permanent tuberculous sinus.",
+        "layman_explanation": "When tuberculosis bacteria lodge in the lymph nodes of the neck, they slowly digest the center of the node into soft white cheese (caseation). Over months, multiple nodes melt together into a lumpy mass. Eventually, this cold, painless pus pool breaks through a small hole in the deep tough sheet of neck muscle (deep fascia) and spreads out into the loose fat right under the skin. This creates a two-chambered hourglass collection connected by a narrow bottleneck hole through the fascia, exactly like a two-headed collar-stud button used to fasten vintage shirts. If a surgeon simply cuts the superficial bump, the deeper disease remains behind and turns into a weeping, permanent tuberculous sinus.",
         "diagrams": [
-            {"filename": "scrofula_collar_stud_stages_hd.png", "title": "High-Resolution Schematic: 5 Stages of TB Lymphadenitis, Cold Abscess & Collar-Stud Mechanism"}
+            {"drawing": "collar_stud"}
         ],
         "sections": {
             "differential_diagnosis": """
@@ -316,7 +313,7 @@ CHAPTERS = [
         "essay_prompt": "Define wound. Classify wounds into tidy and untidy, and describe the classification of surgical wounds. Describe in detail the physiological phases of wound healing and the intentions of healing. Discuss adverse factors affecting wound healing, management of facial wounds, medicolegal aspects of injuries, and differentiate between a Keloid and a Hypertrophic Scar.",
         "layman_explanation": "A wound is any break in the protective skin barrier. When injured, the body launches an emergency biological construction project in three coordinated phases: first, an emergency cleanup team arrives during the inflammation phase (day 1 to 4) where a blood clot stops the bleeding and white blood cells (neutrophils and macrophages) clean away bacteria and dead tissue; second, during the granulation phase (day 5 to 20), fibroblasts lay down fresh protein scaffolding of protocollagen that gets converted into strong collagen, creating a vascular pink bed; third, during the scar remodeling phase (day 20 onwards for up to 2 years), collagen fibers are reorganized along stress lines. If wound edges are sewn cleanly together, it heals by primary intention with a hairline scar. If tissue is lost or infected, it heals slowly from the base upward by secondary intention, resulting in a puckered, fragile scar. A hypertrophic scar is an overactive scar that stays within original wound boundaries and regresses after 6 months; a keloid is a rogue, claw-like overgrowth that aggressively invades into surrounding healthy skin and never disappears on its own.",
         "diagrams": [
-            {"filename": "wound_healing_keloid_hd.png", "title": "High-Resolution Schematic: Phases of Wound Healing & Keloid vs. Hypertrophic Scar Comparison"}
+            {"drawing": "wound_healing"}
         ],
         "sections": {
             "wound_definition_and_classification": """
@@ -389,14 +386,14 @@ A wound is defined as a break in the continuity of the lining surface epithelium
    - *Vicious Pathophysiological Cycle (Box 6.2):* Blunt crush injury → interstitial bleeding and edema → rise in closed compartment pressure → compression of capillary microcirculation → muscle and nerve ischemia → worsened capillary permeability and further interstitial edema → irreversible neuromuscular necrosis (**Compartment Syndrome**).
    - Ischemic muscle lysis releases large quantities of **myoglobin** into the bloodstream, precipitating in renal tubules and causing **acute renal failure**.
    - *Clinical Hallmarks:* Peripheral pulses are usually palpable initially; the single most reliable clinical sign is **excruciating pain on passive stretching of the muscles of the affected compartment**.
-   - *Definitive Treatment:* **Urgent emergency fasciotomy**—generous longitudinal incisions dividing skin and deep investing fascia over the entire compartment length to decompress muscles and re-establish microcirculation.
+   - *Definitive Treatment:* **Urgent emergency fasciotomy**: generous longitudinal incisions dividing skin and deep investing fascia over the entire compartment length to decompress muscles and re-establish microcirculation.
    - *Caution:* If a crush injury presents late (several days post-trauma), muscles are already nonviable and dead. Fasciotomy in dead muscle triggers torrential myoglobin release, overwhelming sepsis, and fatal renal shutdown. In such delayed presentations, **primary amputation of the dead limb is safer than fasciotomy**.
             """,
             "phases_of_wound_healing": """
 **Phases of Wound Healing:**
 Wound healing is a continuous physiological continuum divided into three distinct, overlapping chronological phases:
 
-1. **Phase of Inflammation (Day 1 to 4) — The "Lag Phase":**
+1. **Phase of Inflammation (Day 1 to 4), The "Lag Phase":**
    - Also known as the *substrate phase* or *lag phase* because there is no net collagen gain or measurable tensile strength increase during these first 4 days.
    - **Vascular Events:**
      - Immediate trauma causes transient arteriolar vasoconstriction lasting a few seconds to minutes.
@@ -411,7 +408,7 @@ Wound healing is a continuous physiological continuum divided into three distinc
        - They secrete essential cytokines and growth factors (VEGF, TGF-α, TGF-β, bFGF) that stimulate endothelial capillary budding and recruit fibroblasts.
      - By Day 5, capillary budding (angiogenesis) and fibroblast migration are well established, transitioning the wound into the granulation phase.
 
-2. **Phase of Granulation Tissue (Day 5 to 20) — Proliferative Phase:**
+2. **Phase of Granulation Tissue (Day 5 to 20), Proliferative Phase:**
    - Characterized by the rapid proliferation of fibroblasts and new capillary loops, producing classic **granulation tissue** (pink, soft, granular bed).
    - **Fibroplasia & Collagen Synthesis:**
      - Granulation tissue is intensely rich in active fibroblasts that synthesize Extracellular Matrix (ECM) and **ground substance**.
@@ -596,7 +593,7 @@ Legally, wounds and bodily hurt are categorized into three distinct classes:
    - *Management:* Extremely difficult. Simple surgical excision results in a **high recurrence rate (50–80%)** that is often larger than the original lesion.
    - *Treatment Protocol:* Pressure garments, intralesional injection of **Triamcinolone Acetonide with Hyalase**, silicone gel sheeting, and postoperative low-dose superficial radiotherapy.
 
-**Master Comparative Matrix: Hypertrophic Scar vs. Keloid (Box 6.5):**
+**Comparison: Hypertrophic Scar vs. Keloid (Box 6.5):**
 | Clinical Feature | Hypertrophic Scar | Keloid |
 | :--- | :--- | :--- |
 | **Genetic / Familial** | Non-familial | **Familial; genetic predisposition** |
@@ -641,7 +638,7 @@ Legally, wounds and bodily hurt are categorized into three distinct classes:
         "essay_prompt": "Describe the physical principles of electrosurgery. Differentiate between monopolar and bipolar diathermy. Discuss the hazards and safety precautions in the operating theatre.",
         "layman_explanation": "Electrosurgery uses high-frequency alternating electrical current (hundreds of thousands of cycles per second) to instantly boil cellular water and cut or cauterize tissue. Because the frequency is so high (greater than 100 kHz), it does not shock the patient's nerves or stop the heart. In monopolar diathermy, electricity flows from a tiny pencil tip (high heat density) through the whole body down to a giant sticky return pad on the thigh (low heat density, so no burn). In bipolar diathermy, electricity just jumps between the two tips of a pair of forceps, making it far safer around delicate nerves and pacemakers.",
         "diagrams": [
-            {"filename": "electrosurgery_monopolar_bipolar_hd.png", "title": "High-Resolution Schematic: Monopolar vs. Bipolar Circuits & Patient Return Electrode Safety"}
+            {"drawing": "electrosurgery"}
         ],
         "sections": {
             "principles": """
@@ -691,15 +688,12 @@ Legally, wounds and bodily hurt are categorized into three distinct classes:
         "essay_prompt": "Classify fractures of the mandible. Discuss clinical features, Coleman's sign, and principles of management. Classify maxillary fractures according to Le Fort system and discuss the significance of CSF rhinorrhea.",
         "layman_explanation": "The mandible (lower jaw) is shaped like an architectural horseshoe ring. Just like snapping a dry pretzel, if you break a rigid ring on one side, it almost always snaps on the opposite side as well! That's why a punch to the chin often fractures the opposite jaw joint (condyle). If a fracture line runs along the lower jawbone, blood pools under the tongue forming a dark, telltale blue bruise called Coleman's sign. In the midface, fractures are graded by Le Fort: Level I is just the teeth and palate coming loose (floating palate), Level II is a pyramid break including the nose, and Level III tears the entire face right off the base of the skull, ripping the membrane around the brain and causing brain fluid (CSF) to leak out of the nose like water from a tap.",
         "diagrams": [
-            {"filename": "mandible_fractures_hd.png", "title": "High-Resolution Schematic: Mandibular Fractures, Muscle Vectors & Champy's Osteosynthesis Lines"},
-            {"filename": "mandible_fractures.png", "title": "Original Lecture Sketch: Mandible Fracture Sites & Favorable/Unfavorable Lines"},
-            {"filename": "lefort_fractures_hd.png", "title": "High-Resolution Schematic: Le Fort I, II, III Midface Fracture Trajectories"},
-            {"filename": "lefort_1_diagram.png", "title": "Original Lecture Sketch: Le Fort I (Floating Palate) Fracture Line"},
-            {"filename": "lefort_2_diagram.png", "title": "Original Lecture Sketch: Le Fort II (Pyramidal) Midface Fracture Line"}
+            {"drawing": "mandible"},
+            {"drawing": "le_fort"}
         ],
         "sections": {
             "mandible_fractures": """
-**Fractures of the Mandible (15-Mark Essay Framework):**
+**Fractures of the Mandible:**
 - **Surgical Anatomy:**
   - Horseshoe-shaped ring articulating with temporal bones at TM joints.
   - *Biomechanical Axiom:* The mandible acts as a closed ring; a fracture at one site is frequently accompanied by a second fracture on the opposite side (e.g. body fracture with contralateral condylar fracture).

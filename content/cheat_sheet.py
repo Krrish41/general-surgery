@@ -7,27 +7,18 @@ High-Yield Keywords, Diagnostic Matrices, Clinical Signs & Emergency Protocols
 CHAPTERS = [
     {
         "id": "chap24",
-        "title": "Rapid Revision Master Cheat Sheet: High-Yield Keywords & Clinical Signs",
+        "title": "Cheat sheet: Keywords & Clinical Signs",
+        "address": "rapid-revision-master-cheat-sheet-high-yield-keywords-clinical-signs",
         "source": "Consolidated General Surgery Exam Compendium (Chapters 1–23)",
         "essay_prompt": "Synthesize the core clinical principles, pathognomonic physical signs, hemodynamic formulas, anatomical landmarks, and emergency algorithms across MBBS & MS General Surgery for rapid pre-exam revision.",
         "layman_explanation": "Think of this cheat sheet as your high-speed emergency medical GPS before entering the exam hall or ward rounds. Instead of reading pages of narrative prose, this brings together the exact buzzwords, pathognomonic signs, emergency drug doses, and surgical cutoffs that examiners look for when grading your paper or firing questions in the viva voce.",
         "diagrams": [
-            {
-                "filename": "neck_swellings_master_matrix_hd.png",
-                "title": "Master Infographic Comparison Matrix: All 10 Major Neck Swellings"
-            },
-            {
-                "filename": "cellulitis_erysipelas_depth.jpg",
-                "title": "Cutaneous Infection Depth: Erysipelas (Superficial Dermis) vs Cellulitis (Subcutaneous Fat)"
-            },
-            {
-                "filename": "cervical_neck_triangles.jpg",
-                "title": "Surgical Landmarks: Triangles of the Neck & Boundary Structures"
-            }
+            {"drawing": "infection_depth"},
+            {"drawing": "neck_triangles"}
         ],
         "sections": {
             "hemodynamics_and_shock_summary": """
-### 1. Shock & Resuscitation Core Formulas & Cutoffs
+### 1. Shock & Resuscitation Formulas & Cutoffs
 * **Hemodynamic Equations:**
   * Blood Pressure: BP = CO × PR (where CO is Cardiac Output, PR is Peripheral Resistance).
   * Cardiac Output: CO = SV × HR (Stroke Volume × Heart Rate).
@@ -44,7 +35,7 @@ CHAPTERS = [
   * Parkland Burn Formula: 4 mL × Weight (kg) × %TBSA burned of Ringer's Lactate in first 24 hours (half given in first 8 hours from time of burn injury, remainder over next 16 hours).
             """,
             "transfusion_reactions_matrix": """
-### 2. Blood Transfusion Quick Reference Matrix
+### 2. Blood Transfusion in Short
 | Transfusion Reaction | Onset | Etiology / Pathophysiology | Key Physical Findings | Emergency Management |
 | :--- | :--- | :--- | :--- | :--- |
 | **Acute Hemolytic (AHTR)** | Within minutes | Clerical ABO mismatch; IgM complement lysis | Flank pain, fever, hypotension, hemoglobinuria | Stop unit immediately, IV fluids, Mannitol, return unit to blood bank |
@@ -86,19 +77,19 @@ CHAPTERS = [
   * Crucial viva pearl: **Clinical infection does NOT induce natural immunity** (lethal dose is smaller than immunogenic dose; all survivors need full active tetanus toxoid immunization).
             """,
             "neck_swellings_and_triangles_summary": """
-### 5. Neck Swellings & Applied Anatomy Checklist
+### 5. Neck Swellings & Applied Anatomy
 * **Anatomical Triangles:**
   * Anterior Triangle: Bound by Anterior border of SCM, Midline of neck, Inferior border of Mandible. Subdivided into Submental, Submandibular (Digastric), Carotid, and Muscular triangles.
   * Posterior Triangle: Bound by Posterior border of SCM, Anterior border of Trapezius, Middle 1/3 of Clavicle. Subdivided by Omohyoid inferior belly into Occipital and Supraclavicular triangles.
 * **Pathognomonic Named Signs in Neck Swellings:**
   * **Thyroglossal Cyst:** Moves UP on deglutition AND on **tongue protrusion** (anchored to foramen cecum via genioglossus). Operation of choice: **Sistrunk Operation** (excision of cyst + tract + central 1-2 cm of hyoid bone body).
-  * **Carotid Body Tumor (Chemodectoma):** **Fontaine's Sign Positive** — mobile horizontally across the neck, but completely fixed vertically along the carotid artery axis.
+  * **Carotid Body Tumor (Chemodectoma):** **Fontaine's Sign Positive**, mobile horizontally across the neck, but completely fixed vertically along the carotid artery axis.
   * **Branchial Cyst:** Remnant of 2nd branchial cleft; soft cystic mass beneath anterior border of upper 1/3 SCM; FNA shows turbid fluid with **notched rectangular cholesterol crystals**.
   * **Cystic Hygroma:** Lymphangioma in lower posterior triangle; **brilliantly transilluminant** ('lights up like an electric bulb').
   * **Tuberculous Cold Abscess:** **Collar-stud abscess** traversing deep cervical fascia; never incise (leads to persistent sinus tract); manage with **Z-technique needle aspiration** through healthy skin + ATT.
             """,
             "wound_healing_scars_and_facial_trauma": """
-### 6. Wound Healing & Maxillofacial Trauma Cheat Sheet
+### 6. Wound Healing & Maxillofacial Trauma
 * **Hypertrophic Scar vs. Keloid:**
   * *Hypertrophic Scar:* Confined within original boundaries of wound; develops early (within 4 weeks); tends to regress spontaneously over 1-2 years; common across flexor joints.
   * *Keloid:* **Invades beyond original wound borders into normal surrounding dermis**; persistent, does not regress; familial predilection, common on sternum, earlobe, deltoid; contains thick, disorganized **hyalinized Type I collagen bundles**; high recurrence after simple excision; treated with intralesional Triamcinolone acetonide (steroid).
@@ -127,7 +118,7 @@ CHAPTERS = [
   3. Irregular, depressed respiration (Cheyne-Stokes breathing)
             """,
             "sterilization_sutures_and_drains": """
-### 8. Sterilization, Sutures & Surgical Drains Summary
+### 8. Sterilization, Sutures & Surgical Drains
 * **Sterilization Methods & Biological Indicators:**
   * **Autoclave (Moist Heat):** 121°C for 15 minutes at 15 psi (or 134°C for 3 minutes). Biological indicator: ***Geobacillus stearothermophilus*** spores.
   * **Ethylene Oxide (EtO):** Low temperature gas for heat-sensitive optics/electronics. Biological indicator: ***Bacillus atrophaeus*** spores.
@@ -142,8 +133,8 @@ CHAPTERS = [
   * T-Tube post-choledochotomy: Keep in place for **at least 10–14 days** to allow mature fibrous tract formation before removal.
             """,
             "thyroid_gland_master_summary": """
-### 9. Thyroid Gland & Thyroidectomy High-Yield Blueprint
-* **Thyroid Neoplasms Comparative Matrix:**
+### 9. Thyroid Gland & Thyroidectomy
+* **Thyroid Neoplasms Compared:**
   * *Papillary (PTC):* 80% of all thyroid cancers; young females; **lymphatic spread** to cervical nodes; histology shows **Orphan Annie eye nuclei**, psammoma bodies, nuclear grooves; excellent prognosis (>95% 10-yr survival).
   * *Follicular (FTC):* 15%; older patients in iodine-deficient areas; **hematogenous spread** to bones/lungs; **cannot be diagnosed on FNAC** (requires histopathology showing capsular or vascular invasion); Bethesda IV diagnostic lobectomy.
   * *Medullary (MTC):* 5%; neuroendocrine parafollicular C-cells; secretes **Calcitonin**; amyloid stroma showing **apple-green birefringence** under polarized light with Congo red; associated with **MEN 2A/2B (RET mutation)**; does not take up radioiodine.

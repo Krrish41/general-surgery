@@ -11,12 +11,12 @@ CHAPTERS = [
         "essay_prompt": "Discuss the surgical manifestations of Tuberculosis. Describe the pathology, clinical features, differential diagnosis, and management of Ileocecal Tuberculosis. Outline Pott's spine and psoas abscess.",
         "layman_explanation": "Tuberculosis is notorious for mimicking cancer. When swallowed TB bacteria reach the terminal ileum (where the small intestine meets the colon), they invade the abundant immune patches (Peyer's patches). The body fights back by throwing up a massive inflammatory wall of granulomas and fibrous scar tissue, turning the bowel wall into a rock-hard, thickened mass in the right lower abdomen. To an examining surgeon, it feels identical to colon cancer! If it forms ulcers, they run circularly around the bowel; as they heal, they strangle the bowel into tight ring strictures, blocking food transit.",
         "diagrams": [
-            {"filename": "abdominal_tb_pathology_hd.png", "title": "High-Resolution Schematic: Abdominal Tuberculosis (Ulcerative vs Hyperplastic Ileo-cecal TB & Classic Radiology)"}
+            {"drawing": "abdominal_tb"}
         ],
         "sections": {
             "pathogenesis_and_types": """
 **Surgical Manifestations & Primary Complex:**
-- Causative agent: *Mycobacterium tuberculosis* (Koch's bacillus) — acid-fast, obligate aerobe.
+- Causative agent: *Mycobacterium tuberculosis* (Koch's bacillus): acid-fast, obligate aerobe.
 - **Ghon's Complex (Primary Complex):**
   - Subpleural focal lung lesion (Ghon focus) + Tuberculous lymphangitis + Enlarged draining hilar lymph nodes.
 - **Abdominal Tuberculosis Pathways:**
@@ -26,7 +26,7 @@ CHAPTERS = [
   4. Contiguous spread from infected fallopian tubes or retroperitoneal lymph nodes.
             """,
             "ileocecal_tb": """
-**Ileocecal Tuberculosis (15-Mark Framework):**
+**Ileocecal Tuberculosis:**
 - **Predilection for Ileocecal Region:**
   - High density of lymphoid follicles (Peyer's patches).
   - Physiological stasis of intestinal contents at the ileocecal valve allows prolonged contact between bacilli and mucosa.
@@ -85,14 +85,14 @@ CHAPTERS = [
         "title": "Actinomycosis, Vincent's Angina & Cancrum Oris (Noma)",
         "source": "RSN Notes (Pages 65–72)",
         "essay_prompt": "Describe the clinical varieties, characteristic macroscopic findings, and management of Actinomycosis. Discuss the etiology, clinical course, and treatment of Cancrum Oris (Noma).",
-        "layman_explanation": "Actinomycosis is a bacterial infection masquerading as a fungus. The bacteria normally live quietly in human dental plaque. When teeth are pulled or the jaw is injured, the bacteria invade the deeper tissues, forming a woody, rock-hard swelling in the face and jaw. The infection ignores natural anatomical boundaries, boring straight through muscle and skin to form multiple weeping tunnels (sinuses). The telltale clue is visible to the naked eye: the discharge contains tiny, bright yellow grains that look exactly like sulfur granules—these are actually dense clumps of bacterial filaments glued together with calcium. Cancrum Oris (Noma), on the other hand, is a devastating gangrene seen in starving children with measles, where oral bacteria literally devour the cheek and jaw overnight.",
+        "layman_explanation": "Actinomycosis is a bacterial infection masquerading as a fungus. The bacteria normally live quietly in human dental plaque. When teeth are pulled or the jaw is injured, the bacteria invade the deeper tissues, forming a woody, rock-hard swelling in the face and jaw. The infection ignores natural anatomical boundaries, boring straight through muscle and skin to form multiple weeping tunnels (sinuses). The telltale clue is visible to the naked eye: the discharge contains tiny, bright yellow grains that look exactly like sulfur granules; these are actually dense clumps of bacterial filaments glued together with calcium. Cancrum Oris (Noma), on the other hand, is a devastating gangrene seen in starving children with measles, where oral bacteria literally devour the cheek and jaw overnight.",
         "diagrams": [
-            {"filename": "actinomycosis_granules_hd.png", "title": "High-Resolution Schematic: Cervicofacial Actinomycosis ('Lumpy Jaw' Wooden Induration & Sulfur Granules)"}
+            {"drawing": "actinomycosis"}
         ],
         "sections": {
             "actinomycosis": """
-**Actinomycosis (Comprehensive Guide):**
-- **Etiology:** *Actinomyces israelii* — Gram-positive, branching, non-acid-fast, filamentous anaerobic bacterium (historically misclassified as a fungus due to mycelial morphology). Normal commensal of human oral cavity, tonsillar crypts, and gastrointestinal tract.
+**Actinomycosis:**
+- **Etiology:** *Actinomyces israelii*: Gram-positive, branching, non-acid-fast, filamentous anaerobic bacterium (historically misclassified as a fungus due to mycelial morphology). Normal commensal of human oral cavity, tonsillar crypts, and gastrointestinal tract.
 - **Pathogenesis:** Breaches mucosa following dental extraction, trauma, or appendicitis. Characterized by **disregard for tissue planes** (burrows directly through fascial barriers).
 - **Clinical Varieties:**
   1. **Cervicofacial ('Lumpy Jaw', 50–60%):** Follows tooth extraction or mandibular trauma. Presents as an indurated, board-like, **woody-hard swelling** at the angle of the jaw/submandibular region. Overlying skin turns dusky violaceous; breaks down into **multiple chronic discharging sinuses**.
@@ -142,7 +142,7 @@ CHAPTERS = [
         "essay_prompt": "Describe the anatomical basis, clinical presentation, trigger factors, medical therapy, and surgical options (including Jannetta procedure) for Trigeminal Neuralgia.",
         "layman_explanation": "Trigeminal neuralgia is nicknamed the 'suicide disease' because of its unbearable, agonizing intensity. The fifth cranial nerve carries sensation from the face to the brain. In most patients, an aberrant looping brain artery (the Superior Cerebellar Artery) pulses directly against the bare root of this nerve, wearing away its myelin insulation like a frayed electrical wire. As a result, normal gentle sensations (like a cold breeze, washing the face, or chewing food) short-circuit directly into excruciating, 10,000-volt electric shocks shooting through the cheek or jaw. The Jannetta operation fixes this mechanically: a neurosurgeon opens the back of the skull and places a tiny soft Teflon cushion between the pulsing artery and the nerve root.",
         "diagrams": [
-            {"filename": "trigeminal_neuralgia_jannetta_hd.png", "title": "High-Resolution Schematic: Trigeminal Nerve (CN V) Dermatomes & Jannetta Microvascular Decompression"}
+            {"drawing": "trigeminal"}
         ],
         "sections": {
             "anatomy_and_etiology": """
@@ -152,12 +152,12 @@ CHAPTERS = [
   - V₂ (Maxillary): Cheek, upper lip, upper teeth, maxillary sinus.
   - V₃ (Mandibular): Lower jaw, lower lip, chin, lower teeth, anterior 2/3 tongue sensation.
 - **Etiology:**
-  - *Primary (Classical, >95%):* Microvascular compression of the trigeminal root entry zone (REZ) in the prepontine cistern by an aberrant, tortuous arterial loop—most commonly the **Superior Cerebellar Artery (SCA)**, rarely the Anterior Inferior Cerebellar Artery (AICA) or petrosal vein.
+  - *Primary (Classical, >95%):* Microvascular compression of the trigeminal root entry zone (REZ) in the prepontine cistern by an aberrant, tortuous arterial loop, most commonly the **Superior Cerebellar Artery (SCA)**, rarely the Anterior Inferior Cerebellar Artery (AICA) or petrosal vein.
   - Pulsatile arterial friction causes focal mechanical demyelination of sensory axons, generating ectopic action potentials and ephaptic cross-talk ('short-circuiting') between light touch Aβ fibers and pain Aδ/C fibers.
   - *Secondary (<5%):* Multiple sclerosis plaque, cerebellopontine angle tumor (acoustic neuroma, meningioma).
             """,
             "clinical_features": """
-**Clinical Presentation & Hallmark Signs:**
+**Clinical Presentation & Signs:**
 - **Demographics:** More common in women (60%), typical onset >50 years.
 - **Pain Characteristics:**
   - Paroxysms of excruciating, lancinating, sharp, stabbing, electric shock-like pain.
@@ -172,7 +172,7 @@ CHAPTERS = [
   - Patients frequently present with unwashed face or unshaven stubble on the affected side because they are terrified of triggering an attack.
             """,
             "medical_and_surgical_treatment": """
-**Comprehensive Management:**
+**Management:**
 1. **Medical Pharmacotherapy (First-Line):**
    - **CARBAMAZEPINE (Tegretol):** Drug of choice. Voltage-gated sodium channel blocker. Initial dose 100–200 mg BID, titrated to 800–1200 mg/day. Provides dramatic pain relief in >80%. Requires monitoring for leukopenia, hyponatremia (SIADH), hepatotoxicity, and Stevens-Johnson syndrome.
    - *Second-Line Agents:* Oxcarbazepine, Baclofen, Gabapentin, Pregabalin, Lamotrigine.
@@ -207,12 +207,11 @@ CHAPTERS = [
         "essay_prompt": "Describe the anatomy of the scalp and the 'danger area'. Differentiate clinically and radiologically between Extradural and Subdural Hematoma. Discuss the pathophysiology of raised intracranial pressure, Cushing's triad, and the Glasgow Coma Scale.",
         "layman_explanation": "The scalp is an acronym of five layers: Skin, Connective tissue, Aponeurosis, Loose tissue, and Pericranium. The loose tissue layer is the 'danger area' because blood and pus can spread freely across the skull and drain via emissary veins directly into the brain's internal venous sinuses! Inside the skull, bleeding can happen in two main spaces: an Extradural Hematoma (EDH) is a burst artery (Middle Meningeal Artery) from a cracked temple bone; it forms a lens-shaped clot that causes a 'lucid interval' where the patient wakes up, feels fine, talks, and then suddenly collapses into a fatal coma as the clot expands. A Subdural Hematoma (SDH) is a torn vein, forming a crescent-shaped clot across the brain surface.",
         "diagrams": [
-            {"filename": "head_injury_diagram_hd.png", "title": "High-Resolution Comparative Neurotrauma: Epidural (Biconvex) vs Subdural (Crescentic) Hematoma"},
-            {"filename": "head_injury_diagram.png", "title": "Original Lecture Sketch: Intracranial Hemorrhages (Biconvex EDH vs Crescentic SDH)"}
+            {"drawing": "head_injury"}
         ],
         "sections": {
             "scalp_anatomy": """
-**Anatomy of the Scalp & the 'Danger Area':**
+**Anatomy of the Scalp and Its Danger Area:**
 - Acronym **S-C-A-L-P**:
   1. **S** - *Skin:* Thick, hair-bearing, rich in sebaceous glands.
   2. **C** - *Connective Tissue:* Dense, fibrous subcutaneous layer containing major arteries and veins anchored tightly within fibrous septa. Cut vessels cannot retract or contract → **scalp lacerations bleed profusely**.
@@ -224,7 +223,7 @@ CHAPTERS = [
   5. **P** - *Pericranium:* Periosteum of skull bones. Subpericranial hematomas (Cephalhematoma) are limited strictly by cranial sutures.
             """,
             "edh_vs_sdh": """
-**Comprehensive Comparative Framework: Extradural vs. Subdural Hematoma:**
+**Comparison: Extradural vs. Subdural Hematoma:**
 | Clinical & Radiological Feature | Extradural Hematoma (EDH) | Subdural Hematoma (SDH) |
 | :--- | :--- | :--- |
 | **Vascular Source of Bleeding** | **Middle Meningeal Artery (MMA)** (85%) or vein | **Bridging Cortical Veins** traversing subdural space |
@@ -286,13 +285,13 @@ CHAPTERS = [
         "title": "Sterilization, Disinfection & Asepsis in Surgery",
         "source": "RSN Notes (Pages 86–100)",
         "essay_prompt": "Define sterilization, disinfection, and antisepsis. Detail the principles, cycles, and biological indicators of Autoclaving. Discuss chemical sterilants (Glutaraldehyde and ETO) and surgical skin antiseptics.",
-        "layman_explanation": "Sterilization means absolute microbial annihilation—killing every single living bacteria, virus, fungus, and armored bacterial spore. Disinfection kills most disease-causing germs on instruments, but hardy spores may survive. Antisepsis is applying mild chemicals to living human skin without burning the tissue. The king of surgical sterilization is the autoclave: water is boiled under immense pressure like a giant pressure cooker. Because of the pressure, steam can heat up way beyond boiling to 121°C or 134°C, driving superheated moist heat right through fabrics and instruments to burst and cook bacterial spores within minutes.",
+        "layman_explanation": "Sterilization means absolute microbial annihilation: killing every single living bacteria, virus, fungus, and armored bacterial spore. Disinfection kills most disease-causing germs on instruments, but hardy spores may survive. Antisepsis is applying mild chemicals to living human skin without burning the tissue. The king of surgical sterilization is the autoclave: water is boiled under immense pressure like a giant pressure cooker. Because of the pressure, steam can heat up way beyond boiling to 121°C or 134°C, driving superheated moist heat right through fabrics and instruments to burst and cook bacterial spores within minutes.",
         "diagrams": [
-            {"filename": "sterilization_spaulding_hd.png", "title": "High-Resolution Schematic: Spaulding Classification of Medical Devices & Autoclave Sterilization Cycle"}
+            {"drawing": "spaulding"}
         ],
         "sections": {
             "definitions": """
-**Core Terminology:**
+**Terms:**
 - **Sterilization:** The absolute physical or chemical destruction of all forms of microbial life, including vegetative bacteria, mycobacteria, fungi, viruses, and **bacterial endospores**.
 - **Disinfection:** Thermal or chemical destruction of most pathogenic vegetative microorganisms on inanimate surfaces; bacterial spores often survive.
 - **Antisepsis:** The destruction or inhibition of microorganisms on **living human tissue** (skin, mucous membranes) using chemical antimicrobial agents.
@@ -352,9 +351,9 @@ CHAPTERS = [
         "title": "Sutures & Surgical Needles",
         "source": "RSN Notes (Pages 101–105)",
         "essay_prompt": "Classify suture materials. Compare absorbable versus non-absorbable and monofilament versus braided sutures. Discuss surgical needle types and outline the timetable for suture removal by anatomical site.",
-        "layman_explanation": "Sutures are the threads surgeons use to hold living tissues together while the body heals itself. They come in two major types: absorbable sutures (like Vicryl or PDS), which dissolve on their own as the body's enzymes break them down, and permanent non-absorbable sutures (like Prolene or Nylon), which remain forever or must be removed. Monofilament thread is a single smooth wire-like strand—it slides through tissue without dragging and bacteria can't hide in it, but it's slippery and wants to untie itself. Braided suture is like a woven rope—it ties magnificent, rock-solid knots, but its fibers can act like a wick that drinks fluids and harbors bacteria.",
+        "layman_explanation": "Sutures are the threads surgeons use to hold living tissues together while the body heals itself. They come in two major types: absorbable sutures (like Vicryl or PDS), which dissolve on their own as the body's enzymes break them down, and permanent non-absorbable sutures (like Prolene or Nylon), which remain forever or must be removed. Monofilament thread is a single smooth wire-like strand; it slides through tissue without dragging and bacteria can't hide in it, but it's slippery and wants to untie itself. Braided suture is like a woven rope; it ties magnificent, rock-solid knots, but its fibers can act like a wick that drinks fluids and harbors bacteria.",
         "diagrams": [
-            {"filename": "suture_materials_needles_hd.png", "title": "High-Resolution Schematic: Suture Materials Classification (Absorbable vs Non-Absorbable) & Needle Point Anatomy"}
+            {"drawing": "sutures"}
         ],
         "sections": {
             "suture_classification": """
@@ -417,7 +416,7 @@ CHAPTERS = [
         "essay_prompt": "Classify surgical drains into open and closed systems. Discuss the surgical indications, merits, hazards, and management of closed suction drains and Kehr's T-tube.",
         "layman_explanation": "A surgical drain is an artificial exhaust pipe placed inside a wound to prevent blood, lymph, or pus from pooling in dead space after surgery. A popular surgical proverb states: 'When in doubt, put in a drain.' However, drains are a double-edged sword: while they let fluids out, they can also act as an open highway for bacteria from the outside air to crawl backwards into the body! Closed suction drains solve this by using an airtight plastic squeeze bulb that maintains a continuous vacuum, pulling fluids out without ever letting outside air or germs inside.",
         "diagrams": [
-            {"filename": "surgical_drains_types_hd.png", "title": "High-Resolution Schematic: Surgical Drains: Closed Active Suction vs Open Passive Gravity Drains"}
+            {"drawing": "drains"}
         ],
         "sections": {
             "principles_and_classification": """

@@ -12,10 +12,8 @@ CHAPTERS = [
         "essay_prompt": "Define Shock. Classify shock and explain the metabolic effects of hypotension and splanchnic vasoconstriction. Discuss Central Venous Pressure (CVP) monitoring, principles of postoperative fluid therapy, crystalloids versus colloids, and management of metabolic acidosis using the base deficit formula.",
         "layman_explanation": "Imagine the human body as a multi-story building where every room (organ) needs water from pipes (blood vessels). The heart is the central pump, and blood pressure is the pressure in the pipes. In shock, either the pump fails, the water leaks out through a rupture (bleeding), or all the pipes suddenly dilate and become twice as wide, causing the pressure to crash to near zero. When water stops reaching the cells, they suffocate without oxygen. Unable to 'burn' fuel with oxygen, they switch to an emergency 'dirty backup generator' that produces lactic acid. This acid poisons the cells, eventually bursting their membranes unless blood flow and pressure are quickly restored.",
         "diagrams": [
-            {"filename": "shock_cardiac_circuit_hd.png", "title": "High-Resolution Schematic: Preload, Afterload, SVR & Starling Compliance Curve"},
-            {"filename": "shock_cardiac_circuit.png", "title": "Original Lecture Sketch: Cardiac Circuit Dynamics & Hemodynamic Pressures"},
-            {"filename": "shock_cellular_metabolism_hd.png", "title": "High-Resolution Schematic: Aerobic vs. Anaerobic Glycolysis & Na+/K+ Pump Failure"},
-            {"filename": "shock_cellular_metabolism.png", "title": "Original Lecture Sketch: Cellular Hypoxia & Lactic Acid Pathway"}
+            {"drawing": "shock_circuit"},
+            {"drawing": "shock_cells"}
         ],
         "sections": {
             "definition_and_hemodynamics": """
@@ -185,9 +183,9 @@ Shock is defined as an acute, life-threatening state of generalized systemic hyp
         "title": "Hemorrhage, Blood Transfusion & Bleeding Disorders",
         "source": "RSN Notes (Pages 7–13) & Surgical Textbook Monograph (Chapter 8, Pages 59–66)",
         "essay_prompt": "Classify hemorrhage by source, vessel, time, volume, and speed. Discuss methods of surgical hemostasis, blood component therapy, complications of blood transfusion, and preoperative evaluation of bleeding disorders.",
-        "layman_explanation": "When blood is lost, it's not just red liquid that goes missing—you lose oxygen carriers (red cells), blood-clotting cement (platelets), and chemical glue (clotting factors). Giving someone huge volumes of cold stored blood from a blood bank is like pouring cold tap water into a heated, finely tuned biological engine: the donor blood contains citrate preservative that sops up the patient's calcium (causing spasms and heart weakness), it contains excess potassium from old burst red cells, and it lacks warmth. Without strict balancing, the patient enters a downward spiral where their blood becomes too cold and too thin to clot.",
+        "layman_explanation": "When blood is lost, it's not just red liquid that goes missing; you lose oxygen carriers (red cells), blood-clotting cement (platelets), and chemical glue (clotting factors). Giving someone huge volumes of cold stored blood from a blood bank is like pouring cold tap water into a heated, finely tuned biological engine: the donor blood contains citrate preservative that sops up the patient's calcium (causing spasms and heart weakness), it contains excess potassium from old burst red cells, and it lacks warmth. Without strict balancing, the patient enters a downward spiral where their blood becomes too cold and too thin to clot.",
         "diagrams": [
-            {"filename": "hemorrhage_mtp_protocol_hd.png", "title": "High-Resolution Schematic: ATLS Hemorrhagic Shock Classes I–IV & 1:1:1 Massive Transfusion Protocol"}
+            {"drawing": "hemorrhage_classes"}
         ],
         "sections": {
             "classification_of_hemorrhage": """
@@ -324,10 +322,7 @@ Shock is defined as an acute, life-threatening state of generalized systemic hyp
         "essay_prompt": "Describe the host defenses and classifications of surgical infections. Detail the etiopathogenesis, clinical features, and management of Carbuncle, Cellulitis vs. Erysipelas, Ludwig's Angina, and Cancrum Oris (Noma).",
         "layman_explanation": "A boil is an infection of a single hair follicle. But in people with diabetes, whose immune system is sluggish, the bacteria burrow deep into the tough, fibrous honeycomb fat of the neck or back. The infection spreads sideways under the skin and melts multiple hair follicles simultaneously, turning the fat into dead sludge. Because the skin on the back of the neck is thick and tough, the pus can't pop out easily; instead, it punches through dozens of tiny hair pores like a perforated shower head or a sieve. That extensive, painful, multi-headed monster is a carbuncle.",
         "diagrams": [
-            {
-                "filename": "cellulitis_erysipelas_depth.jpg",
-                "title": "Depth of Cutaneous Infection: Erysipelas (Superficial Dermal Lymphatics) vs Cellulitis (Subcutaneous Fat & Deep Fascia)"
-            }
+            {"drawing": "infection_depth"}
         ],
         "sections": {
             "host_defenses_and_definitions": """
@@ -467,7 +462,7 @@ Shock is defined as an acute, life-threatening state of generalized systemic hyp
         "essay_prompt": "Describe the pathology of an acute pyogenic abscess and the progression of an undrained collection. Discuss differential diagnoses, principles of drainage, and detail Hilton's method of incision and drainage with its anatomical rationale.",
         "layman_explanation": "Imagine an abscess as a balloon of bacteria and pus buried deep inside a patient's neck or groin, surrounded by dangerous electrical wires (nerves) and high-pressure fuel lines (arteries). If a surgeon just plunges a sharp scalpel into that danger zone, they risk severing a major nerve or cutting open an artery. Instead, Hilton invented a brilliant technique: you cut only through the tough skin. Then, you put down the blade and use a smooth, blunt instrument (forceps) to gently push between the nerves and vessels into the pus pocket. Once inside, you open the forceps wide to stretch the opening and pull it out open. That way, nothing sharp ever touches the vital structures.",
         "diagrams": [
-            {"filename": "hiltons_method_abscess_hd.png", "title": "High-Resolution Surgical Schematic: Hilton's Method of Incision and Drainage Step-by-Step"}
+            {"drawing": "hilton"}
         ],
         "sections": {
             "pathology_of_abscess": """
@@ -536,7 +531,7 @@ Shock is defined as an acute, life-threatening state of generalized systemic hyp
         "essay_prompt": "Classify surgical wounds according to the CDC and textbook systems with infection rates. Discuss the criteria for Surgical Site Infections (SSI), exogenous and endogenous sources of contamination, and the evidence-based SSI prevention bundle.",
         "layman_explanation": "Every surgical operation is an intentional break in the skin's protective armor. When a surgeon operates on a sterile knee joint, it's a 'clean' operation where virtually no germs should enter. But if a surgeon opens the bowel to remove a tumor, billions of gut bacteria are unavoidably exposed, making it 'clean-contaminated'. The CDC classifies every surgical incision into four hazard zones so the surgical team knows exactly when antibiotics must be administered to prevent postoperative infection.",
         "diagrams": [
-            {"filename": "ssi_cdc_classification_hd.png", "title": "High-Resolution Schematic: CDC Surgical Site Infection (SSI) Classification & Wound Contamination Classes"}
+            {"drawing": "ssi_depth"}
         ],
         "sections": {
             "wound_classification_table": """
@@ -599,9 +594,9 @@ Infection occurring within **30 days** of an operative procedure (or within **90
         "title": "Gas Gangrene & Tetanus",
         "source": "RSN Notes (Pages 28–30) & Surgical Textbook Monograph (Chapter 4, Pages 30–32 & Chapter 18, Pages 215–217)",
         "essay_prompt": "Describe the etiology, pathophysiology, clinical features, and management of Gas Gangrene (Clostridial Myonecrosis) and differential diagnosis of surgical emphysema. Discuss the mechanism of action, clinical stages, differential diagnosis, and management of Tetanus.",
-        "layman_explanation": "Clostridial bacteria are anaerobic soil spores—they hate oxygen. When a bullet, farm machinery, or crush injury forces dirt deep into bruised muscle where blood flow is choked off, these dormant spores wake up. In the suffocated muscle, they multiply with astonishing speed, releasing deadly toxins that dissolve muscle tissue and ferment sugars, producing stinking gas. The muscle literally rots while the patient is alive, turning from red steak into gray boiled meat. In tetanus, the related bacteria don't dissolve the muscle; instead, they send a neurotoxin upstream into the spinal cord that cuts the 'brakes' on muscle signals, causing uncontrollable, bone-breaking muscle spasms and locking the jaw shut in a painful, grinning grimace.",
+        "layman_explanation": "Clostridial bacteria are anaerobic soil spores; they hate oxygen. When a bullet, farm machinery, or crush injury forces dirt deep into bruised muscle where blood flow is choked off, these dormant spores wake up. In the suffocated muscle, they multiply with astonishing speed, releasing deadly toxins that dissolve muscle tissue and ferment sugars, producing stinking gas. The muscle literally rots while the patient is alive, turning from red steak into gray boiled meat. In tetanus, the related bacteria don't dissolve the muscle; instead, they send a neurotoxin upstream into the spinal cord that cuts the 'brakes' on muscle signals, causing uncontrollable, bone-breaking muscle spasms and locking the jaw shut in a painful, grinning grimace.",
         "diagrams": [
-            {"filename": "gas_gangrene_tetanus_hd.png", "title": "High-Resolution Pathology Schematic: Gas Gangrene (Alpha-Toxin Myonecrosis) vs. Tetanus (Tetanospasmin Disinhibition)"}
+            {"drawing": "clostridia"}
         ],
         "sections": {
             "gas_gangrene": """
@@ -639,7 +634,7 @@ Infection occurring within **30 days** of an operative procedure (or within **90
             """,
             "tetanus": """
 **Tetanus (Lockjaw):**
-- **Etiology:** *Clostridium tetani* — Gram-positive, obligate anaerobic bacillus with terminal round spores producing a characteristic **"drumstick" appearance**.
+- **Etiology:** *Clostridium tetani*: Gram-positive, obligate anaerobic bacillus with terminal round spores producing a characteristic **"drumstick" appearance**.
 - **Pathogenesis:**
   - Produces two toxins: *Tetanolysin* (local tissue hemolysin) and **Tetanospasmin** (potent neurotoxin).
   - Tetanospasmin enters motor nerve terminals and ascends via **retrograde intra-axonal transport** to spinal cord anterior horn cells and brainstem motor nuclei.

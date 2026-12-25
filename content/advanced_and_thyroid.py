@@ -11,8 +11,7 @@ CHAPTERS = [
         "essay_prompt": "Explain the physical principles and tissue interactions of surgical lasers. Describe the four unique properties of laser light. Classify common surgical lasers and detail their applications and safety protocols.",
         "layman_explanation": "LASER stands for 'Light Amplification by Stimulated Emission of Radiation'. Regular light from a lightbulb is like a chaotic crowd: it has all different colors (wavelengths), waves out in all directions, and scatters everywhere. Laser light is like a disciplined marching army: every single light wave is the exact same color (monochromatic), marching in perfect step and phase (coherent), traveling in a razor-sharp parallel beam (collimated) that never spreads out. In surgery, this hyper-concentrated light energy can be tuned to vaporize tissue like a scalpel, vaporize kidney stones into dust (Holmium), or zap bleeding blood vessels without touching surrounding organs.",
         "diagrams": [
-            {"filename": "laser_cavity_diagram_hd.png", "title": "High-Resolution Schematic: Laser Optical Resonant Cavity & Clinical Wavelength Tissue Penetration"},
-            {"filename": "laser_cavity_diagram.png", "title": "Original Lecture Sketch: Laser Resonant Optical Cavity & Stimulated Emission Physics"}
+            {"drawing": "laser"}
         ],
         "sections": {
             "physics_and_properties": """
@@ -53,7 +52,7 @@ CHAPTERS = [
    - Compact semiconductor devices used for endovenous laser ablation of varicose veins (EVLT) and dental surgery.
             """,
             "safety_in_ot": """
-**Operating Theatre Laser Safety Protocols:**
+**Laser Safety in the Operating Theatre:**
 1. **Eye Protection:** The most vulnerable organ. Everyone in the OT must wear **wavelength-specific optical protective goggles** matching the optical density of the laser in use.
 2. **Non-Reflective Matte Instruments:** Surgical instruments must have an ebonized (black) matte finish to avoid specular reflection of stray laser beams.
 3. **Airway Fire Prevention:** When performing airway/laryngeal surgery with CO₂ laser, use special **metal laser-safe endotracheal tubes**; cuff filled with saline tinted with methylene blue (indicates cuff puncture immediately); FiO₂ kept <30% to prevent ignition.
@@ -76,7 +75,7 @@ CHAPTERS = [
         "essay_prompt": "Explain the biological mechanisms of cryodestruction. Discuss the freezing agents, clinical indications, advantages, and limitations of cryosurgery.",
         "layman_explanation": "Cryosurgery is the art of using sub-zero freezing temperatures to destroy unwanted tumors and lesions without cutting them out with a knife. When living cells are exposed to temperatures far below freezing (like -196°C using liquid nitrogen), water inside the cell freezes into razor-sharp ice crystals that shred the cell membranes. At the same time, the tiny capillaries supplying blood to the tumor freeze and clot, cutting off all blood supply. The frozen tumor dies, turns into a crust, and sloughs off cleanly over a couple of weeks, leaving minimal scarring.",
         "diagrams": [
-            {"filename": "cryosurgery_ice_ball_hd.png", "title": "High-Resolution Schematic: Cryosurgery Joule-Thomson Effect, Ice-Ball Isotherm Gradient & Lethal Freeze Zone"}
+            {"drawing": "cryosurgery"}
         ],
         "sections": {
             "mechanism_of_tissue_destruction": """
@@ -132,7 +131,7 @@ CHAPTERS = [
         "essay_prompt": "Describe the ASA Physical Status Classification. Discuss the Mallampati airway scoring, Sellick's maneuver, and airway management devices. Detail local anesthetics, dosages, and the critical danger of adrenaline in end-arteries.",
         "layman_explanation": "Before any operation, an anesthesiologist must grade how fit the patient is (ASA score 1 to 6) and look inside their mouth to predict whether putting in a breathing tube will be easy or nearly impossible (Mallampati score). When putting an emergency patient to sleep whose stomach is full of food, the assistant presses down hard on the Adam's apple cartilage (Sellick's maneuver); this pinches the esophagus closed against the backbone, preventing vomit from splashing into the lungs. Local numbing medicine (Lignocaine) is often mixed with adrenaline to make blood vessels clamp shut so bleeding stops and the numbing lasts longer. But there is a life-or-death surgical rule: NEVER inject adrenaline into fingers, toes, the tip of the nose, or the penis! Those structures have only one single set of end-arteries; if adrenaline clamps them shut, the tissue suffocates and turns into black gangrene.",
         "diagrams": [
-            {"filename": "mallampati_airway_hd.png", "title": "High-Resolution Schematic: Mallampati Oropharyngeal Airway Classification (Classes I–IV) & LEMON Score"}
+            {"drawing": "mallampati"}
         ],
         "sections": {
             "preop_evaluation_and_asa": """
@@ -167,14 +166,14 @@ CHAPTERS = [
   - *Surgical Airways:* Emergency Cricothyroidotomy, Tracheostomy.
             """,
             "local_anesthesia_and_adrenaline_rule": """
-**Local Anesthetics & the Adrenaline Golden Rule:**
+**Local Anesthetics & Where Not to Use Adrenaline:**
 - **Lignocaine (Xylocaine):**
   - Amide local anesthetic; blocks voltage-gated sodium channels on sensory axons.
   - **Maximum Safe Dose:**
     - *Plain Lignocaine:* **3–4 mg/kg** (approx 200–300 mg in a 70 kg adult).
     - *Lignocaine with Adrenaline (1:200,000):* **7 mg/kg** (approx 500 mg).
   - *Benefits of Adrenaline Combination:* Induces intense vasoconstriction → reduces surgical bleeding, slows systemic absorption of lignocaine, reduces peak plasma toxicity, and doubles the duration of local anesthesia (2–4 hours).
-- **THE ABSOLUTE SURGICAL RULE — CONTRAINDICATION OF ADRENALINE:**
+- **THE ABSOLUTE SURGICAL RULE, CONTRAINDICATION OF ADRENALINE:**
   - **NEVER, UNDER ANY CIRCUMSTANCES, USE ADRENALINE IN END-ARTERY TERMINAL ZONES:**
     1. **Fingers & Toes (Digits)**
     2. **Tip of the Nose**
@@ -202,7 +201,7 @@ CHAPTERS = [
         "essay_prompt": "Classify tissue grafts and skin grafts. Describe the biological phases of skin graft take. Compare Split-Thickness versus Full-Thickness skin grafts and differentiate grafts from flaps.",
         "layman_explanation": "A graft is a living tissue segment that is completely severed from its original blood supply and moved to a new recipient bed; to survive, it must rapidly establish a brand-new blood supply from the raw wound bed. In contrast, a flap is moved with its own built-in arterial lifeline (blood supply) kept intact. Skin grafts take in three miraculous biological stages: for the first 48 hours, the graft has no blood vessels, so it literally 'drinks' nutrient juice seeping from the wound like a sponge (serum imbibition). Then, microscopic blood vessels from the bed and graft bump into each other and kiss end-to-end (inosculation). Finally, permanent new vessels sprout into the graft, anchoring it forever.",
         "diagrams": [
-            {"filename": "grafts_flaps_reconstructive_ladder_hd.png", "title": "High-Resolution Schematic: Skin Grafts (STSG vs FTSG) Micro-Anatomy & Reconstructive Ladder"}
+            {"drawing": "grafts"}
         ],
         "sections": {
             "graft_classification": """
@@ -266,14 +265,13 @@ CHAPTERS = [
     },
     {
         "id": "chap23",
-        "title": "Thyroid Gland: Comprehensive Master Chapter",
+        "title": "Thyroid Gland",
+        "address": "thyroid-gland-comprehensive-master-chapter",
         "source": "TGN Notes (Pages 1–35) & RSN Notes (Pages 31–32)",
         "essay_prompt": "Provide a complete surgical monograph on the Thyroid Gland. Detail surgical anatomy, arterial supply and nerve relations (STA vs EBSLN, ITA vs RLN), clinical examination methods (Pizzillo & Lahey), investigations (Bethesda system), classification of Goitre, Solitary Thyroid Nodule evaluation, Thyroid Cancers, Thyroidectomy surgical steps, and postoperative complications with emergency management.",
         "layman_explanation": "The thyroid gland is a butterfly-shaped metabolic powerhouse sitting at the front of your windpipe. It is unique in the human body because it is the only endocrine gland that manufactures and stores months of hormone in reserve within tiny microscopic fluid pools (colloid follicles). In surgery, the thyroid is famous for two deadly nerve relationships: the artery going into the top of the gland (Superior Thyroid Artery) runs right next to the nerve that lets you hit high-pitched singing notes (External Laryngeal Nerve); to avoid ruining the voice, this artery must be tied right against the gland. Meanwhile, the artery going to the bottom of the gland (Inferior Thyroid Artery) crosses the nerve that controls normal speaking and breathing (Recurrent Laryngeal Nerve); to save this crucial nerve, the surgeon must tie the artery far away from the gland. If a patient bleeds inside the neck after surgery, the trapped blood acts like a vice squeezing the windpipe, requiring the surgeon to immediately rip open the neck stitches at the bedside to save their life.",
         "diagrams": [
-            {"filename": "thyroid_vessels_nerves_hd.png", "title": "High-Resolution Surgical Anatomy: Superior & Inferior Thyroid Vessels with Safe Ligation Planes for RLN & EBSLN"},
-            {"filename": "thyroid_butterfly.png", "title": "Original Lecture Sketch: Thyroid Butterfly Anatomy, Fascial Capsules & Cross-Section"},
-            {"filename": "thyroid_vessels_nerves.png", "title": "Original Lecture Sketch: Thyroid Arterial Supply & Vital Nerve Relationships (STA & ITA Rules)"}
+            {"drawing": "thyroid"}
         ],
         "sections": {
             "embryology_and_surgical_anatomy": """
@@ -291,7 +289,7 @@ CHAPTERS = [
   - *Pathognomonic Clinical Sign:* Because the gland is anchored to the larynx via Berry's ligament, **ALL THYROID SWELLINGS MOVE UPWARD WITH DEGLUTITION** on clinical examination.
             """,
             "arterial_supply_and_nerve_rules": """
-**Blood Supply & Vital Nerve Relationships (The Two Golden Surgical Rules):**
+**Blood Supply & Nerve Relationships: Two Rules of Thyroid Surgery:**
 1. **Superior Thyroid Artery (STA) & External Branch of Superior Laryngeal Nerve (EBSLN):**
    - *Artery:* Arises as the first anterior branch of the **External Carotid Artery (ECA)**. Descends to the superior pole of the thyroid lobe.
    - *Nerve Relation:* High in the neck, the EBSLN (supplying the cricothyroid muscle, the 'singer's nerve') runs in close proximity to the STA. As they approach the thyroid superior pole, the nerve diverges medially away from the artery toward the cricothyroid muscle.
@@ -347,7 +345,7 @@ CHAPTERS = [
      - **Taller-than-wide shape** (AP diameter > transverse diameter).
      - Absence of a peripheral hypoechoic halo.
      - Chaotic internal / central intranodal vascularity on color Doppler.
-3. **Fine Needle Aspiration Cytology (FNAC) — THE BETHESDA SYSTEM (I to VI):**
+3. **Fine Needle Aspiration Cytology (FNAC), THE BETHESDA SYSTEM (I to VI):**
    - Single most important, accurate diagnostic test for solitary thyroid nodules.
    | Bethesda Category | Diagnostic Description | Risk of Malignancy | Standard Surgical Management |
    | :--- | :--- | :--- | :--- |
@@ -394,7 +392,7 @@ CHAPTERS = [
          - **Cardiac signs predominate:** Atrial fibrillation, tachycardia, palpitations, high-output congestive heart failure.
             """,
             "solitary_thyroid_nodule": """
-**Solitary Thyroid Nodule (STN) Evaluation Algorithm:**
+**Solitary Thyroid Nodule (STN): How to Evaluate It:**
 - **Definition:** A discrete, palpably distinct swelling within an otherwise clinically normal thyroid gland.
 - **Differential Diagnosis:**
   - Dominant nodule of a multinodular goitre (50%).
@@ -423,7 +421,7 @@ CHAPTERS = [
      - If Bethesda V/VI (Suspicious/Malignant) → **Total Thyroidectomy**.
             """,
             "thyroid_malignancies": """
-**Classification & Monograph of Thyroid Carcinomas:**
+**Classification of Thyroid Carcinomas:**
 1. **Papillary Thyroid Carcinoma (PTC, 80–85%):**
    - Most common thyroid malignancy. Female:Male 3:1, young adults (20–40 years).
    - Etiology: Childhood ionizing radiation exposure; *BRAF* V600E mutation, *RET/PTC* rearrangement.
@@ -488,7 +486,7 @@ CHAPTERS = [
    - Treatment: Corticosteroids, Tamoxifen; surgical wedge resection of isthmus to relieve tracheal compression.
             """,
             "thyroidectomy_operative_steps": """
-**Operative Surgery — Total Thyroidectomy Step-by-Step:**
+**Total Thyroidectomy, Step by Step:**
 1. **Position:** Supine, neck extended over an interscapular sandbag (Rose position), head-up tilt of 15° (reverse Trendelenburg) to promote venous drainage.
 2. **Incision:** Transverse, symmetrical collar incision (**Kocher's incision**) made along a natural skin crease, approximately **2 cm above the suprasternal notch**, extending between the anterior borders of both SCM muscles.
 3. **Flap Elevation:** Subplatysmal flaps raised:
@@ -518,7 +516,7 @@ CHAPTERS = [
     - Strap muscles and platysma reapproximated with absorbable sutures; skin closed with subcuticular sutures or clips.
             """,
             "postoperative_complications": """
-**Postoperative Complications & Emergency Management Protocols:**
+**Postoperative Complications & Emergency Management:**
 1. **Reactionary Hemorrhage & Compressive Neck Hematoma (MOST DANGEROUS IMMEDIATE COMPLICATION):**
    - Occurs within **6 to 12 hours** postoperatively, usually due to slipping of an arterial ligature (STA) following postoperative hypertension or coughing.
    - Arterial blood accumulates under high pressure beneath the deep cervical fascia and strap muscles, directly compressing the trachea and producing venous congestion.
@@ -539,7 +537,7 @@ CHAPTERS = [
    - *Symptoms:* Perioral tingling, numbness in fingers and toes, anxiety, painful muscle cramps, carpopedal spasm.
    - *Classic Clinical Signs:*
      - **Chvostek's Sign:** Tapping over the facial nerve trunk anterior to the tragus produces involuntary twitching of ipsilateral facial muscles (angle of mouth, nose).
-     - **Trousseau's Sign:** Inflating a sphygmomanometer blood pressure cuff to 20 mmHg above systolic blood pressure for **3 minutes** induces painful carpal spasm (flexion of wrist and metacarpophalangeal joints, extension of interphalangeal joints, adduction of thumb — 'obstetrician's hand').
+     - **Trousseau's Sign:** Inflating a sphygmomanometer blood pressure cuff to 20 mmHg above systolic blood pressure for **3 minutes** induces painful carpal spasm (flexion of wrist and metacarpophalangeal joints, extension of interphalangeal joints, adduction of thumb: 'obstetrician's hand').
    - *Emergency Treatment:* **Slow Intravenous infusion of 10 mL of 10% Calcium Gluconate in 100 mL saline over 10 to 15 minutes** (cardiac monitoring required). Followed by oral elemental calcium (1–3 g/day) and active Vitamin D (**Calcitriol** 0.25–1.0µg/day).
 5. **Thyroid Storm (Thyrotoxic Crisis):**
    - Rare, life-threatening hypermetabolic emergency caused by massive release of thyroid hormones into circulation during surgery on an inadequately prepared thyrotoxic patient.
@@ -553,7 +551,7 @@ CHAPTERS = [
             """
         },
         "viva_pearls": [
-            "What is the single most urgent action for a tense post-thyroidectomy neck hematoma? Open the wound immediately at the bedside with your bare hands/scissors and evacuate the clot—do not delay by waiting for the OT.",
+            "What is the single most urgent action for a tense post-thyroidectomy neck hematoma? Open the wound immediately at the bedside with your bare hands/scissors and evacuate the clot; do not delay by waiting for the OT.",
             "Why must Lugol's iodine be given AFTER Propylthiouracil in thyroid storm? If iodine is given before antithyroid drug synthesis blockade, the excess iodine will be used as substrate to synthesize more thyroid hormones (Jod-Basedow effect).",
             "What is the Bethesda category for follicular neoplasm and why is surgery mandatory? Bethesda IV. FNAC cannot distinguish follicular adenoma from carcinoma because capsular or vascular invasion can only be evaluated on formal histopathology.",
             "Which nerve is injured if a patient cannot produce high-pitched singing notes after thyroidectomy? The External Branch of the Superior Laryngeal Nerve (EBSLN), which supplies the cricothyroid muscle.",

@@ -1,7 +1,7 @@
 {
   "name": "General Surgery Pro | BDS Clinical Vault",
   "short_name": "Surgery Pro",
-  "description": "Surgical anatomy, wound healing, shock resuscitation, Parkland burns formula, cervical triangles, and thyroid oncology monographs.",
+  "description": "Shock and bleeding, infections, wound healing, neck swellings, the thyroid, facial trauma, sutures, drains, grafts and anaesthesia.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
