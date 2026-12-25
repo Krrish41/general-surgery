@@ -74,6 +74,5 @@ def to_topic(i, ch):
 if __name__ == "__main__":
     Portal("surgery", BASE).build(
         [to_topic(i, ch) for i, ch in enumerate(load_topics(TOPIC_FILES))], "General Surgery", EXAM_RUBRIC_CRITERIA,
-        name="Surgery Pro", search="Search topics, signs, operations",
         presets=CLASSIFICATION_PRESETS, speech=SPEECH.items(),
     )
