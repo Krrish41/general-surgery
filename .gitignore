@@ -1,75 +1,67 @@
-# Byte-compiled / optimized / DLL files
-__pycache__/
-*.py[cod]
-*$py.class
+# The same file in all ten repos. Change it in bds-vault; the build copies it.
 
-# Caches & temporary files
-.pytest_cache/
-*.tmp
-*.log
-.user_uploaded/
-.system_generated/
-
-# OS generated files
+# System, editor and caches
 .DS_Store
 Thumbs.db
 desktop.ini
-
-# Agent / Workspace rules & vibe-coding instruction files (keep local, do not upload to GitHub)
-GEMINI.md
-guidelines.md
-
-# Scratch helper scripts
-generate_*.py
-test_*.py
-
-# Raw extracted page images, scans & OCR text dumps
-extracted_diagrams/
-extracted_preview/
-*.txt
-
-# Raw source lecture PDFs (Preserve only the compiled master monograph General_Surgery_Master_Notes.pdf)
-*.pdf
-!General_Surgery_Master_Notes.pdf
-
-# Browser test screenshots & scratch test artifacts
-*.png
-test_*.mjs
-scratch/
+.vscode/
+.idea/
+__pycache__/
+*.py[cod]
+*$py.class
+*.class
+.pytest_cache/
 node_modules/
 package.json
 package-lock.json
-.playwright-cli/
 
-
-
-# UI Consistency audit and tests
-_ui_audit/
-tests_ui_consistency/
-CHANGELOG_CONSISTENCY.md
-
-DESIGN.md
-TEST_PLAN.md
-CODEBASE_MAP.md
-
-site_manifest*.json
-PORTAL_SPEC.md
-sync_portal_core*
-
-# Agent / instruction files (keep local, never upload to GitHub)
+# Notes, plans and tools that stay on the computer
 AGENTS.md
 CLAUDE.md
+GEMINI.md
 .claude/
+.agents/
+.agent/
 .cursor/
 .gemini/
 .antigravity/
+.user_uploaded/
+.system_generated/
+.playwright-cli/
 prompts/
+guidelines.md
+DESIGN.md
+TEST_PLAN.md
+CODEBASE_MAP.md
+PORTAL_SPEC.md
+CHANGELOG_CONSISTENCY.md
+site_manifest*.json
+sync_portal_core*
+portal-core/brand-*.svg
+portal-core/generate_brand_icons.js
+portal-core/registry_builder.py
 
-# Scratch, caches and test artifacts
+# Scratch files, logs, tests and screenshots
+*.tmp
+*.log
+*.txt
 *.cjs
+test_*.mjs
+test_*.py
+generate_*.py
+scratch/
+_ui_audit/
+tests_ui_consistency/
+extracted_diagrams/
+extracted_preview/
+*.png
+!/apple-touch-icon.png
+!/icon-*.png
 
-# Secrets and editor/OS files
+# Books, scans and keys; only the finished notes are published
+/materials/
+/docs/
+*.pdf
+!/*_Master_Notes.pdf
 .env
 .env.*
-.vscode/
-.idea/
