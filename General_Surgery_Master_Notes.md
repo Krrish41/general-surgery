@@ -1,5 +1,7 @@
 # General Surgery Pro: Master Notes
 
+All subjects and their PDFs: [BDS Clinical Vault](https://krrish41.github.io/bds-vault/)
+
 **[Star BDS Clinical Vault on GitHub](https://github.com/Krrish41/bds-vault)** if these notes help you.
 
 **Books behind these notes**
