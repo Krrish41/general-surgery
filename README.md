@@ -6,7 +6,7 @@
 
 **[Open the website](https://krrish41.github.io/general-surgery/)**, **[download the notes as a PDF](https://krrish41.github.io/general-surgery/General_Surgery_Master_Notes.pdf)** or [read them as Markdown](General_Surgery_Master_Notes.md).
 
-If these notes help you, please [star the BDS Clinical Vault repository](https://github.com/Krrish41/bds-vault). It helps other students find it.
+If these notes help you, please [star the BDS Clinical Vault repository](https://github.com/Krrish41/bds-vault). It helps students find it.
 
 ## What is inside
 
