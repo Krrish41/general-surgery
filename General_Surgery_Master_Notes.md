@@ -1,4 +1,4 @@
-# General Surgery Pro: Master Notes
+# General Surgery: Master Notes
 
 All subjects and their PDFs: [BDS Clinical Vault](https://krrish41.github.io/bds-vault/)
 
@@ -6,9 +6,9 @@ All subjects and their PDFs: [BDS Clinical Vault](https://krrish41.github.io/bds
 
 **Books behind these notes**
 
-- **RSN Notes** = Class lecture notes, General Surgery. Page numbers are pages of the notes.
-- **TGN Notes** = Class lecture notes, thyroid gland
-- **NSN Notes** = Class lecture notes, neck swellings
+- **Class lecture notes, General Surgery** (RSN Notes)
+- **Class lecture notes, thyroid gland** (TGN Notes)
+- **Class lecture notes, neck swellings** (NSN Notes)
 
 ## Contents
 
