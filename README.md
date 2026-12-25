@@ -14,8 +14,9 @@ If these notes help you, please [star the BDS Clinical Vault repository](https:/
 - Simple words, types, labelled diagrams, viva questions and flashcards, wherever the topic has them.
 - A cheat sheet with the definitions, classifications and numbers that examiners ask for.
 - **Voice Walk** reads the notes aloud. **Exam** gives you 25 minutes and marks part by part. **Spotters** hides the labels of a drawing.
+- **Search and filters** on every page: by word, by section, or only what is new or was missed. British and American spelling both work.
 - Your progress and your own notes are saved in your browser only. There is no account.
-- Works on a phone, tablet or laptop, in dark or light mode.
+- Works on a phone, tablet or laptop, in dark or light mode. Every drawing has a version for both.
 
 ## Topics by section
 
